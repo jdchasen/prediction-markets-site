@@ -3,7 +3,7 @@ title: "Will Canza launch a token by December 31, 2026?"
 description: "Will Canza launch a token by December 31, 2026? Odds: 50.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Canza launch a token by December 31, 2026?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]

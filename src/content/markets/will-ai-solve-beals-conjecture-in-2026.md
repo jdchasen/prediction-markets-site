@@ -3,7 +3,7 @@ title: "Will AI solve Beal's conjecture in 2026?"
 description: "Will AI solve Beal's conjecture in 2026? Odds: 12.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will AI solve Beal's conjecture in 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

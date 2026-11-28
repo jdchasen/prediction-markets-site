@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 1.5
 polymarketNo: 98.6
-polymarketVolume: 99903
+polymarketVolume: 99990
 polymarketUrl: "https://polymarket.com/event/epic-games-ipo-before-2027"
 ---
 

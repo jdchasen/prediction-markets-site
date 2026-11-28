@@ -3,7 +3,7 @@ title: "Will a dozen eggs cost between $2.30 and $2.40 in November?"
 description: "Will a dozen eggs cost between $2.30 and $2.40 in November? Odds: 46.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will a dozen eggs cost between $2.30 and $2.40 in November?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2026-12-11
 tags: ["politics", "polymarket"]

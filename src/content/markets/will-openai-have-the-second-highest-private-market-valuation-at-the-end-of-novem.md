@@ -3,7 +3,7 @@ title: "Will OpenAI have the second highest private market valuation at the end 
 description: "Will OpenAI have the second highest private market valuation at the end of November? Odds: 95.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI have the second highest private market valuation at the end of November?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2026-12-01
 tags: ["ai", "politics", "polymarket"]

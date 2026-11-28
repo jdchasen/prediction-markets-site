@@ -1,15 +1,15 @@
 ---
 title: "Will no Fed rate cuts happen in 2026?"
-description: "Will no Fed rate cuts happen in 2026? Odds: 98.7% YES on Polymarket. See live prices and trade this market."
+description: "Will no Fed rate cuts happen in 2026? Odds: 98.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will no Fed rate cuts happen in 2026?"
 category: "economics"
 status: "active"
 lastUpdated: 2026-11-28
 expiryDate: 2027-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
-polymarketYes: 98.7
-polymarketNo: 1.3
-polymarketVolume: 9910657
+polymarketYes: 98.9
+polymarketNo: 1.1
+polymarketVolume: 9922911
 polymarketUrl: "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2026"
 ---
 
@@ -17,18 +17,17 @@ polymarketUrl: "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-202
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 98.7% | 1.3% | $9.9M | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 98.9% | 1.1% | $9.9M | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?](/odds/will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting) — 0% YES
-- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 9% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 7% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will no Fed rate cuts happen in 2026?"?
 
-As of November 28, 2026, Polymarket prices YES at 98.7%.
+As of November 28, 2026, Polymarket prices YES at 98.9%.
 
 ### Where can I trade on this prediction market?
 

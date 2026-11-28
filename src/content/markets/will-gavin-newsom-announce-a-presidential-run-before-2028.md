@@ -1,15 +1,15 @@
 ---
 title: "Will Gavin Newsom announce a Presidential run before 2028?"
-description: "Will Gavin Newsom announce a Presidential run before 2028? Odds: 79.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Gavin Newsom announce a Presidential run before 2028? Odds: 80.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Gavin Newsom announce a Presidential run before 2028?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-11-28
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 79.0
-polymarketNo: 21.0
-polymarketVolume: 9917
+polymarketYes: 80.0
+polymarketNo: 20.0
+polymarketVolume: 9958
 polymarketUrl: "https://polymarket.com/event/will-gavin-newsom-announce-a-presidential-run-before-2028-20260803143241605"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-gavin-newsom-announce-a-presid
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 79.0% | 21.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 80.0% | 20.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-gavin-newsom-announce-a-presid
 
 ### What are the current odds for "Will Gavin Newsom announce a Presidential run before 2028?"?
 
-As of November 28, 2026, Polymarket prices YES at 79.0%.
+As of November 28, 2026, Polymarket prices YES at 80.0%.
 
 ### Where can I trade on this prediction market?
 

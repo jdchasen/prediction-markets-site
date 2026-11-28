@@ -1,14 +1,14 @@
 ---
 title: "Will Cash Cat be the first to hit a $1B FDV?"
-description: "Will Cash Cat be the first to hit a $1B FDV? Odds: 1.3% YES on Polymarket. See live prices and trade this market."
+description: "Will Cash Cat be the first to hit a $1B FDV? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Cash Cat be the first to hit a $1B FDV?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-11-28
 expiryDate: 2026-12-26
 tags: ["crypto", "polymarket"]
-polymarketYes: 1.3
-polymarketNo: 98.7
+polymarketYes: 1.5
+polymarketNo: 98.6
 polymarketVolume: 99659
 polymarketUrl: "https://polymarket.com/event/will-cash-cat-be-the-first-to-hit-a-1b-fdv"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-cash-cat-be-the-first-to-hit-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.3% | 98.7% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.5% | 98.6% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-cash-cat-be-the-first-to-hit-a
 
 ### What are the current odds for "Will Cash Cat be the first to hit a $1B FDV?"?
 
-As of November 28, 2026, Polymarket prices YES at 1.3%.
+As of November 28, 2026, Polymarket prices YES at 1.5%.
 
 ### Where can I trade on this prediction market?
 

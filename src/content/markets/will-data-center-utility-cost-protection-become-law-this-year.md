@@ -3,7 +3,7 @@ title: "Will Data center utility cost protection become law this year?"
 description: "Will Data center utility cost protection become law this year? Odds: 33.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Data center utility cost protection become law this year?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

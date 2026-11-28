@@ -3,7 +3,7 @@ title: "Will Texas have more than 9.5 wins during the 2026 CFB season?"
 description: "Will Texas have more than 9.5 wins during the 2026 CFB season? Odds: 85.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Texas have more than 9.5 wins during the 2026 CFB season?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2026-12-27
 tags: ["politics", "polymarket"]

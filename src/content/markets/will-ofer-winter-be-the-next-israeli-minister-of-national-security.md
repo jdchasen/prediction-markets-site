@@ -3,7 +3,7 @@ title: "Will Ofer Winter be the next Israeli Minister of National Security?"
 description: "Will Ofer Winter be the next Israeli Minister of National Security? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ofer Winter be the next Israeli Minister of National Security?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2027-03-01
 tags: ["politics", "polymarket"]

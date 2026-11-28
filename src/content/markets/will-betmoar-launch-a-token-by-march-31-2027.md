@@ -9,7 +9,7 @@ expiryDate: 2027-04-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 14.0
 polymarketNo: 86.0
-polymarketVolume: 9976
+polymarketVolume: 9980
 polymarketUrl: "https://polymarket.com/event/will-betmoar-launch-a-token-by-march-31-2027"
 ---
 
@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-betmoar-launch-a-token-by-marc
 
 ## Related Markets
 
-- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 1% YES
+- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Will Tabi launch a token by December 31, 2026?](/odds/will-tabi-launch-a-token-by-december-31-2026) — 7% YES
 

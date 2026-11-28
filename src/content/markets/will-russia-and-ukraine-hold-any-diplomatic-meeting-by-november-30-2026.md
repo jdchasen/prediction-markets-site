@@ -3,7 +3,7 @@ title: "Will Russia and Ukraine hold any diplomatic meeting by November 30, 2026
 description: "Will Russia and Ukraine hold any diplomatic meeting by November 30, 2026? Odds: 12.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia and Ukraine hold any diplomatic meeting by November 30, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2026-12-01
 tags: ["ai", "politics", "polymarket"]

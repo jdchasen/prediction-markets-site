@@ -3,7 +3,7 @@ title: "Will David Lisnard win the most votes in the first round of the 2027 Fre
 description: "Will David Lisnard win the most votes in the first round of the 2027 French presidential election? Odds: 10.0% YES on Polymarket. See live prices and trade t..."
 marketQuestion: "Will David Lisnard win the most votes in the first round of the 2027 French presidential election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]

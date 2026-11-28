@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 80.5
 polymarketNo: 19.5
-polymarketVolume: 99107
+polymarketVolume: 99233
 polymarketUrl: "https://polymarket.com/event/will-putin-and-zelenskyy-not-meet-by-december-31-2027"
 ---
 

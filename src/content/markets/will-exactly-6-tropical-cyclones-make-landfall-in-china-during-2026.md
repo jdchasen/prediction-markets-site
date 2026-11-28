@@ -3,7 +3,7 @@ title: "Will exactly 6 tropical cyclones make landfall in China during 2026?"
 description: "Will exactly 6 tropical cyclones make landfall in China during 2026? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will exactly 6 tropical cyclones make landfall in China during 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-28
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

@@ -1,14 +1,14 @@
 ---
 title: "Will GTE launch a token by June 30, 2027?"
-description: "Will GTE launch a token by June 30, 2027? Odds: 36.5% YES on Polymarket. See live prices and trade this market."
+description: "Will GTE launch a token by June 30, 2027? Odds: 36.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will GTE launch a token by June 30, 2027?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-11-28
 expiryDate: 2027-07-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 36.5
-polymarketNo: 63.5
+polymarketYes: 36.0
+polymarketNo: 64.0
 polymarketVolume: 9920
 polymarketUrl: "https://polymarket.com/event/will-gte-launch-a-token-by-june-30-2027"
 ---
@@ -17,11 +17,11 @@ polymarketUrl: "https://polymarket.com/event/will-gte-launch-a-token-by-june-30-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 36.5% | 63.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 36.0% | 64.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 1% YES
+- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Will Tabi launch a token by December 31, 2026?](/odds/will-tabi-launch-a-token-by-december-31-2026) — 7% YES
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-gte-launch-a-token-by-june-30-
 
 ### What are the current odds for "Will GTE launch a token by June 30, 2027?"?
 
-As of November 28, 2026, Polymarket prices YES at 36.5%.
+As of November 28, 2026, Polymarket prices YES at 36.0%.
 
 ### Where can I trade on this prediction market?
 
