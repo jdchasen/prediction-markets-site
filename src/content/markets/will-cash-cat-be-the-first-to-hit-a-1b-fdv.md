@@ -4,7 +4,7 @@ description: "Will Cash Cat be the first to hit a $1B FDV? Odds: 1.5% YES on Pol
 marketQuestion: "Will Cash Cat be the first to hit a $1B FDV?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-11-28
+lastUpdated: 2026-11-29
 expiryDate: 2026-12-26
 tags: ["crypto", "polymarket"]
 polymarketYes: 1.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-cash-cat-be-the-first-to-hit-a
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Will Tabi launch a token by December 31, 2026?](/odds/will-tabi-launch-a-token-by-december-31-2026) — 7% YES
 - [Will Betmoar launch a token by March 31, 2027?](/odds/will-betmoar-launch-a-token-by-march-31-2027) — 14% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Cash Cat be the first to hit a $1B FDV?"?
 
-As of November 28, 2026, Polymarket prices YES at 1.5%.
+As of November 29, 2026, Polymarket prices YES at 1.5%.
 
 ### Where can I trade on this prediction market?
 

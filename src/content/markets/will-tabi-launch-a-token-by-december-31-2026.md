@@ -3,8 +3,8 @@ title: "Will Tabi launch a token by December 31, 2026?"
 description: "Will Tabi launch a token by December 31, 2026? Odds: 7.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Tabi launch a token by December 31, 2026?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-11-28
+status: "settled"
+lastUpdated: 2026-11-29
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 7.0

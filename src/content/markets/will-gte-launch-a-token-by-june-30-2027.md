@@ -4,7 +4,7 @@ description: "Will GTE launch a token by June 30, 2027? Odds: 36.0% YES on Polym
 marketQuestion: "Will GTE launch a token by June 30, 2027?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-11-28
+lastUpdated: 2026-11-29
 expiryDate: 2027-07-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 36.0
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-gte-launch-a-token-by-june-30-
 
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Will Tabi launch a token by December 31, 2026?](/odds/will-tabi-launch-a-token-by-december-31-2026) — 7% YES
+- [Will Betmoar launch a token by March 31, 2027?](/odds/will-betmoar-launch-a-token-by-march-31-2027) — 14% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will GTE launch a token by June 30, 2027?"?
 
-As of November 28, 2026, Polymarket prices YES at 36.0%.
+As of November 29, 2026, Polymarket prices YES at 36.0%.
 
 ### Where can I trade on this prediction market?
 

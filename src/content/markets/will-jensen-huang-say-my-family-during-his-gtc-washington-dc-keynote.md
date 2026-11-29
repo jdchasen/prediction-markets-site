@@ -3,8 +3,8 @@ title: "Will Jensen Huang say \"My Family\" during his GTC Washington, D.C. keyn
 description: "Will Jensen Huang say \"My Family\" during his GTC Washington, D.C. keynote? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jensen Huang say \"My Family\" during his GTC Washington, D.C. keynote?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-28
+status: "settled"
+lastUpdated: 2026-11-29
 expiryDate: 2026-12-01
 tags: ["politics", "polymarket"]
 polymarketYes: 11.0

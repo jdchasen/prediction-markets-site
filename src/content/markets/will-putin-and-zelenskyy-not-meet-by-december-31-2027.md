@@ -4,7 +4,7 @@ description: "Will Putin and Zelenskyy not meet by December 31, 2027? Odds: 80.5
 marketQuestion: "Will Putin and Zelenskyy not meet by December 31, 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-28
+lastUpdated: 2026-11-29
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 80.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-putin-and-zelenskyy-not-meet-b
 
 ### What are the current odds for "Will Putin and Zelenskyy not meet by December 31, 2027?"?
 
-As of November 28, 2026, Polymarket prices YES at 80.5%.
+As of November 29, 2026, Polymarket prices YES at 80.5%.
 
 ### Where can I trade on this prediction market?
 

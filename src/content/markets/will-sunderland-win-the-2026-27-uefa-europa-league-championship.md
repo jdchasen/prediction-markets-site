@@ -3,8 +3,8 @@ title: "Will Sunderland win the 2026-27 UEFA Europa League Championship?"
 description: "Will Sunderland win the 2026-27 UEFA Europa League Championship? Odds: 4.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sunderland win the 2026-27 UEFA Europa League Championship?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-28
+status: "settled"
+lastUpdated: 2026-11-29
 expiryDate: 2027-06-19
 tags: ["politics", "polymarket"]
 polymarketYes: 4.2

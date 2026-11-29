@@ -4,12 +4,12 @@ description: "China ballistic missile launch by December 31? Odds: 13.5% YES on 
 marketQuestion: "China ballistic missile launch by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-28
+lastUpdated: 2026-11-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 13.5
 polymarketNo: 86.5
-polymarketVolume: 9962
+polymarketVolume: 9968
 polymarketUrl: "https://polymarket.com/event/china-ballistic-missile-launch-by-december-31-20261113"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/china-ballistic-missile-launch-by-d
 
 ### What are the current odds for "China ballistic missile launch by December 31?"?
 
-As of November 28, 2026, Polymarket prices YES at 13.5%.
+As of November 29, 2026, Polymarket prices YES at 13.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,8 +3,8 @@ title: "Epic Games IPO before 2027?"
 description: "Epic Games IPO before 2027? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Epic Games IPO before 2027?"
 category: "finance"
-status: "active"
-lastUpdated: 2026-11-28
+status: "settled"
+lastUpdated: 2026-11-29
 expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 1.5
