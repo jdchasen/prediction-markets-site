@@ -3,7 +3,7 @@ title: "Will the average Ornn H200 rental price in December 2027 be above $12.00
 description: "Will the average Ornn H200 rental price in December 2027 be above $12.00? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn H200 rental price in December 2027 be above $12.00?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-29
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

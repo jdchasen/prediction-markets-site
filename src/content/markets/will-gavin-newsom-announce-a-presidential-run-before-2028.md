@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 80.0
 polymarketNo: 20.0
-polymarketVolume: 9958
+polymarketVolume: 9962
 polymarketUrl: "https://polymarket.com/event/will-gavin-newsom-announce-a-presidential-run-before-2028-20260803143241605"
 ---
 

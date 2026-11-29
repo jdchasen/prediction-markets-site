@@ -3,7 +3,7 @@ title: "Will VfB Stuttgart qualify for the 2027-28 UEFA Champions League?"
 description: "Will VfB Stuttgart qualify for the 2027-28 UEFA Champions League? Odds: 27.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will VfB Stuttgart qualify for the 2027-28 UEFA Champions League?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-29
 expiryDate: 2027-09-01
 tags: ["polymarket", "sports"]

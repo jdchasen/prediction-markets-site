@@ -3,7 +3,7 @@ title: "Will the Bank of England make no change to the Bank Rate at the March me
 description: "Will the Bank of England make no change to the Bank Rate at the March meeting? Odds: 33.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Bank of England make no change to the Bank Rate at the March meeting?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-29
 expiryDate: 2027-03-18
 tags: ["politics", "polymarket"]

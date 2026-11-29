@@ -3,7 +3,7 @@ title: "Will the next governing coalition of Sweden include S + MP + C + L?"
 description: "Will the next governing coalition of Sweden include S + MP + C + L? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the next governing coalition of Sweden include S + MP + C + L?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-11-29
 expiryDate: 2027-08-01
 tags: ["politics", "polymarket"]

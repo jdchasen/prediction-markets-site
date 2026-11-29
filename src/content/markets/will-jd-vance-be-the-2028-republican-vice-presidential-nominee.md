@@ -1,15 +1,15 @@
 ---
 title: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee?"
-description: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee? Odds: 3.4% YES on Polymarket. See live prices and trade this market."
+description: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee? Odds: 3.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-11-29
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
-polymarketYes: 3.4
-polymarketNo: 96.7
-polymarketVolume: 9969
+polymarketYes: 3.2
+polymarketNo: 96.8
+polymarketVolume: 9975
 polymarketUrl: "https://polymarket.com/event/will-jd-vance-be-the-2028-republican-vice-presidential-nominee"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-jd-vance-be-the-2028-republica
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.4% | 96.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.2% | 96.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-jd-vance-be-the-2028-republica
 
 ### What are the current odds for "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee?"?
 
-As of November 29, 2026, Polymarket prices YES at 3.4%.
+As of November 29, 2026, Polymarket prices YES at 3.2%.
 
 ### Where can I trade on this prediction market?
 
