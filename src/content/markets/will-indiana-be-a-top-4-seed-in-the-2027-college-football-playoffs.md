@@ -1,13 +1,13 @@
 ---
 title: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"
-description: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
+description: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-29
+lastUpdated: 2026-11-30
 tags: ["politics", "polymarket"]
-polymarketYes: 1.8
-polymarketNo: 98.2
+polymarketYes: 1.9
+polymarketNo: 98.0
 polymarketVolume: 9911
 polymarketUrl: "https://polymarket.com/event/will-indiana-be-a-top-4-seed-in-the-2027-college-football-playoffs-20260803204017346"
 ---
@@ -16,7 +16,7 @@ polymarketUrl: "https://polymarket.com/event/will-indiana-be-a-top-4-seed-in-the
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.9% | 98.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/will-indiana-be-a-top-4-seed-in-the
 
 ### What are the current odds for "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"?
 
-As of November 29, 2026, Polymarket prices YES at 1.8%.
+As of November 30, 2026, Polymarket prices YES at 1.9%.
 
 ### Where can I trade on this prediction market?
 

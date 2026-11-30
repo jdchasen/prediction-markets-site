@@ -1,14 +1,14 @@
 ---
 title: "Will Israel annex any territory by December 31?"
-description: "Will Israel annex any territory by December 31? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
+description: "Will Israel annex any territory by December 31? Odds: 2.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Israel annex any territory by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-29
+lastUpdated: 2026-11-30
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 2.4
-polymarketNo: 97.7
+polymarketYes: 2.5
+polymarketNo: 97.5
 polymarketVolume: 99203
 polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-december-31-348"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.4% | 97.7% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.5% | 97.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-
 
 ### What are the current odds for "Will Israel annex any territory by December 31?"?
 
-As of November 29, 2026, Polymarket prices YES at 2.4%.
+As of November 30, 2026, Polymarket prices YES at 2.5%.
 
 ### Where can I trade on this prediction market?
 

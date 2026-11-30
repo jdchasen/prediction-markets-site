@@ -1,14 +1,14 @@
 ---
 title: "Will Frank Ocean have a #1 song on the Billboard Hot 100 in 2026?"
-description: "Will Frank Ocean have a #1 song on the Billboard Hot 100 in 2026? Odds: 3.7% YES on Polymarket. See live prices and trade this market."
+description: "Will Frank Ocean have a #1 song on the Billboard Hot 100 in 2026? Odds: 2.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Frank Ocean have a #1 song on the Billboard Hot 100 in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-29
+lastUpdated: 2026-11-30
 expiryDate: 2026-12-31
 tags: ["politics", "polymarket"]
-polymarketYes: 3.7
-polymarketNo: 96.3
+polymarketYes: 2.8
+polymarketNo: 97.2
 polymarketVolume: 9917
 polymarketUrl: "https://polymarket.com/event/will-frank-ocean-have-a-1-song-on-the-billboard-hot-100-in-2026-969-225"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-frank-ocean-have-a-1-song-on-t
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.7% | 96.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.8% | 97.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-frank-ocean-have-a-1-song-on-t
 
 ### What are the current odds for "Will Frank Ocean have a #1 song on the Billboard Hot 100 in 2026?"?
 
-As of November 29, 2026, Polymarket prices YES at 3.7%.
+As of November 30, 2026, Polymarket prices YES at 2.8%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "EU country blames Russia for new sabotage attack by December 31, 2026?"
-description: "EU country blames Russia for new sabotage attack by December 31, 2026? Odds: 73.0% YES on Polymarket. See live prices and trade this market."
+description: "EU country blames Russia for new sabotage attack by December 31, 2026? Odds: 72.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "EU country blames Russia for new sabotage attack by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-29
+lastUpdated: 2026-11-30
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 73.0
-polymarketNo: 27.0
+polymarketYes: 72.5
+polymarketNo: 27.5
 polymarketVolume: 9900
 polymarketUrl: "https://polymarket.com/event/eu-country-blames-russia-for-new-sabotage-attack-by-december-31-2026-20261119"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/eu-country-blames-russia-for-new-sa
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 73.0% | 27.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 72.5% | 27.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/eu-country-blames-russia-for-new-sa
 
 ### What are the current odds for "EU country blames Russia for new sabotage attack by December 31, 2026?"?
 
-As of November 29, 2026, Polymarket prices YES at 73.0%.
+As of November 30, 2026, Polymarket prices YES at 72.5%.
 
 ### Where can I trade on this prediction market?
 

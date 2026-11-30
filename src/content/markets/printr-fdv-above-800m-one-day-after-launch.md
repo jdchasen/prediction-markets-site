@@ -4,7 +4,7 @@ description: "Printr FDV above $800M one day after launch? Odds: 9.1% YES on Pol
 marketQuestion: "Printr FDV above $800M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-11-29
+lastUpdated: 2026-11-30
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 9.1
@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 ## Related Markets
 
-- [Will Bitcoin dip to $55,000 by December 31, 2026?](/odds/will-bitcoin-dip-to-55000-by-december-31-2026) — 52% YES
+- [Will Bitcoin dip to $55,000 by December 31, 2026?](/odds/will-bitcoin-dip-to-55000-by-december-31-2026) — 56% YES
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 1% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 ### What are the current odds for "Printr FDV above $800M one day after launch?"?
 
-As of November 29, 2026, Polymarket prices YES at 9.1%.
+As of November 30, 2026, Polymarket prices YES at 9.1%.
 
 ### Where can I trade on this prediction market?
 
