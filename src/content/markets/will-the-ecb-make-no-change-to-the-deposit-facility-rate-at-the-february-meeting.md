@@ -9,7 +9,7 @@ expiryDate: 2027-02-04
 tags: ["politics", "polymarket"]
 polymarketYes: 83.5
 polymarketNo: 16.5
-polymarketVolume: 9839
+polymarketVolume: 9869
 polymarketUrl: "https://polymarket.com/event/will-the-ecb-make-no-change-to-the-deposit-facility-rate-at-the-february-2027-meeting"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-the-ecb-make-no-change-to-the-
 
 ## Related Markets
 
-- [Will Kamala Harris win the 2028 US Presidential Election?](/odds/will-kamala-harris-win-the-2028-us-presidential-election) — 3% YES
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 

@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Ethereal FDV above $500M one day after launch?](/odds/ethereal-fdv-above-500m-one-day-after-launch) — 12% YES
-- [Will Betmoar launch a token by March 31, 2027?](/odds/will-betmoar-launch-a-token-by-march-31-2027) — 14% YES
+- [Will Betmoar launch a token by March 31, 2027?](/odds/will-betmoar-launch-a-token-by-march-31-2027) — 12% YES
 
 ## Frequently Asked Questions
 

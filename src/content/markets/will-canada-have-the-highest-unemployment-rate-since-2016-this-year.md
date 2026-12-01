@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 ## Related Markets
 
 - [Will no Fed rate cuts happen in 2026?](/odds/will-no-fed-rate-cuts-happen-in-2026) — 99% YES
-- [Will annual inflation be 3.5% in November?](/odds/will-annual-inflation-be-35-in-november) — 4% YES
+- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 18% YES
 - [Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?](/odds/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-) — 2% YES
 
 ## Frequently Asked Questions

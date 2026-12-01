@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-r
 
 ## Related Markets
 
-- [Will Kamala Harris win the 2028 US Presidential Election?](/odds/will-kamala-harris-win-the-2028-us-presidential-election) — 3% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
 - [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Will BYD be removed from Chinese Military Companies list by June 30, 2027?](/odds/will-byd-be-removed-from-chinese-military-companies-list-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 

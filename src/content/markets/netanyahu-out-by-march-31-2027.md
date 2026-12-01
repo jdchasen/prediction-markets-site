@@ -9,7 +9,7 @@ expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 87.5
 polymarketNo: 12.5
-polymarketVolume: 99139
+polymarketVolume: 99142
 polymarketUrl: "https://polymarket.com/event/netanyahu-out-by-march-31-2027"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/netanyahu-out-by-march-31-2027"
 
 ## Related Markets
 
-- [Will Kamala Harris win the 2028 US Presidential Election?](/odds/will-kamala-harris-win-the-2028-us-presidential-election) — 3% YES
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 

@@ -9,7 +9,7 @@ expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
 polymarketYes: 4.0
 polymarketNo: 96.0
-polymarketVolume: 9951
+polymarketVolume: 9961
 polymarketUrl: "https://polymarket.com/event/will-sebastian-stan-be-nominated-for-best-actor-at-the-99th-academy-awards"
 ---
 
@@ -18,6 +18,10 @@ polymarketUrl: "https://polymarket.com/event/will-sebastian-stan-be-nominated-fo
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
 | Polymarket | 4.0% | 96.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+
+## Related Markets
+
+- [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 17% YES
 
 ## Frequently Asked Questions
 

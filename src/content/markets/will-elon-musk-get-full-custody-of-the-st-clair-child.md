@@ -8,7 +8,7 @@ lastUpdated: 2026-12-01
 expiryDate: 2027-01-01
 tags: ["ai", "polymarket", "tech"]
 polymarketYes: 1.1
-polymarketNo: 99.0
+polymarketNo: 98.9
 polymarketVolume: 9939
 polymarketUrl: "https://polymarket.com/event/will-elon-musk-get-full-custody-of-the-st-clair-child"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-elon-musk-get-full-custody-of-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.1% | 99.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 98.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Frequently Asked Questions
 

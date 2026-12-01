@@ -3,7 +3,7 @@ title: "Will Kamala Harris win the 2028 US Presidential Election?"
 description: "Will Kamala Harris win the 2028 US Presidential Election? Odds: 2.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Kamala Harris win the 2028 US Presidential Election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-01
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]

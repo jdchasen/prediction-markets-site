@@ -3,7 +3,7 @@ title: "Saudi troops enter Taiz Governorate by December 31, 2026?"
 description: "Saudi troops enter Taiz Governorate by December 31, 2026? Odds: 3.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Saudi troops enter Taiz Governorate by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-01
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

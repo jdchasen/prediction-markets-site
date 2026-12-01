@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-colombia-i
 ## Related Markets
 
 - [Will no Fed rate cuts happen in 2026?](/odds/will-no-fed-rate-cuts-happen-in-2026) — 99% YES
-- [Will annual inflation be 3.5% in November?](/odds/will-annual-inflation-be-35-in-november) — 4% YES
+- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 18% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 6% YES
 
 ## Frequently Asked Questions

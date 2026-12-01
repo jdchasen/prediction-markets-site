@@ -1,15 +1,15 @@
 ---
 title: "Will no Fed rate cuts happen in 2026?"
-description: "Will no Fed rate cuts happen in 2026? Odds: 98.9% YES on Polymarket. See live prices and trade this market."
+description: "Will no Fed rate cuts happen in 2026? Odds: 99.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will no Fed rate cuts happen in 2026?"
 category: "economics"
 status: "active"
 lastUpdated: 2026-12-01
 expiryDate: 2027-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
-polymarketYes: 98.9
+polymarketYes: 99.0
 polymarketNo: 1.1
-polymarketVolume: 9937353
+polymarketVolume: 9938523
 polymarketUrl: "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2026"
 ---
 
@@ -17,11 +17,11 @@ polymarketUrl: "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-202
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 98.9% | 1.1% | $9.9M | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 99.0% | 1.1% | $9.9M | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will annual inflation be 3.5% in November?](/odds/will-annual-inflation-be-35-in-november) — 4% YES
+- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 18% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 6% YES
 - [Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?](/odds/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-) — 2% YES
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-202
 
 ### What are the current odds for "Will no Fed rate cuts happen in 2026?"?
 
-As of December 01, 2026, Polymarket prices YES at 98.9%.
+As of December 01, 2026, Polymarket prices YES at 99.0%.
 
 ### Where can I trade on this prediction market?
 

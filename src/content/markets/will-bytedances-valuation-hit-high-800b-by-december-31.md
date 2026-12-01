@@ -3,7 +3,7 @@ title: "Will ByteDance's valuation hit (HIGH) $800B by December 31?"
 description: "Will ByteDance's valuation hit (HIGH) $800B by December 31? Odds: 7.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will ByteDance's valuation hit (HIGH) $800B by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-01
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]

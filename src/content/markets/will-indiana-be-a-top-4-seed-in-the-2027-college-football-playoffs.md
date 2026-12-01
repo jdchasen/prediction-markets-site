@@ -1,13 +1,13 @@
 ---
 title: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"
-description: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
+description: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs? Odds: 13.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-01
 tags: ["politics", "polymarket"]
-polymarketYes: 1.8
-polymarketNo: 98.2
+polymarketYes: 13.0
+polymarketNo: 87.1
 polymarketVolume: 9911
 polymarketUrl: "https://polymarket.com/event/will-indiana-be-a-top-4-seed-in-the-2027-college-football-playoffs-20260803204017346"
 ---
@@ -16,19 +16,19 @@ polymarketUrl: "https://polymarket.com/event/will-indiana-be-a-top-4-seed-in-the
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 13.0% | 87.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Kamala Harris win the 2028 US Presidential Election?](/odds/will-kamala-harris-win-the-2028-us-presidential-election) — 3% YES
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"?
 
-As of December 01, 2026, Polymarket prices YES at 1.8%.
+As of December 01, 2026, Polymarket prices YES at 13.0%.
 
 ### Where can I trade on this prediction market?
 

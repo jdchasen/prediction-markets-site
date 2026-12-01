@@ -3,7 +3,7 @@ title: "Will Ninjas in Pyjamas Win the PGL Major Singapore 2026?"
 description: "Will Ninjas in Pyjamas Win the PGL Major Singapore 2026? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ninjas in Pyjamas Win the PGL Major Singapore 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-01
 expiryDate: 2026-12-15
 tags: ["politics", "polymarket"]

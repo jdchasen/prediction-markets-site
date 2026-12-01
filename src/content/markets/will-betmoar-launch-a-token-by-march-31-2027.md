@@ -1,14 +1,14 @@
 ---
 title: "Will Betmoar launch a token by March 31, 2027?"
-description: "Will Betmoar launch a token by March 31, 2027? Odds: 13.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Betmoar launch a token by March 31, 2027? Odds: 12.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Betmoar launch a token by March 31, 2027?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-01
 expiryDate: 2027-04-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 13.5
-polymarketNo: 86.5
+polymarketYes: 12.5
+polymarketNo: 87.5
 polymarketVolume: 9980
 polymarketUrl: "https://polymarket.com/event/will-betmoar-launch-a-token-by-march-31-2027"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-betmoar-launch-a-token-by-marc
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 13.5% | 86.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 12.5% | 87.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-betmoar-launch-a-token-by-marc
 
 ### What are the current odds for "Will Betmoar launch a token by March 31, 2027?"?
 
-As of December 01, 2026, Polymarket prices YES at 13.5%.
+As of December 01, 2026, Polymarket prices YES at 12.5%.
 
 ### Where can I trade on this prediction market?
 
