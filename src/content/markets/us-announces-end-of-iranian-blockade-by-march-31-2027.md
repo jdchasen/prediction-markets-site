@@ -3,8 +3,8 @@ title: "US announces end of Iranian blockade by March 31, 2027?"
 description: "US announces end of Iranian blockade by March 31, 2027? Odds: 47.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "US announces end of Iranian blockade by March 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 47.5

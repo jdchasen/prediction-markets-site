@@ -1,33 +1,35 @@
 ---
-title: "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?"
-description: "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting? Odds: 31.8% YES on Polymarket. See live price..."
-marketQuestion: "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?"
+title: "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?"
+description: "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting? Odds: 2.1% YES on Polymarket. See live price..."
+marketQuestion: "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?"
 category: "economics"
-status: "settled"
-lastUpdated: 2026-10-31
+status: "active"
+lastUpdated: 2026-12-01
 expiryDate: 2026-12-18
 tags: ["economics", "interest-rates", "polymarket"]
-polymarketYes: 31.8
-polymarketNo: 68.2
-polymarketVolume: 9863
-polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-25-bps-at-the-december-2026-meeting"
+polymarketYes: 2.1
+polymarketNo: 97.9
+polymarketVolume: 9715
+polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-50-bps-at-the-december-2026-meeting"
 ---
 
 ## Current Odds
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 31.8% | 68.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.1% | 97.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will US GDP growth in 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-2026-be-between-15-and-20) — 2% YES
+- [Will no Fed rate cuts happen in 2026?](/odds/will-no-fed-rate-cuts-happen-in-2026) — 99% YES
+- [Will annual inflation be 3.5% in November?](/odds/will-annual-inflation-be-35-in-november) — 4% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 6% YES
 
 ## Frequently Asked Questions
 
-### What are the current odds for "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?"?
+### What are the current odds for "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?"?
 
-As of October 31, 2026, Polymarket prices YES at 31.8%.
+As of December 01, 2026, Polymarket prices YES at 2.1%.
 
 ### Where can I trade on this prediction market?
 

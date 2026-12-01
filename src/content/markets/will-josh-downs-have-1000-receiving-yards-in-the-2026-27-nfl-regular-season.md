@@ -4,7 +4,7 @@ description: "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL reg
 marketQuestion: "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
 polymarketYes: 9.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/josh-downs-1000-receiving-yards-202
 
 ### What are the current odds for "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of November 30, 2026, Polymarket prices YES at 9.0%.
+As of December 01, 2026, Polymarket prices YES at 9.0%.
 
 ### Where can I trade on this prediction market?
 

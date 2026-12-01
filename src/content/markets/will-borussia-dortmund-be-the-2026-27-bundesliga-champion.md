@@ -1,14 +1,14 @@
 ---
 title: "Will Borussia Dortmund be the 2026-27 Bundesliga champion?"
-description: "Will Borussia Dortmund be the 2026-27 Bundesliga champion? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Borussia Dortmund be the 2026-27 Bundesliga champion? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Borussia Dortmund be the 2026-27 Bundesliga champion?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 tags: ["politics", "polymarket"]
-polymarketYes: 18.5
-polymarketNo: 81.5
-polymarketVolume: 99103
+polymarketYes: 18.0
+polymarketNo: 82.0
+polymarketVolume: 99611
 polymarketUrl: "https://polymarket.com/event/will-borussia-dortmund-be-the-2026-27-bundesliga-champion-20260708164840305"
 ---
 
@@ -16,7 +16,7 @@ polymarketUrl: "https://polymarket.com/event/will-borussia-dortmund-be-the-2026-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 18.5% | 81.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 18.0% | 82.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/will-borussia-dortmund-be-the-2026-
 
 ### What are the current odds for "Will Borussia Dortmund be the 2026-27 Bundesliga champion?"?
 
-As of November 30, 2026, Polymarket prices YES at 18.5%.
+As of December 01, 2026, Polymarket prices YES at 18.0%.
 
 ### Where can I trade on this prediction market?
 

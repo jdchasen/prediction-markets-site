@@ -3,8 +3,8 @@ title: "Will Emmanuel Macron win the 2027 French presidential election?"
 description: "Will Emmanuel Macron win the 2027 French presidential election? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Emmanuel Macron win the 2027 French presidential election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2027-04-19
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.1

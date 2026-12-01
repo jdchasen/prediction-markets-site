@@ -3,8 +3,8 @@ title: "Will Denis Villeneuve be nominated for Best Director at the 99th Academy
 description: "Will Denis Villeneuve be nominated for Best Director at the 99th Academy Awards? Odds: 66.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Denis Villeneuve be nominated for Best Director at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
 polymarketYes: 66.5

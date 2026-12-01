@@ -3,8 +3,8 @@ title: "Will Branimir Nestorović win the next Serbia presidential election?"
 description: "Will Branimir Nestorović win the next Serbia presidential election? Odds: 1.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Branimir Nestorović win the next Serbia presidential election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2027-05-02
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 1.0

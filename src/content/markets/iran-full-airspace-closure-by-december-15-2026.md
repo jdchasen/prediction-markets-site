@@ -3,8 +3,8 @@ title: "Iran full airspace closure by December 15, 2026?"
 description: "Iran full airspace closure by December 15, 2026? Odds: 6.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Iran full airspace closure by December 15, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2026-12-16
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 6.5

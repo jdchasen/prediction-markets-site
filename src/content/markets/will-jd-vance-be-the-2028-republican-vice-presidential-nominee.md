@@ -3,8 +3,8 @@ title: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee?"
 description: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee? Odds: 3.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will J.D. Vance be the 2028 Republican Vice-Presidential nominee?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
 polymarketYes: 3.3

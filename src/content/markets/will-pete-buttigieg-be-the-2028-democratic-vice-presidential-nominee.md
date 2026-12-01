@@ -3,8 +3,8 @@ title: "Will Pete Buttigieg be the 2028 Democratic Vice-Presidential nominee?"
 description: "Will Pete Buttigieg be the 2028 Democratic Vice-Presidential nominee? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Pete Buttigieg be the 2028 Democratic Vice-Presidential nominee?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
 polymarketYes: 4.0

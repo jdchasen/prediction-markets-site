@@ -3,8 +3,8 @@ title: "Will Anthony Albanese be Prime Minister of Australia after the next elec
 description: "Will Anthony Albanese be Prime Minister of Australia after the next election? Odds: 37.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Anthony Albanese be Prime Minister of Australia after the next election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-11-30
+status: "settled"
+lastUpdated: 2026-12-01
 expiryDate: 2028-09-24
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 37.5

@@ -1,14 +1,14 @@
 ---
 title: "Will GTE launch a token by June 30, 2027?"
-description: "Will GTE launch a token by June 30, 2027? Odds: 38.0% YES on Polymarket. See live prices and trade this market."
+description: "Will GTE launch a token by June 30, 2027? Odds: 37.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will GTE launch a token by June 30, 2027?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 expiryDate: 2027-07-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 38.0
-polymarketNo: 62.0
+polymarketYes: 37.5
+polymarketNo: 62.5
 polymarketVolume: 9941
 polymarketUrl: "https://polymarket.com/event/will-gte-launch-a-token-by-june-30-2027"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-gte-launch-a-token-by-june-30-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 38.0% | 62.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 37.5% | 62.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Bitcoin dip to $55,000 by December 31, 2026?](/odds/will-bitcoin-dip-to-55000-by-december-31-2026) — 56% YES
-- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 1% YES
+- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Ethereal FDV above $500M one day after launch?](/odds/ethereal-fdv-above-500m-one-day-after-launch) — 12% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will GTE launch a token by June 30, 2027?"?
 
-As of November 30, 2026, Polymarket prices YES at 38.0%.
+As of December 01, 2026, Polymarket prices YES at 37.5%.
 
 ### Where can I trade on this prediction market?
 

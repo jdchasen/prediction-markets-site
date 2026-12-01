@@ -1,14 +1,14 @@
 ---
 title: "Will Sui reach $1.80 before 2027?"
-description: "Will Sui reach $1.80 before 2027? Odds: 3.9% YES on Polymarket. See live prices and trade this market."
+description: "Will Sui reach $1.80 before 2027? Odds: 3.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sui reach $1.80 before 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 3.9
-polymarketNo: 96.1
+polymarketYes: 3.8
+polymarketNo: 96.2
 polymarketVolume: 9950
 polymarketUrl: "https://polymarket.com/event/will-sui-reach-1pt80-before-2027"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-sui-reach-1pt80-before-2027"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.9% | 96.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.8% | 96.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-sui-reach-1pt80-before-2027"
 
 ### What are the current odds for "Will Sui reach $1.80 before 2027?"?
 
-As of November 30, 2026, Polymarket prices YES at 3.9%.
+As of December 01, 2026, Polymarket prices YES at 3.8%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Saudi troops enter Taiz Governorate by December 31, 2026?"
-description: "Saudi troops enter Taiz Governorate by December 31, 2026? Odds: 5.9% YES on Polymarket. See live prices and trade this market."
+description: "Saudi troops enter Taiz Governorate by December 31, 2026? Odds: 3.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Saudi troops enter Taiz Governorate by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 5.9
-polymarketNo: 94.2
+polymarketYes: 3.5
+polymarketNo: 96.5
 polymarketVolume: 9978
 polymarketUrl: "https://polymarket.com/event/saudi-troops-enter-taiz-governorate-by-december-31-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/saudi-troops-enter-taiz-governorate
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.9% | 94.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.5% | 96.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/saudi-troops-enter-taiz-governorate
 
 ### What are the current odds for "Saudi troops enter Taiz Governorate by December 31, 2026?"?
 
-As of November 30, 2026, Polymarket prices YES at 5.9%.
+As of December 01, 2026, Polymarket prices YES at 3.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,15 +1,15 @@
 ---
 title: "Conservatives flip Liberals for Canada Seats Polls in 2026?"
-description: "Conservatives flip Liberals for Canada Seats Polls in 2026? Odds: 2.6% YES on Polymarket. See live prices and trade this market."
+description: "Conservatives flip Liberals for Canada Seats Polls in 2026? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Conservatives flip Liberals for Canada Seats Polls in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 2.6
-polymarketNo: 97.4
-polymarketVolume: 9945
+polymarketYes: 2.4
+polymarketNo: 97.6
+polymarketVolume: 9969
 polymarketUrl: "https://polymarket.com/event/conservatives-flip-liberals-for-canada-seats-polls-in-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/conservatives-flip-liberals-for-can
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.6% | 97.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.4% | 97.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/conservatives-flip-liberals-for-can
 
 ### What are the current odds for "Conservatives flip Liberals for Canada Seats Polls in 2026?"?
 
-As of November 30, 2026, Polymarket prices YES at 2.6%.
+As of December 01, 2026, Polymarket prices YES at 2.4%.
 
 ### Where can I trade on this prediction market?
 

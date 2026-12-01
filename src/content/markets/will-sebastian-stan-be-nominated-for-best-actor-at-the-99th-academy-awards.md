@@ -1,15 +1,15 @@
 ---
 title: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards?"
-description: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards? Odds: 4.7% YES on Polymarket. See live prices and trade this market."
+description: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-01
 expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
-polymarketYes: 4.7
-polymarketNo: 95.3
-polymarketVolume: 9941
+polymarketYes: 4.0
+polymarketNo: 96.0
+polymarketVolume: 9951
 polymarketUrl: "https://polymarket.com/event/will-sebastian-stan-be-nominated-for-best-actor-at-the-99th-academy-awards"
 ---
 
@@ -17,17 +17,13 @@ polymarketUrl: "https://polymarket.com/event/will-sebastian-stan-be-nominated-fo
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 4.7% | 95.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
-
-## Related Markets
-
-- [Will Denis Villeneuve be nominated for Best Director at the 99th Academy Awards?](/odds/will-denis-villeneuve-be-nominated-for-best-director-at-the-99th-academy-awards) — 66% YES
+| Polymarket | 4.0% | 96.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards?"?
 
-As of November 30, 2026, Polymarket prices YES at 4.7%.
+As of December 01, 2026, Polymarket prices YES at 4.0%.
 
 ### Where can I trade on this prediction market?
 
