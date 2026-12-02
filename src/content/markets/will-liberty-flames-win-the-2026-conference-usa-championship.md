@@ -1,14 +1,14 @@
 ---
 title: "Will Liberty Flames Win the 2026 Conference USA Championship?"
-description: "Will Liberty Flames Win the 2026 Conference USA Championship? Odds: 82.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Liberty Flames Win the 2026 Conference USA Championship? Odds: 82.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Liberty Flames Win the 2026 Conference USA Championship?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-02
 expiryDate: 2026-12-19
 tags: ["politics", "polymarket"]
-polymarketYes: 82.0
-polymarketNo: 18.0
+polymarketYes: 82.5
+polymarketNo: 17.5
 polymarketVolume: 9919
 polymarketUrl: "https://polymarket.com/event/will-liberty-flames-win-the-2026-conference-usa-championship-20260731204312702"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-liberty-flames-win-the-2026-co
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 82.0% | 18.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 82.5% | 17.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-liberty-flames-win-the-2026-co
 
 ### What are the current odds for "Will Liberty Flames Win the 2026 Conference USA Championship?"?
 
-As of December 02, 2026, Polymarket prices YES at 82.0%.
+As of December 02, 2026, Polymarket prices YES at 82.5%.
 
 ### Where can I trade on this prediction market?
 

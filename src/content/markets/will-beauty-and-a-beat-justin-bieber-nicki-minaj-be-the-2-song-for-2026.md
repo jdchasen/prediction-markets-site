@@ -3,7 +3,7 @@ title: "Will Beauty And A Beat – Justin Bieber & Nicki Minaj be the #2 song fo
 description: "Will Beauty And A Beat – Justin Bieber & Nicki Minaj be the #2 song for 2026? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Beauty And A Beat – Justin Bieber & Nicki Minaj be the #2 song for 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-02
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]

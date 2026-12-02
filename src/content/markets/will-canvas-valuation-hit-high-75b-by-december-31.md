@@ -8,7 +8,7 @@ lastUpdated: 2026-12-02
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.9
-polymarketNo: 97.0
+polymarketNo: 97.2
 polymarketVolume: 9916
 polymarketUrl: "https://polymarket.com/event/will-canvas-valuation-hit-high-75b-by-december-31"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-canvas-valuation-hit-high-75b-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.9% | 97.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.9% | 97.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 

@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Will Ink launch a token by December 31, 2026?](/odds/will-ink-launch-a-token-by-december-31-2026) — 19% YES
+- [Base FDV above $8B one day after launch?](/odds/base-fdv-above-8b-one-day-after-launch) — 14% YES
 
 ## Frequently Asked Questions
 

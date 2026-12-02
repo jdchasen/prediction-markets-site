@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.4
 polymarketNo: 97.6
-polymarketVolume: 9969
+polymarketVolume: 9994
 polymarketUrl: "https://polymarket.com/event/conservatives-flip-liberals-for-canada-seats-polls-in-2026"
 ---
 

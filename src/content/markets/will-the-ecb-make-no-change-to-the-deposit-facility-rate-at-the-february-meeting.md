@@ -3,7 +3,7 @@ title: "Will the ECB make no change to the deposit facility rate at the February
 description: "Will the ECB make no change to the deposit facility rate at the February meeting? Odds: 83.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the ECB make no change to the deposit facility rate at the February meeting?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-02
 expiryDate: 2027-02-04
 tags: ["politics", "polymarket"]

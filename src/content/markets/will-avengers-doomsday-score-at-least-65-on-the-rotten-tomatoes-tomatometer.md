@@ -3,7 +3,7 @@ title: "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tom
 description: "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer? Odds: 84.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-02
 expiryDate: 2026-12-21
 tags: ["politics", "polymarket"]

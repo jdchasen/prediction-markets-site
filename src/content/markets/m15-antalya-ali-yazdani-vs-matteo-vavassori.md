@@ -3,7 +3,7 @@ title: "M15 Antalya: Ali Yazdani vs Matteo Vavassori"
 description: "M15 Antalya: Ali Yazdani vs Matteo Vavassori Odds: 100.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "M15 Antalya: Ali Yazdani vs Matteo Vavassori"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-02
 expiryDate: 2026-12-09
 tags: ["politics", "polymarket"]

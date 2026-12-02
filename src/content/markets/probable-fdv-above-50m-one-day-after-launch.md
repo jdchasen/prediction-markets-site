@@ -1,14 +1,14 @@
 ---
 title: "Probable FDV above $50M one day after launch?"
-description: "Probable FDV above $50M one day after launch? Odds: 10.0% YES on Polymarket. See live prices and trade this market."
+description: "Probable FDV above $50M one day after launch? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Probable FDV above $50M one day after launch?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-02
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 10.0
-polymarketNo: 90.0
+polymarketYes: 10.5
+polymarketNo: 89.5
 polymarketVolume: 99620
 polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-after-launch"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 10.0% | 90.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 10.5% | 89.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
-- [Will Ink launch a token by December 31, 2026?](/odds/will-ink-launch-a-token-by-december-31-2026) — 19% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
+- [Base FDV above $8B one day after launch?](/odds/base-fdv-above-8b-one-day-after-launch) — 14% YES
+- [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Probable FDV above $50M one day after launch?"?
 
-As of December 02, 2026, Polymarket prices YES at 10.0%.
+As of December 02, 2026, Polymarket prices YES at 10.5%.
 
 ### Where can I trade on this prediction market?
 

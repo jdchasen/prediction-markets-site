@@ -3,7 +3,7 @@ title: "Will Texas Tech win the 2027 NCAA Men's Basketball National Championship
 description: "Will Texas Tech win the 2027 NCAA Men's Basketball National Championship? Odds: 5.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Texas Tech win the 2027 NCAA Men's Basketball National Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-02
 expiryDate: 2027-04-20
 tags: ["politics", "polymarket"]

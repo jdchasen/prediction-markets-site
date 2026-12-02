@@ -1,15 +1,15 @@
 ---
 title: "AI labs announce 5 Millennium solutions in 2026?"
-description: "AI labs announce 5 Millennium solutions in 2026? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
+description: "AI labs announce 5 Millennium solutions in 2026? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "AI labs announce 5 Millennium solutions in 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-02
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 0.4
-polymarketNo: 99.7
-polymarketVolume: 99404
+polymarketYes: 0.2
+polymarketNo: 99.8
+polymarketVolume: 99582
 polymarketUrl: "https://polymarket.com/event/will-ai-solve-5-more-millennium-prize-problems-in-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-ai-solve-5-more-millennium-pri
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.4% | 99.7% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.2% | 99.8% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-ai-solve-5-more-millennium-pri
 
 ### What are the current odds for "AI labs announce 5 Millennium solutions in 2026?"?
 
-As of December 02, 2026, Polymarket prices YES at 0.4%.
+As of December 02, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 
