@@ -1,15 +1,15 @@
 ---
 title: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"
-description: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting? Odds: 18.5% YES on Polymarket. See live prices and..."
+description: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting? Odds: 17.5% YES on Polymarket. See live prices and..."
 marketQuestion: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-01
+lastUpdated: 2026-12-02
 expiryDate: 2027-01-22
 tags: ["economics", "polymarket"]
-polymarketYes: 18.5
-polymarketNo: 81.5
-polymarketVolume: 9899
+polymarketYes: 17.5
+polymarketNo: 82.5
+polymarketVolume: 9993
 polymarketUrl: "https://polymarket.com/event/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-bps-at-the-january-2027-meeting"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-bank-of-japan-increase-the
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 18.5% | 81.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 17.5% | 82.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-bank-of-japan-increase-the
 
 ### What are the current odds for "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"?
 
-As of December 01, 2026, Polymarket prices YES at 18.5%.
+As of December 02, 2026, Polymarket prices YES at 17.5%.
 
 ### Where can I trade on this prediction market?
 

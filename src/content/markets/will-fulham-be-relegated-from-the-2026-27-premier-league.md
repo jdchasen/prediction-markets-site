@@ -4,7 +4,7 @@ description: "Will Fulham be relegated from the 2026-27 Premier League? Odds: 14
 marketQuestion: "Will Fulham be relegated from the 2026-27 Premier League?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-01
+lastUpdated: 2026-12-02
 expiryDate: 2027-07-01
 tags: ["polymarket", "sports"]
 polymarketYes: 14.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-fulham-be-relegated-from-premi
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 9% YES
+- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 8% YES
 - [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Fulham be relegated from the 2026-27 Premier League?"?
 
-As of December 01, 2026, Polymarket prices YES at 14.5%.
+As of December 02, 2026, Polymarket prices YES at 14.5%.
 
 ### Where can I trade on this prediction market?
 

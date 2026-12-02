@@ -3,8 +3,8 @@ title: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awar
 description: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sebastian Stan be nominated for Best Actor at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
 polymarketYes: 4.0

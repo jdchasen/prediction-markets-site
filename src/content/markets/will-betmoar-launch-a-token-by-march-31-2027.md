@@ -3,8 +3,8 @@ title: "Will Betmoar launch a token by March 31, 2027?"
 description: "Will Betmoar launch a token by March 31, 2027? Odds: 12.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Betmoar launch a token by March 31, 2027?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2027-04-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 12.5

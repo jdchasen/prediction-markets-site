@@ -3,8 +3,8 @@ title: "Will the average Ornn H200 rental price in March 2027 be above $9.00?"
 description: "Will the average Ornn H200 rental price in March 2027 be above $9.00? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn H200 rental price in March 2027 be above $9.00?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 15.5

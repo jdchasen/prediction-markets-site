@@ -4,7 +4,7 @@ description: "Will Beauty And A Beat – Justin Bieber & Nicki Minaj be the #2 s
 marketQuestion: "Will Beauty And A Beat – Justin Bieber & Nicki Minaj be the #2 song for 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-01
+lastUpdated: 2026-12-02
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.2
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-beauty-and-a-beat-justin-biebe
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
+- [Will David Lisnard win the 2027 French presidential election?](/odds/will-david-lisnard-win-the-2027-french-presidential-election) — 27% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Beauty And A Beat – Justin Bieber & Nicki Minaj be the #2 song for 2026?"?
 
-As of December 01, 2026, Polymarket prices YES at 0.2%.
+As of December 02, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 

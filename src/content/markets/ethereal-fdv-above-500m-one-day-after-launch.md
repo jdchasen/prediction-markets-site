@@ -3,8 +3,8 @@ title: "Ethereal FDV above $500M one day after launch?"
 description: "Ethereal FDV above $500M one day after launch? Odds: 11.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Ethereal FDV above $500M one day after launch?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2028-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 11.7

@@ -4,12 +4,12 @@ description: "Will Texas Tech win the 2027 NCAA Men's Basketball National Champi
 marketQuestion: "Will Texas Tech win the 2027 NCAA Men's Basketball National Championship?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-01
+lastUpdated: 2026-12-02
 expiryDate: 2027-04-20
 tags: ["politics", "polymarket"]
 polymarketYes: 5.1
-polymarketNo: 94.8
-polymarketVolume: 9899
+polymarketNo: 94.9
+polymarketVolume: 9912
 polymarketUrl: "https://polymarket.com/event/will-texas-tech-win-the-2027-ncaa-mens-basketball-national-championship"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-texas-tech-win-the-2027-ncaa-m
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.1% | 94.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 5.1% | 94.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
+- [Will David Lisnard win the 2027 French presidential election?](/odds/will-david-lisnard-win-the-2027-french-presidential-election) — 27% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Texas Tech win the 2027 NCAA Men's Basketball National Championship?"?
 
-As of December 01, 2026, Polymarket prices YES at 5.1%.
+As of December 02, 2026, Polymarket prices YES at 5.1%.
 
 ### Where can I trade on this prediction market?
 

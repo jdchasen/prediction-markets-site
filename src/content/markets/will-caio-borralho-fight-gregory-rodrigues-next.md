@@ -3,8 +3,8 @@ title: "Will Caio Borralho fight Gregory Rodrigues next?"
 description: "Will Caio Borralho fight Gregory Rodrigues next? Odds: 23.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Caio Borralho fight Gregory Rodrigues next?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2027-08-23
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 23.3

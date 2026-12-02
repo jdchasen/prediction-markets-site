@@ -3,8 +3,8 @@ title: "Russia x Ukraine energy ceasefire agreement by June 30, 2027?"
 description: "Russia x Ukraine energy ceasefire agreement by June 30, 2027? Odds: 54.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Russia x Ukraine energy ceasefire agreement by June 30, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2027-07-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 54.5

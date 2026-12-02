@@ -3,8 +3,8 @@ title: "Will Borussia Dortmund be the 2026-27 Bundesliga champion?"
 description: "Will Borussia Dortmund be the 2026-27 Bundesliga champion? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Borussia Dortmund be the 2026-27 Bundesliga champion?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 tags: ["politics", "polymarket"]
 polymarketYes: 18.0
 polymarketNo: 82.0

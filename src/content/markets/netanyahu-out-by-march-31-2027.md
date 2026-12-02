@@ -3,8 +3,8 @@ title: "Netanyahu out by March 31, 2027?"
 description: "Netanyahu out by March 31, 2027? Odds: 87.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Netanyahu out by March 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-01
+status: "settled"
+lastUpdated: 2026-12-02
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 87.5

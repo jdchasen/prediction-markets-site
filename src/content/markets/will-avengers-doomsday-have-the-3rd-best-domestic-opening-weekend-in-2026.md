@@ -1,15 +1,15 @@
 ---
 title: "Will Avengers: Doomsday have the 3rd best domestic opening weekend in 2026?"
-description: "Will Avengers: Doomsday have the 3rd best domestic opening weekend in 2026? Odds: 0.6% YES on Polymarket. See live prices and trade this market."
+description: "Will Avengers: Doomsday have the 3rd best domestic opening weekend in 2026? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Avengers: Doomsday have the 3rd best domestic opening weekend in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-01
+lastUpdated: 2026-12-02
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 0.6
-polymarketNo: 99.4
-polymarketVolume: 9946
+polymarketYes: 0.4
+polymarketNo: 99.6
+polymarketVolume: 9961
 polymarketUrl: "https://polymarket.com/event/will-avengers-doomsday-have-the-3rd-best-domestic-opening-weekend-in-2026-20260722232204882"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-avengers-doomsday-have-the-3rd
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.6% | 99.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.4% | 99.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
+- [Will David Lisnard win the 2027 French presidential election?](/odds/will-david-lisnard-win-the-2027-french-presidential-election) — 27% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Avengers: Doomsday have the 3rd best domestic opening weekend in 2026?"?
 
-As of December 01, 2026, Polymarket prices YES at 0.6%.
+As of December 02, 2026, Polymarket prices YES at 0.4%.
 
 ### Where can I trade on this prediction market?
 
