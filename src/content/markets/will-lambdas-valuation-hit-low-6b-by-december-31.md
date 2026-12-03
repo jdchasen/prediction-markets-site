@@ -1,14 +1,14 @@
 ---
 title: "Will Lambda's valuation hit (LOW) $6B by December 31?"
-description: "Will Lambda's valuation hit (LOW) $6B by December 31? Odds: 5.9% YES on Polymarket. See live prices and trade this market."
+description: "Will Lambda's valuation hit (LOW) $6B by December 31? Odds: 5.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Lambda's valuation hit (LOW) $6B by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-03
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]
-polymarketYes: 5.9
-polymarketNo: 94.1
+polymarketYes: 5.8
+polymarketNo: 94.2
 polymarketVolume: 9963
 polymarketUrl: "https://polymarket.com/event/will-lambdas-valuation-hit-low-6b-by-december-31"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-lambdas-valuation-hit-low-6b-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.9% | 94.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 5.8% | 94.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will the US officially declare war on Iran by December 31, 2026?](/odds/will-the-us-officially-declare-war-on-iran-by-december-31-2026) — 1% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
+- [Angers: Elsa Jacquemot vs Aliona Falei](/odds/angers-elsa-jacquemot-vs-aliona-falei) — 14% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Lambda's valuation hit (LOW) $6B by December 31?"?
 
-As of December 03, 2026, Polymarket prices YES at 5.9%.
+As of December 03, 2026, Polymarket prices YES at 5.8%.
 
 ### Where can I trade on this prediction market?
 

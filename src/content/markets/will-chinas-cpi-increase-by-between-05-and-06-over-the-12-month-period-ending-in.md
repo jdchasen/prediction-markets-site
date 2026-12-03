@@ -3,7 +3,7 @@ title: "Will China’s CPI increase by between 0.5% and 0.6% over the 12 month p
 description: "Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026? Odds: 61.0% YES on Polymarket. See live prices and trade..."
 marketQuestion: "Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2026-12-09
 tags: ["economics", "polymarket"]

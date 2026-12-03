@@ -3,7 +3,7 @@ title: "Will Sui reach $1.80 before 2027?"
 description: "Will Sui reach $1.80 before 2027? Odds: 2.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sui reach $1.80 before 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"
 description: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs? Odds: 1.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Indiana be a top 4 seed in the 2027 College Football Playoffs?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 tags: ["politics", "polymarket"]
 polymarketYes: 1.3

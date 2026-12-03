@@ -3,7 +3,7 @@ title: "US x Iran effective ceasefire continues through December 7, 2026?"
 description: "US x Iran effective ceasefire continues through December 7, 2026? Odds: 68.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "US x Iran effective ceasefire continues through December 7, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2026-12-07
 tags: ["politics", "polymarket"]

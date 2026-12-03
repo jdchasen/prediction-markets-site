@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 13.5
 polymarketNo: 86.5
-polymarketVolume: 99461
+polymarketVolume: 99481
 polymarketUrl: "https://polymarket.com/event/base-fdv-above-8b-one-day-after-launch-457-246"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/base-fdv-above-8b-one-day-after-lau
 
 ## Related Markets
 
-- [Will Bitcoin dip to $50,000 by December 31, 2026?](/odds/will-bitcoin-dip-to-50000-by-december-31-2026) — 80% YES
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Will Abstract launch a token by March 31, 2027?](/odds/will-abstract-launch-a-token-by-march-31-2027) — 4% YES
 
 ## Frequently Asked Questions
 

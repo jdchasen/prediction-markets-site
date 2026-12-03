@@ -1,15 +1,15 @@
 ---
 title: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?"
-description: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season? Odds: 91.9% YES on Polymarket. See live prices and trade this market."
+description: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season? Odds: 93.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-03
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
-polymarketYes: 91.9
-polymarketNo: 8.1
-polymarketVolume: 9923
+polymarketYes: 93.0
+polymarketNo: 7.0
+polymarketVolume: 9927
 polymarketUrl: "https://polymarket.com/event/jamarr-chase-1000-receiving-yards-2026-27"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/jamarr-chase-1000-receiving-yards-2
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 91.9% | 8.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 93.0% | 7.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Will Como win the 2026-27 UEFA Champions League Championship?](/odds/will-como-win-the-2026-27-uefa-champions-league-championship) — 2% YES
+- [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of December 03, 2026, Polymarket prices YES at 91.9%.
+As of December 03, 2026, Polymarket prices YES at 93.0%.
 
 ### Where can I trade on this prediction market?
 

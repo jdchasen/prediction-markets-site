@@ -3,7 +3,7 @@ title: "Will Hyperbeat launch a token by December 31, 2026?"
 description: "Will Hyperbeat launch a token by December 31, 2026? Odds: 5.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Hyperbeat launch a token by December 31, 2026?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]

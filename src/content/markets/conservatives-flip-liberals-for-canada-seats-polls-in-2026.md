@@ -3,7 +3,7 @@ title: "Conservatives flip Liberals for Canada Seats Polls in 2026?"
 description: "Conservatives flip Liberals for Canada Seats Polls in 2026? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Conservatives flip Liberals for Canada Seats Polls in 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Evangeline Lilly as the Wasp?"
 description: "Evangeline Lilly as the Wasp? Odds: 13.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Evangeline Lilly as the Wasp?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

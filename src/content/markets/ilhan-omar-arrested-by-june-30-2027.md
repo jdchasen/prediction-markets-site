@@ -3,7 +3,7 @@ title: "Ilhan Omar arrested by June 30, 2027?"
 description: "Ilhan Omar arrested by June 30, 2027? Odds: 34.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Ilhan Omar arrested by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

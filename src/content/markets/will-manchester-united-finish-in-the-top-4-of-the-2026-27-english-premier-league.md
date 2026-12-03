@@ -3,7 +3,7 @@ title: "Will Manchester United finish in the top 4 of the 2026-27 English Premie
 description: "Will Manchester United finish in the top 4 of the 2026-27 English Premier League season? Odds: 5.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Manchester United finish in the top 4 of the 2026-27 English Premier League season?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-05-30
 tags: ["polymarket", "sports"]

@@ -21,8 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 
 ## Related Markets
 
-- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 17% YES
-- [Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?](/odds/will-chinas-cpi-increase-by-between-05-and-06-over-the-12-month-period-ending-in) — 61% YES
+- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 16% YES
 - [Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?](/odds/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-) — 2% YES
 
 ## Frequently Asked Questions

@@ -3,7 +3,7 @@ title: "Will the US officially declare war on Iran by December 31, 2026?"
 description: "Will the US officially declare war on Iran by December 31, 2026? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the US officially declare war on Iran by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will the Vancouver Canucks finish the 2026-27 regular season with the fe
 description: "Will the Vancouver Canucks finish the 2026-27 regular season with the fewest points? Odds: 74.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Vancouver Canucks finish the 2026-27 regular season with the fewest points?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2027-04-30
 tags: ["politics", "polymarket"]

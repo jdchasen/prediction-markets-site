@@ -3,7 +3,7 @@ title: "Will Liberty Flames Win the 2026 Conference USA Championship?"
 description: "Will Liberty Flames Win the 2026 Conference USA Championship? Odds: 82.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Liberty Flames Win the 2026 Conference USA Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-03
 expiryDate: 2026-12-19
 tags: ["politics", "polymarket"]
