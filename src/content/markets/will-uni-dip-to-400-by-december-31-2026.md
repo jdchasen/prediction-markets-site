@@ -3,8 +3,8 @@ title: "Will UNI dip to $4.00 by December 31, 2026?"
 description: "Will UNI dip to $4.00 by December 31, 2026? Odds: 44.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will UNI dip to $4.00 by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 44.0

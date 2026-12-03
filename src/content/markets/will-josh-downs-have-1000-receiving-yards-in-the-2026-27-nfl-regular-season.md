@@ -1,14 +1,14 @@
 ---
 title: "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?"
-description: "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season? Odds: 9.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-03
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
-polymarketYes: 8.5
-polymarketNo: 91.5
+polymarketYes: 9.5
+polymarketNo: 90.5
 polymarketVolume: 9988
 polymarketUrl: "https://polymarket.com/event/josh-downs-1000-receiving-yards-2026-27"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/josh-downs-1000-receiving-yards-202
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 8.5% | 91.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 9.5% | 90.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Fulham be relegated from the 2026-27 Premier League?](/odds/will-fulham-be-relegated-from-the-2026-27-premier-league) — 14% YES
-- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Como win the 2026-27 UEFA Champions League Championship?](/odds/will-como-win-the-2026-27-uefa-champions-league-championship) — 2% YES
+- [Will Manchester United finish in the top 4 of the 2026-27 English Premier League season?](/odds/will-manchester-united-finish-in-the-top-4-of-the-2026-27-english-premier-league) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of December 02, 2026, Polymarket prices YES at 8.5%.
+As of December 03, 2026, Polymarket prices YES at 9.5%.
 
 ### Where can I trade on this prediction market?
 

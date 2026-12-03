@@ -3,8 +3,8 @@ title: "Will You Can See Everything win Best Picture at the 99th Academy Awards?
 description: "Will You Can See Everything win Best Picture at the 99th Academy Awards? Odds: 34.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will You Can See Everything win Best Picture at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
 polymarketYes: 34.4

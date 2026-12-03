@@ -4,7 +4,7 @@ description: "Probable FDV above $50M one day after launch? Odds: 10.5% YES on P
 marketQuestion: "Probable FDV above $50M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-03
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 10.5
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 ## Related Markets
 
+- [Will Bitcoin dip to $50,000 by December 31, 2026?](/odds/will-bitcoin-dip-to-50000-by-december-31-2026) — 80% YES
 - [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Base FDV above $8B one day after launch?](/odds/base-fdv-above-8b-one-day-after-launch) — 14% YES
-- [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Probable FDV above $50M one day after launch?"?
 
-As of December 02, 2026, Polymarket prices YES at 10.5%.
+As of December 03, 2026, Polymarket prices YES at 10.5%.
 
 ### Where can I trade on this prediction market?
 

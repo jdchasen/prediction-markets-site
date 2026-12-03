@@ -3,8 +3,8 @@ title: "Will Hy4 debut at a score of at least 1460 by June 30, 2027?"
 description: "Will Hy4 debut at a score of at least 1460 by June 30, 2027? Odds: 63.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Hy4 debut at a score of at least 1460 by June 30, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 63.5

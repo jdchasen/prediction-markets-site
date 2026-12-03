@@ -3,8 +3,8 @@ title: "Will the 10-year Treasury yield hit 5.3% before 2027?"
 description: "Will the 10-year Treasury yield hit 5.3% before 2027? Odds: 23.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the 10-year Treasury yield hit 5.3% before 2027?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["economics", "polymarket"]
 polymarketYes: 23.4

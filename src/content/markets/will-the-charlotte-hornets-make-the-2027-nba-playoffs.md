@@ -3,13 +3,13 @@ title: "Will the Charlotte Hornets make the 2027 NBA Playoffs?"
 description: "Will the Charlotte Hornets make the 2027 NBA Playoffs? Odds: 12.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Charlotte Hornets make the 2027 NBA Playoffs?"
 category: "sports"
-status: "settled"
-lastUpdated: 2026-12-02
+status: "active"
+lastUpdated: 2026-12-03
 expiryDate: 2027-05-16
 tags: ["polymarket", "sports"]
 polymarketYes: 12.5
 polymarketNo: 87.5
-polymarketVolume: 9892
+polymarketVolume: 9930
 polymarketUrl: "https://polymarket.com/event/will-the-charlotte-hornets-make-the-2027-nba-playoffs-20260708210742376"
 ---
 
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-the-charlotte-hornets-make-the
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 8% YES
-- [Will Fulham be relegated from the 2026-27 Premier League?](/odds/will-fulham-be-relegated-from-the-2026-27-premier-league) — 14% YES
+- [Will Como win the 2026-27 UEFA Champions League Championship?](/odds/will-como-win-the-2026-27-uefa-champions-league-championship) — 2% YES
+- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Charlotte Hornets make the 2027 NBA Playoffs?"?
 
-As of December 02, 2026, Polymarket prices YES at 12.5%.
+As of December 03, 2026, Polymarket prices YES at 12.5%.
 
 ### Where can I trade on this prediction market?
 

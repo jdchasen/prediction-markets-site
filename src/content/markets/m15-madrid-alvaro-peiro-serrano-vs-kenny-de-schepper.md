@@ -3,8 +3,8 @@ title: "M15 Madrid: Alvaro Peiro Serrano vs Kenny De Schepper"
 description: "M15 Madrid: Alvaro Peiro Serrano vs Kenny De Schepper Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "M15 Madrid: Alvaro Peiro Serrano vs Kenny De Schepper"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2026-12-09
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1

@@ -3,8 +3,8 @@ title: "Will David Lisnard win the 2027 French presidential election?"
 description: "Will David Lisnard win the 2027 French presidential election? Odds: 27.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will David Lisnard win the 2027 French presidential election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-04-19
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 27.1

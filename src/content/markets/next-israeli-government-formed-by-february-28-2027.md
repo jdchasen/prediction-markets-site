@@ -3,8 +3,8 @@ title: "Next Israeli government formed by February 28, 2027?"
 description: "Next Israeli government formed by February 28, 2027? Odds: 90.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Next Israeli government formed by February 28, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-03-01
 tags: ["politics", "polymarket"]
 polymarketYes: 90.0

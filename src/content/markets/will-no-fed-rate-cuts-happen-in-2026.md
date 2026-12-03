@@ -3,8 +3,8 @@ title: "Will no Fed rate cuts happen in 2026?"
 description: "Will no Fed rate cuts happen in 2026? Odds: 99.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will no Fed rate cuts happen in 2026?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 99.2

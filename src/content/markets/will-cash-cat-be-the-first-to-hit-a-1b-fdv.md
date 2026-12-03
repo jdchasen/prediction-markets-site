@@ -1,14 +1,14 @@
 ---
 title: "Will Cash Cat be the first to hit a $1B FDV?"
-description: "Will Cash Cat be the first to hit a $1B FDV? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
+description: "Will Cash Cat be the first to hit a $1B FDV? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Cash Cat be the first to hit a $1B FDV?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-03
 expiryDate: 2026-12-26
 tags: ["crypto", "polymarket"]
-polymarketYes: 1.8
-polymarketNo: 98.2
+polymarketYes: 1.6
+polymarketNo: 98.4
 polymarketVolume: 99660
 polymarketUrl: "https://polymarket.com/event/will-cash-cat-be-the-first-to-hit-a-1b-fdv"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-cash-cat-be-the-first-to-hit-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.8% | 98.2% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.6% | 98.4% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
+- [Will Bitcoin dip to $50,000 by December 31, 2026?](/odds/will-bitcoin-dip-to-50000-by-december-31-2026) — 80% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Base FDV above $8B one day after launch?](/odds/base-fdv-above-8b-one-day-after-launch) — 14% YES
-- [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Cash Cat be the first to hit a $1B FDV?"?
 
-As of December 02, 2026, Polymarket prices YES at 1.8%.
+As of December 03, 2026, Polymarket prices YES at 1.6%.
 
 ### Where can I trade on this prediction market?
 

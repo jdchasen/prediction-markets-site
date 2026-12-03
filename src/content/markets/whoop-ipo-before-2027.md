@@ -4,7 +4,7 @@ description: "WHOOP IPO before 2027? Odds: 1.3% YES on Polymarket. See live pric
 marketQuestion: "WHOOP IPO before 2027?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-02
+lastUpdated: 2026-12-03
 expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 1.3
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/whoop-ipo-before-2027"
 
 ### What are the current odds for "WHOOP IPO before 2027?"?
 
-As of December 02, 2026, Polymarket prices YES at 1.3%.
+As of December 03, 2026, Polymarket prices YES at 1.3%.
 
 ### Where can I trade on this prediction market?
 

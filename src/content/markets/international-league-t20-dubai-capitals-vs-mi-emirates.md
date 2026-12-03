@@ -3,8 +3,8 @@ title: "International League T20: Dubai Capitals vs Mi Emirates"
 description: "International League T20: Dubai Capitals vs Mi Emirates Odds: 31.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "International League T20: Dubai Capitals vs Mi Emirates"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-02
+status: "settled"
+lastUpdated: 2026-12-03
 expiryDate: 2026-12-09
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 31.0
