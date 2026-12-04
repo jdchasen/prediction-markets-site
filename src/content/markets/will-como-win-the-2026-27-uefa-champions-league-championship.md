@@ -4,12 +4,12 @@ description: "Will Como win the 2026-27 UEFA Champions League Championship? Odds
 marketQuestion: "Will Como win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
 polymarketYes: 1.6
 polymarketNo: 98.5
-polymarketVolume: 992556
+polymarketVolume: 997006
 polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-uefa-champions-league-championship-20260701202025559"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-uefa-cham
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.6% | 98.5% | $993K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.6% | 98.5% | $997K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-uefa-cham
 
 ### What are the current odds for "Will Como win the 2026-27 UEFA Champions League Championship?"?
 
-As of December 03, 2026, Polymarket prices YES at 1.6%.
+As of December 04, 2026, Polymarket prices YES at 1.6%.
 
 ### Where can I trade on this prediction market?
 

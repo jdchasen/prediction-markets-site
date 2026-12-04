@@ -3,8 +3,8 @@ title: "Will MrBeast's next video get between 60 and 70 million views on week 1?
 description: "Will MrBeast's next video get between 60 and 70 million views on week 1? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will MrBeast's next video get between 60 and 70 million views on week 1?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-03
+status: "settled"
+lastUpdated: 2026-12-04
 expiryDate: 2026-12-07
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1

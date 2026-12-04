@@ -4,7 +4,7 @@ description: "Will Putin meet with Zelenskyy by June 30, 2027? Odds: 13.5% YES o
 marketQuestion: "Will Putin meet with Zelenskyy by June 30, 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 13.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-putin-meet-with-zelenskyy-by-j
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Angers: Elsa Jacquemot vs Aliona Falei](/odds/angers-elsa-jacquemot-vs-aliona-falei) — 14% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Putin meet with Zelenskyy by June 30, 2027?"?
 
-As of December 03, 2026, Polymarket prices YES at 13.5%.
+As of December 04, 2026, Polymarket prices YES at 13.5%.
 
 ### Where can I trade on this prediction market?
 

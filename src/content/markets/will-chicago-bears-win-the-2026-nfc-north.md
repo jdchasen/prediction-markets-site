@@ -1,15 +1,15 @@
 ---
 title: "Will Chicago Bears win the 2026 NFC North?"
-description: "Will Chicago Bears win the 2026 NFC North? Odds: 42.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Chicago Bears win the 2026 NFC North? Odds: 44.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Chicago Bears win the 2026 NFC North?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2027-01-18
 tags: ["politics", "polymarket"]
-polymarketYes: 42.0
-polymarketNo: 58.0
-polymarketVolume: 99321
+polymarketYes: 44.0
+polymarketNo: 56.0
+polymarketVolume: 99361
 polymarketUrl: "https://polymarket.com/event/will-chicago-bears-win-the-2026-nfc-north"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-chicago-bears-win-the-2026-nfc
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 42.0% | 58.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 44.0% | 56.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Angers: Elsa Jacquemot vs Aliona Falei](/odds/angers-elsa-jacquemot-vs-aliona-falei) — 14% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Chicago Bears win the 2026 NFC North?"?
 
-As of December 03, 2026, Polymarket prices YES at 42.0%.
+As of December 04, 2026, Polymarket prices YES at 44.0%.
 
 ### Where can I trade on this prediction market?
 

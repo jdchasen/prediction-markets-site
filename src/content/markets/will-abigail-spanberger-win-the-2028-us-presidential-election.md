@@ -3,8 +3,8 @@ title: "Will Abigail Spanberger win the 2028 US Presidential Election?"
 description: "Will Abigail Spanberger win the 2028 US Presidential Election? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Abigail Spanberger win the 2028 US Presidential Election?"
 category: "politics"
-status: "settled"
-lastUpdated: 2026-12-03
+status: "active"
+lastUpdated: 2026-12-04
 expiryDate: 2028-11-08
 tags: ["ai", "elections", "politics", "polymarket"]
 polymarketYes: 0.1
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-abigail-spanberger-win-the-202
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will the US officially declare war on Iran by December 31, 2026?](/odds/will-the-us-officially-declare-war-on-iran-by-december-31-2026) — 1% YES
+- [Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?](/odds/will-the-fed-decide-differently-in-the-next-three-decisions-sepoctdec) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Abigail Spanberger win the 2028 US Presidential Election?"?
 
-As of December 03, 2026, Polymarket prices YES at 0.1%.
+As of December 04, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

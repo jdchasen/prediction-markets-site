@@ -1,14 +1,14 @@
 ---
 title: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"
-description: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting? Odds: 16.5% YES on Polymarket. See live prices and..."
+description: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting? Odds: 17.0% YES on Polymarket. See live prices and..."
 marketQuestion: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2027-01-22
 tags: ["economics", "polymarket"]
-polymarketYes: 16.5
-polymarketNo: 83.5
+polymarketYes: 17.0
+polymarketNo: 83.0
 polymarketVolume: 9993
 polymarketUrl: "https://polymarket.com/event/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-bps-at-the-january-2027-meeting"
 ---
@@ -17,18 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-bank-of-japan-increase-the
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 16.5% | 83.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 17.0% | 83.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 6% YES
+- [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 13% YES
 - [Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?](/odds/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"?
 
-As of December 03, 2026, Polymarket prices YES at 16.5%.
+As of December 04, 2026, Polymarket prices YES at 17.0%.
 
 ### Where can I trade on this prediction market?
 

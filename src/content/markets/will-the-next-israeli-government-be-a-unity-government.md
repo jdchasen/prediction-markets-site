@@ -3,8 +3,8 @@ title: "Will the next Israeli government be a unity government?"
 description: "Will the next Israeli government be a unity government? Odds: 28.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the next Israeli government be a unity government?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-03
+status: "settled"
+lastUpdated: 2026-12-04
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 28.7

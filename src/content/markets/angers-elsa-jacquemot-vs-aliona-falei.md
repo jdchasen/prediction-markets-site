@@ -3,8 +3,8 @@ title: "Angers: Elsa Jacquemot vs Aliona Falei"
 description: "Angers: Elsa Jacquemot vs Aliona Falei Odds: 14.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Angers: Elsa Jacquemot vs Aliona Falei"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-03
+status: "settled"
+lastUpdated: 2026-12-04
 expiryDate: 2026-12-09
 tags: ["politics", "polymarket"]
 polymarketYes: 14.5

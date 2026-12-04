@@ -4,12 +4,12 @@ description: "Base FDV above $8B one day after launch? Odds: 13.5% YES on Polyma
 marketQuestion: "Base FDV above $8B one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 13.5
 polymarketNo: 86.5
-polymarketVolume: 99481
+polymarketVolume: 99501
 polymarketUrl: "https://polymarket.com/event/base-fdv-above-8b-one-day-after-launch-457-246"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/base-fdv-above-8b-one-day-after-lau
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 13.5% | 86.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 13.5% | 86.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 4% YES
 - [Will Abstract launch a token by March 31, 2027?](/odds/will-abstract-launch-a-token-by-march-31-2027) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Base FDV above $8B one day after launch?"?
 
-As of December 03, 2026, Polymarket prices YES at 13.5%.
+As of December 04, 2026, Polymarket prices YES at 13.5%.
 
 ### Where can I trade on this prediction market?
 

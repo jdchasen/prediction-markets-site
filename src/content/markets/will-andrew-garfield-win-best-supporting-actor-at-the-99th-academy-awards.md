@@ -3,8 +3,8 @@ title: "Will Andrew Garfield win Best Supporting Actor at the 99th Academy Award
 description: "Will Andrew Garfield win Best Supporting Actor at the 99th Academy Awards? Odds: 42.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Andrew Garfield win Best Supporting Actor at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-03
+status: "settled"
+lastUpdated: 2026-12-04
 expiryDate: 2027-07-01
 tags: ["entertainment", "polymarket"]
 polymarketYes: 42.5

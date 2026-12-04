@@ -3,13 +3,13 @@ title: "Will the Fed decide differently in the next three decisions (Sep–Oct�
 description: "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?"
 category: "politics"
-status: "settled"
-lastUpdated: 2026-12-03
+status: "active"
+lastUpdated: 2026-12-04
 expiryDate: 2026-12-09
 tags: ["federal-reserve", "politics", "polymarket"]
 polymarketYes: 0.2
 polymarketNo: 99.8
-polymarketVolume: 99052
+polymarketVolume: 99947
 polymarketUrl: "https://polymarket.com/event/will-the-fed-decide-differently-in-the-next-three-decisions-sepoctdec"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-fed-decide-differently-in-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.2% | 99.8% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.2% | 99.8% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will the US officially declare war on Iran by December 31, 2026?](/odds/will-the-us-officially-declare-war-on-iran-by-december-31-2026) — 1% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?"?
 
-As of December 03, 2026, Polymarket prices YES at 0.2%.
+As of December 04, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 

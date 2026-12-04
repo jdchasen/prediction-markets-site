@@ -3,8 +3,8 @@ title: "Will Cash Cat be the first to hit a $1B FDV?"
 description: "Will Cash Cat be the first to hit a $1B FDV? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Cash Cat be the first to hit a $1B FDV?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-03
+status: "settled"
+lastUpdated: 2026-12-04
 expiryDate: 2026-12-26
 tags: ["crypto", "polymarket"]
 polymarketYes: 1.5

@@ -4,7 +4,7 @@ description: "Will Donald Trump Jr. win the 2028 Republican presidential nominat
 marketQuestion: "Will Donald Trump Jr. win the 2028 Republican presidential nomination?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 0.9
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-r
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Angers: Elsa Jacquemot vs Aliona Falei](/odds/angers-elsa-jacquemot-vs-aliona-falei) — 14% YES
-- [Will BYD be removed from Chinese Military Companies list by June 30, 2027?](/odds/will-byd-be-removed-from-chinese-military-companies-list-by-june-30-2027) — 6% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?](/odds/will-the-fed-decide-differently-in-the-next-three-decisions-sepoctdec) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Donald Trump Jr. win the 2028 Republican presidential nomination?"?
 
-As of December 03, 2026, Polymarket prices YES at 0.9%.
+As of December 04, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

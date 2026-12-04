@@ -4,7 +4,7 @@ description: "Will Abstract launch a token by March 31, 2027? Odds: 3.6% YES on 
 marketQuestion: "Will Abstract launch a token by March 31, 2027?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2027-04-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 3.6
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-abstract-launch-a-token-by-mar
 
 ## Related Markets
 
-- [Will Cash Cat be the first to hit a $1B FDV?](/odds/will-cash-cat-be-the-first-to-hit-a-1b-fdv) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Base FDV above $8B one day after launch?](/odds/base-fdv-above-8b-one-day-after-launch) — 14% YES
+- [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Abstract launch a token by March 31, 2027?"?
 
-As of December 03, 2026, Polymarket prices YES at 3.6%.
+As of December 04, 2026, Polymarket prices YES at 3.6%.
 
 ### Where can I trade on this prediction market?
 

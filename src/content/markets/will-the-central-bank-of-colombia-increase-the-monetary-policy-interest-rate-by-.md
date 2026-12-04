@@ -4,7 +4,7 @@ description: "Will the Central Bank of Colombia increase the monetary policy int
 marketQuestion: "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2026-12-18
 tags: ["economics", "interest-rates", "polymarket"]
 polymarketYes: 1.8
@@ -21,14 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-colombia-i
 
 ## Related Markets
 
-- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 16% YES
+- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 17% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 6% YES
+- [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 13% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the December meeting?"?
 
-As of December 03, 2026, Polymarket prices YES at 1.8%.
+As of December 04, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,8 +3,8 @@ title: "Vote of confidence passes in Knesset by December 31?"
 description: "Vote of confidence passes in Knesset by December 31? Odds: 87.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Vote of confidence passes in Knesset by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-03
+status: "settled"
+lastUpdated: 2026-12-04
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 87.0

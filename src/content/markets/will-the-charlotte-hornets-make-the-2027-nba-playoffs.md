@@ -4,7 +4,7 @@ description: "Will the Charlotte Hornets make the 2027 NBA Playoffs? Odds: 12.5%
 marketQuestion: "Will the Charlotte Hornets make the 2027 NBA Playoffs?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-03
+lastUpdated: 2026-12-04
 expiryDate: 2027-05-16
 tags: ["polymarket", "sports"]
 polymarketYes: 12.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-charlotte-hornets-make-the
 
 ### What are the current odds for "Will the Charlotte Hornets make the 2027 NBA Playoffs?"?
 
-As of December 03, 2026, Polymarket prices YES at 12.5%.
+As of December 04, 2026, Polymarket prices YES at 12.5%.
 
 ### Where can I trade on this prediction market?
 
