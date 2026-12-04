@@ -3,7 +3,7 @@ title: "Will the Fed decide differently in the next three decisions (Sep–Oct�
 description: "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-04
 expiryDate: 2026-12-09
 tags: ["federal-reserve", "politics", "polymarket"]

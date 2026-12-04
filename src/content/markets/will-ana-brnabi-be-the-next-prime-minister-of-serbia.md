@@ -3,7 +3,7 @@ title: "Will Ana Brnabić be the next Prime Minister of Serbia?"
 description: "Will Ana Brnabić be the next Prime Minister of Serbia? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ana Brnabić be the next Prime Minister of Serbia?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-04
 expiryDate: 2028-07-01
 tags: ["politics", "polymarket"]

@@ -19,6 +19,10 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 |----------|-----|-----|--------|-------|
 | Polymarket | 16.9% | 83.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
+## Related Markets
+
+- [Will Olivia Wilde be nominated for Best Director at the 99th Academy Awards?](/odds/will-olivia-wilde-be-nominated-for-best-director-at-the-99th-academy-awards) — 70% YES
+
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?"?

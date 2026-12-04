@@ -1,14 +1,14 @@
 ---
 title: "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?"
-description: "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season? Odds: 5.3% YES on Polymarket. See live prices and trade this market."
+description: "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season? Odds: 4.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-04
 expiryDate: 2027-06-15
 tags: ["polymarket", "sports"]
-polymarketYes: 5.3
-polymarketNo: 94.7
+polymarketYes: 4.9
+polymarketNo: 95.1
 polymarketVolume: 9916
 polymarketUrl: "https://polymarket.com/event/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-folarin-balogun-monaco-be-the-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.3% | 94.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 4.9% | 95.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Como win the 2026-27 UEFA Champions League Championship?](/odds/will-como-win-the-2026-27-uefa-champions-league-championship) — 2% YES
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 10% YES
+- [Will Fulham be relegated from the 2026-27 Premier League?](/odds/will-fulham-be-relegated-from-the-2026-27-premier-league) — 14% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?"?
 
-As of December 04, 2026, Polymarket prices YES at 5.3%.
+As of December 04, 2026, Polymarket prices YES at 4.9%.
 
 ### Where can I trade on this prediction market?
 

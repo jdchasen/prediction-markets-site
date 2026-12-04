@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 - [Base FDV above $8B one day after launch?](/odds/base-fdv-above-8b-one-day-after-launch) — 14% YES
 - [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 4% YES
-- [Will Abstract launch a token by March 31, 2027?](/odds/will-abstract-launch-a-token-by-march-31-2027) — 4% YES
+- [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
 
 ## Frequently Asked Questions
 

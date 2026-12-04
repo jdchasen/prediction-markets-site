@@ -1,15 +1,15 @@
 ---
 title: "Will Kuwait join the Abraham Accords before 2027?"
-description: "Will Kuwait join the Abraham Accords before 2027? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
+description: "Will Kuwait join the Abraham Accords before 2027? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Kuwait join the Abraham Accords before 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-04
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 1.4
-polymarketNo: 98.7
-polymarketVolume: 99146
+polymarketYes: 1.8
+polymarketNo: 98.2
+polymarketVolume: 99356
 polymarketUrl: "https://polymarket.com/event/will-kuwait-join-the-abraham-accords-before-2027"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-kuwait-join-the-abraham-accord
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.4% | 98.7% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.8% | 98.2% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-kuwait-join-the-abraham-accord
 
 ### What are the current odds for "Will Kuwait join the Abraham Accords before 2027?"?
 
-As of December 04, 2026, Polymarket prices YES at 1.4%.
+As of December 04, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

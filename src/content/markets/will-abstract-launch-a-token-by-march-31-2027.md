@@ -3,7 +3,7 @@ title: "Will Abstract launch a token by March 31, 2027?"
 description: "Will Abstract launch a token by March 31, 2027? Odds: 3.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Abstract launch a token by March 31, 2027?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-04
 expiryDate: 2027-04-01
 tags: ["crypto", "polymarket"]

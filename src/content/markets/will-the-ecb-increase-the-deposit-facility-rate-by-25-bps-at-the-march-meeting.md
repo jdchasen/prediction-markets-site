@@ -1,15 +1,15 @@
 ---
 title: "Will the ECB increase the deposit facility rate by 25 bps at the March meeting?"
-description: "Will the ECB increase the deposit facility rate by 25 bps at the March meeting? Odds: 52.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the ECB increase the deposit facility rate by 25 bps at the March meeting? Odds: 50.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the ECB increase the deposit facility rate by 25 bps at the March meeting?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-04
 expiryDate: 2027-03-18
 tags: ["politics", "polymarket"]
-polymarketYes: 52.5
-polymarketNo: 47.5
-polymarketVolume: 9826
+polymarketYes: 50.5
+polymarketNo: 49.5
+polymarketVolume: 9862
 polymarketUrl: "https://polymarket.com/event/will-the-ecb-increase-the-deposit-facility-rate-by-25-bps-at-the-march-2027-meeting"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-ecb-increase-the-deposit-f
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 52.5% | 47.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 50.5% | 49.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-ecb-increase-the-deposit-f
 
 ### What are the current odds for "Will the ECB increase the deposit facility rate by 25 bps at the March meeting?"?
 
-As of December 04, 2026, Polymarket prices YES at 52.5%.
+As of December 04, 2026, Polymarket prices YES at 50.5%.
 
 ### Where can I trade on this prediction market?
 

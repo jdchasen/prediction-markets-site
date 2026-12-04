@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-adam-hamilton-win-the-2028-dem
 ## Related Markets
 
 - [Will Como win the 2026-27 UEFA Champions League Championship?](/odds/will-como-win-the-2026-27-uefa-champions-league-championship) — 2% YES
-- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 10% YES
 - [Will Fulham be relegated from the 2026-27 Premier League?](/odds/will-fulham-be-relegated-from-the-2026-27-premier-league) — 14% YES
+- [Will Josh Downs have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-josh-downs-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 10% YES
 
 ## Frequently Asked Questions
 

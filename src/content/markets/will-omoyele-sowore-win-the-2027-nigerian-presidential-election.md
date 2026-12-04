@@ -3,7 +3,7 @@ title: "Will Omoyele Sowore win the 2027 Nigerian Presidential Election?"
 description: "Will Omoyele Sowore win the 2027 Nigerian Presidential Election? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Omoyele Sowore win the 2027 Nigerian Presidential Election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-04
 expiryDate: 2027-01-17
 tags: ["elections", "politics", "polymarket"]

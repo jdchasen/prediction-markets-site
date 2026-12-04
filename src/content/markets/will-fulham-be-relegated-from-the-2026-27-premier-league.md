@@ -9,7 +9,7 @@ expiryDate: 2027-07-01
 tags: ["polymarket", "sports"]
 polymarketYes: 14.5
 polymarketNo: 85.5
-polymarketVolume: 9973
+polymarketVolume: 9992
 polymarketUrl: "https://polymarket.com/event/will-fulham-be-relegated-from-premier-league-2026-27"
 ---
 

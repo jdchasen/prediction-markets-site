@@ -1,14 +1,14 @@
 ---
 title: "Will Justin Bieber release an album in 2026?"
-description: "Will Justin Bieber release an album in 2026? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Justin Bieber release an album in 2026? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Justin Bieber release an album in 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-04
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 1.5
-polymarketNo: 98.6
+polymarketYes: 1.1
+polymarketNo: 98.9
 polymarketVolume: 9920
 polymarketUrl: "https://polymarket.com/event/will-justin-bieber-release-an-album-in-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-justin-bieber-release-an-album
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.5% | 98.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 98.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-justin-bieber-release-an-album
 
 ### What are the current odds for "Will Justin Bieber release an album in 2026?"?
 
-As of December 04, 2026, Polymarket prices YES at 1.5%.
+As of December 04, 2026, Polymarket prices YES at 1.1%.
 
 ### Where can I trade on this prediction market?
 

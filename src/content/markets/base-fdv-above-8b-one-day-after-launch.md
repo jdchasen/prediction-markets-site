@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 13.5
 polymarketNo: 86.5
-polymarketVolume: 99501
+polymarketVolume: 99652
 polymarketUrl: "https://polymarket.com/event/base-fdv-above-8b-one-day-after-launch-457-246"
 ---
 
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/base-fdv-above-8b-one-day-after-lau
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 4% YES
-- [Will Abstract launch a token by March 31, 2027?](/odds/will-abstract-launch-a-token-by-march-31-2027) — 4% YES
+- [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
 
 ## Frequently Asked Questions
 

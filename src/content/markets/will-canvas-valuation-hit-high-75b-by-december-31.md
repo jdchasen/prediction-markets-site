@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 1.8
 polymarketNo: 98.2
-polymarketVolume: 9916
+polymarketVolume: 9936
 polymarketUrl: "https://polymarket.com/event/will-canvas-valuation-hit-high-75b-by-december-31"
 ---
 

@@ -9,7 +9,7 @@ expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]
 polymarketYes: 30.5
 polymarketNo: 69.5
-polymarketVolume: 9959
+polymarketVolume: 9991
 polymarketUrl: "https://polymarket.com/event/will-coreweave-default-before-2028-1"
 ---
 

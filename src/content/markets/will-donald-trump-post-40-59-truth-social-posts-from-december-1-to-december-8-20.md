@@ -3,7 +3,7 @@ title: "Will Donald Trump post 40-59 Truth Social posts from December 1 to Decem
 description: "Will Donald Trump post 40-59 Truth Social posts from December 1 to December 8, 2026? Odds: 32.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Donald Trump post 40-59 Truth Social posts from December 1 to December 8, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-04
 expiryDate: 2026-12-08
 tags: ["politics", "polymarket", "trump"]
