@@ -3,8 +3,8 @@ title: "Will the Democrats win Texas in the 2028 Presidential Election?"
 description: "Will the Democrats win Texas in the 2028 Presidential Election? Odds: 40.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Democrats win Texas in the 2028 Presidential Election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-04
+status: "settled"
+lastUpdated: 2026-12-05
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 40.5

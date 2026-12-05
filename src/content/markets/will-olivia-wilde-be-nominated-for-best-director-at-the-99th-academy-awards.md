@@ -3,8 +3,8 @@ title: "Will Olivia Wilde be nominated for Best Director at the 99th Academy Awa
 description: "Will Olivia Wilde be nominated for Best Director at the 99th Academy Awards? Odds: 70.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Olivia Wilde be nominated for Best Director at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-04
+status: "settled"
+lastUpdated: 2026-12-05
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
 polymarketYes: 70.0

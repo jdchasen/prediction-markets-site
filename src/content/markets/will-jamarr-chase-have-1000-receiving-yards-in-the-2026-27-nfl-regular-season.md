@@ -1,14 +1,14 @@
 ---
 title: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?"
-description: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season? Odds: 92.7% YES on Polymarket. See live prices and trade this market."
+description: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season? Odds: 92.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-04
+lastUpdated: 2026-12-05
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
-polymarketYes: 92.7
-polymarketNo: 7.3
+polymarketYes: 92.6
+polymarketNo: 7.4
 polymarketVolume: 9935
 polymarketUrl: "https://polymarket.com/event/jamarr-chase-1000-receiving-yards-2026-27"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/jamarr-chase-1000-receiving-yards-2
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 92.7% | 7.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 92.6% | 7.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/jamarr-chase-1000-receiving-yards-2
 
 ### What are the current odds for "Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of December 04, 2026, Polymarket prices YES at 92.7%.
+As of December 05, 2026, Polymarket prices YES at 92.6%.
 
 ### Where can I trade on this prediction market?
 

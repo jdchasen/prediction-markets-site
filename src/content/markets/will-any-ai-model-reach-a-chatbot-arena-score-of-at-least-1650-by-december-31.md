@@ -4,7 +4,7 @@ description: "Will any AI model reach a Chatbot Arena score of at least 1650 by 
 marketQuestion: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-04
+lastUpdated: 2026-12-05
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 2.1
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-a
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Putin out as President of Russia by June 30, 2027?](/odds/putin-out-as-president-of-russia-by-june-30-2027) — 8% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"?
 
-As of December 04, 2026, Polymarket prices YES at 2.1%.
+As of December 05, 2026, Polymarket prices YES at 2.1%.
 
 ### Where can I trade on this prediction market?
 

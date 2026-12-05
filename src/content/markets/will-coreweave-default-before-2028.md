@@ -3,8 +3,8 @@ title: "Will CoreWeave default before 2028?"
 description: "Will CoreWeave default before 2028? Odds: 30.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will CoreWeave default before 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-04
+status: "settled"
+lastUpdated: 2026-12-05
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]
 polymarketYes: 30.5

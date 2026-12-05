@@ -3,8 +3,8 @@ title: "Will China's annual inflation in 2026 be between -0.4% and 0.0%?"
 description: "Will China's annual inflation in 2026 be between -0.4% and 0.0%? Odds: 6.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will China's annual inflation in 2026 be between -0.4% and 0.0%?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-04
+status: "settled"
+lastUpdated: 2026-12-05
 expiryDate: 2027-01-10
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 6.8

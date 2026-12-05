@@ -3,8 +3,8 @@ title: "Base FDV above $8B one day after launch?"
 description: "Base FDV above $8B one day after launch? Odds: 13.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Base FDV above $8B one day after launch?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-04
+status: "settled"
+lastUpdated: 2026-12-05
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 13.5
