@@ -3,7 +3,7 @@ title: "Will Tucker Carlson not announce a run for the Republican nomination bef
 description: "Will Tucker Carlson not announce a run for the Republican nomination before 2028? Odds: 65.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Tucker Carlson not announce a run for the Republican nomination before 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-05
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]

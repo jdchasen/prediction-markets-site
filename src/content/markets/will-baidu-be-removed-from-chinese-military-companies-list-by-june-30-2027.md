@@ -3,8 +3,8 @@ title: "Will Baidu be removed from Chinese Military Companies list by June 30, 2
 description: "Will Baidu be removed from Chinese Military Companies list by June 30, 2027? Odds: 12.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Baidu be removed from Chinese Military Companies list by June 30, 2027?"
 category: "politics"
-status: "settled"
-lastUpdated: 2026-12-03
+status: "active"
+lastUpdated: 2026-12-05
 expiryDate: 2027-07-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 12.0
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-baidu-be-removed-from-chinese-
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
-- [Will the US officially declare war on Iran by December 31, 2026?](/odds/will-the-us-officially-declare-war-on-iran-by-december-31-2026) — 1% YES
+- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Baidu be removed from Chinese Military Companies list by June 30, 2027?"?
 
-As of December 03, 2026, Polymarket prices YES at 12.0%.
+As of December 05, 2026, Polymarket prices YES at 12.0%.
 
 ### Where can I trade on this prediction market?
 

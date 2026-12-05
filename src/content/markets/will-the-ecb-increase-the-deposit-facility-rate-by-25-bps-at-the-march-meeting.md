@@ -3,7 +3,7 @@ title: "Will the ECB increase the deposit facility rate by 25 bps at the March m
 description: "Will the ECB increase the deposit facility rate by 25 bps at the March meeting? Odds: 50.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the ECB increase the deposit facility rate by 25 bps at the March meeting?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-05
 expiryDate: 2027-03-18
 tags: ["politics", "polymarket"]

@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-lovable-be-acquired-before-202
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Putin out as President of Russia by June 30, 2027?](/odds/putin-out-as-president-of-russia-by-june-30-2027) — 8% YES
 - [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Will BYD be removed from Chinese Military Companies list by June 30, 2027?](/odds/will-byd-be-removed-from-chinese-military-companies-list-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 

@@ -3,7 +3,7 @@ title: "Will Solana reach $90 in December?"
 description: "Will Solana reach $90 in December? Odds: 9.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Solana reach $90 in December?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-05
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

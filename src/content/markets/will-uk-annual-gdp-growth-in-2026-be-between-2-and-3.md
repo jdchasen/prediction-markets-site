@@ -1,14 +1,14 @@
 ---
 title: "Will UK annual GDP growth in 2026 be between 2% and 3%?"
-description: "Will UK annual GDP growth in 2026 be between 2% and 3%? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
+description: "Will UK annual GDP growth in 2026 be between 2% and 3%? Odds: 2.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will UK annual GDP growth in 2026 be between 2% and 3%?"
 category: "economics"
 status: "active"
 lastUpdated: 2026-12-05
 expiryDate: 2027-02-12
 tags: ["economics", "polymarket"]
-polymarketYes: 1.8
-polymarketNo: 98.2
+polymarketYes: 2.5
+polymarketNo: 97.5
 polymarketVolume: 9797
 polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.5% | 97.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting) — 1% YES
 - [Bank of England increases interest rates by 25 bps after December 2026 meeting?](/odds/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting) — 78% YES
-- [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 16% YES
+- [Will November 2026 CPI MoM be 0.1%?](/odds/will-november-2026-cpi-mom-be-01) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will UK annual GDP growth in 2026 be between 2% and 3%?"?
 
-As of December 05, 2026, Polymarket prices YES at 1.8%.
+As of December 05, 2026, Polymarket prices YES at 2.5%.
 
 ### Where can I trade on this prediction market?
 

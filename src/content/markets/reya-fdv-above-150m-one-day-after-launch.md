@@ -1,15 +1,15 @@
 ---
 title: "Reya FDV above $150M one day after launch?"
-description: "Reya FDV above $150M one day after launch? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
+description: "Reya FDV above $150M one day after launch? Odds: 2.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Reya FDV above $150M one day after launch?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-05
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 2.4
+polymarketYes: 2.3
 polymarketNo: 97.7
-polymarketVolume: 99607
+polymarketVolume: 99734
 polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-launch-514-746-976"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-l
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.4% | 97.7% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.3% | 97.7% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-l
 
 ### What are the current odds for "Reya FDV above $150M one day after launch?"?
 
-As of December 05, 2026, Polymarket prices YES at 2.4%.
+As of December 05, 2026, Polymarket prices YES at 2.3%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,7 +3,7 @@ title: "Will the Bank of Japan increase the uncollateralized overnight call rate
 description: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting? Odds: 15.5% YES on Polymarket. See live prices and..."
 marketQuestion: "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the January meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-05
 expiryDate: 2027-01-22
 tags: ["economics", "polymarket"]

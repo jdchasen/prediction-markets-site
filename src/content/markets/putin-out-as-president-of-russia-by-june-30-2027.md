@@ -3,7 +3,7 @@ title: "Putin out as President of Russia by June 30, 2027?"
 description: "Putin out as President of Russia by June 30, 2027? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Putin out as President of Russia by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-05
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
