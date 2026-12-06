@@ -1,15 +1,15 @@
 ---
 title: "Will Chicago Bears win the 2026 NFC North?"
-description: "Will Chicago Bears win the 2026 NFC North? Odds: 45.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Chicago Bears win the 2026 NFC North? Odds: 42.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Chicago Bears win the 2026 NFC North?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-06
 expiryDate: 2027-01-18
 tags: ["politics", "polymarket"]
-polymarketYes: 45.0
-polymarketNo: 55.0
-polymarketVolume: 99361
+polymarketYes: 42.0
+polymarketNo: 58.0
+polymarketVolume: 99497
 polymarketUrl: "https://polymarket.com/event/will-chicago-bears-win-the-2026-nfc-north"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-chicago-bears-win-the-2026-nfc
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 45.0% | 55.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 42.0% | 58.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-chicago-bears-win-the-2026-nfc
 
 ### What are the current odds for "Will Chicago Bears win the 2026 NFC North?"?
 
-As of December 06, 2026, Polymarket prices YES at 45.0%.
+As of December 06, 2026, Polymarket prices YES at 42.0%.
 
 ### Where can I trade on this prediction market?
 

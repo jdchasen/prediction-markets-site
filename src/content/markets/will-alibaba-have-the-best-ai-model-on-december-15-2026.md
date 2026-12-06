@@ -9,7 +9,7 @@ expiryDate: 2026-12-16
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 99.9
-polymarketVolume: 9965
+polymarketVolume: 9976
 polymarketUrl: "https://polymarket.com/event/will-alibaba-have-the-best-ai-model-on-december-15-2026"
 ---
 

@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 ## Related Markets
 
 - [Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting) — 1% YES
-- [Bank of England increases interest rates by 25 bps after December 2026 meeting?](/odds/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting) — 78% YES
-- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 10% YES
+- [No change in Bank of England’s interest rates after December 2026 meeting?](/odds/no-change-in-bank-of-englands-interest-rates-after-december-2026-meeting) — 18% YES
+- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 14% YES
 
 ## Frequently Asked Questions
 

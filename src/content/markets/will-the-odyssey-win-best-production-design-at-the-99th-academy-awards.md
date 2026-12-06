@@ -1,15 +1,15 @@
 ---
 title: "Will The Odyssey win Best Production Design at the 99th Academy Awards?"
-description: "Will The Odyssey win Best Production Design at the 99th Academy Awards? Odds: 76.0% YES on Polymarket. See live prices and trade this market."
+description: "Will The Odyssey win Best Production Design at the 99th Academy Awards? Odds: 77.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will The Odyssey win Best Production Design at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
 lastUpdated: 2026-12-06
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
-polymarketYes: 76.0
-polymarketNo: 24.0
-polymarketVolume: 9984
+polymarketYes: 77.0
+polymarketNo: 23.0
+polymarketVolume: 9988
 polymarketUrl: "https://polymarket.com/event/will-the-odyssey-win-best-production-design-at-the-99th-academy-awards-20261013180153422"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-odyssey-win-best-productio
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 76.0% | 24.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 77.0% | 23.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Robert Pattinson be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-robert-pattinson-be-nominated-for-best-supporting-actor-at-the-99th-academy) — 38% YES
 - [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 17% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 28% YES
+- [Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?](/odds/will-nuisance-bear-win-best-documentary-feature-film-at-the-99th-academy-awards) — 2% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 31% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will The Odyssey win Best Production Design at the 99th Academy Awards?"?
 
-As of December 06, 2026, Polymarket prices YES at 76.0%.
+As of December 06, 2026, Polymarket prices YES at 77.0%.
 
 ### Where can I trade on this prediction market?
 

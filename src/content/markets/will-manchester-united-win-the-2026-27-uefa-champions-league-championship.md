@@ -3,7 +3,7 @@ title: "Will Manchester United win the 2026-27 UEFA Champions League Championshi
 description: "Will Manchester United win the 2026-27 UEFA Champions League Championship? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Manchester United win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2027-05-30
 tags: ["polymarket", "sports"]

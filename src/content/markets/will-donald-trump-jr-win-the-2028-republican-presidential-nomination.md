@@ -9,7 +9,7 @@ expiryDate: 2028-11-08
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 0.9
 polymarketNo: 99.1
-polymarketVolume: 9963204
+polymarketVolume: 9971704
 polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-republican-presidential-nomination"
 ---
 
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-r
 
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
 - [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
-- [Russia military action against an EU country by December 31, 2026?](/odds/russia-military-action-against-an-eu-country-by-december-31-2026) — 47% YES
+- [Will BYD be removed from Chinese Military Companies list by June 30, 2027?](/odds/will-byd-be-removed-from-chinese-military-companies-list-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 

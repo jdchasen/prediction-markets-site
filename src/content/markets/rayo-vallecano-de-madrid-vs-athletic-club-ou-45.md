@@ -3,7 +3,7 @@ title: "Rayo Vallecano de Madrid vs. Athletic Club: O/U 4.5"
 description: "Rayo Vallecano de Madrid vs. Athletic Club: O/U 4.5 Odds: 25.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Rayo Vallecano de Madrid vs. Athletic Club: O/U 4.5"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2026-12-09
 tags: ["politics", "polymarket"]

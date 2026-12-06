@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 
 ## Related Markets
 
-- [Will Robert Pattinson be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-robert-pattinson-be-nominated-for-best-supporting-actor-at-the-99th-academy) — 38% YES
-- [Will The Odyssey win Best Production Design at the 99th Academy Awards?](/odds/will-the-odyssey-win-best-production-design-at-the-99th-academy-awards) — 76% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 28% YES
+- [Will The Odyssey win Best Production Design at the 99th Academy Awards?](/odds/will-the-odyssey-win-best-production-design-at-the-99th-academy-awards) — 77% YES
+- [Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?](/odds/will-nuisance-bear-win-best-documentary-feature-film-at-the-99th-academy-awards) — 2% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 31% YES
 
 ## Frequently Asked Questions
 

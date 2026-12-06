@@ -3,7 +3,7 @@ title: "Russia military action against an EU country by December 31, 2026?"
 description: "Russia military action against an EU country by December 31, 2026? Odds: 46.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Russia military action against an EU country by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

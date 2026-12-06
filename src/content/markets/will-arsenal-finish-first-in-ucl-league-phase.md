@@ -1,14 +1,14 @@
 ---
 title: "Will Arsenal finish first in UCL league phase?"
-description: "Will Arsenal finish first in UCL league phase? Odds: 3.4% YES on Polymarket. See live prices and trade this market."
+description: "Will Arsenal finish first in UCL league phase? Odds: 3.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Arsenal finish first in UCL league phase?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-06
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
-polymarketYes: 3.4
-polymarketNo: 96.6
+polymarketYes: 3.2
+polymarketNo: 96.8
 polymarketVolume: 9964
 polymarketUrl: "https://polymarket.com/event/will-arsenal-finish-first-in-the-2026-27-ucl-league-phase"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-arsenal-finish-first-in-the-20
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.4% | 96.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.2% | 96.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-arsenal-finish-first-in-the-20
 
 ### What are the current odds for "Will Arsenal finish first in UCL league phase?"?
 
-As of December 06, 2026, Polymarket prices YES at 3.4%.
+As of December 06, 2026, Polymarket prices YES at 3.2%.
 
 ### Where can I trade on this prediction market?
 

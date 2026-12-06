@@ -3,7 +3,7 @@ title: "Opensea FDV above $300M one day after launch?"
 description: "Opensea FDV above $300M one day after launch? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Opensea FDV above $300M one day after launch?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]

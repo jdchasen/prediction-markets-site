@@ -3,7 +3,7 @@ title: "Will Robert Pattinson be nominated for Best Supporting Actor at the 99th
 description: "Will Robert Pattinson be nominated for Best Supporting Actor at the 99th Academy Awards? Odds: 38.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Robert Pattinson be nominated for Best Supporting Actor at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]

@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.2
 polymarketNo: 97.8
-polymarketVolume: 9935
+polymarketVolume: 9953
 polymarketUrl: "https://polymarket.com/event/will-justin-bieber-release-an-album-in-2026"
 ---
 

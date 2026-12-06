@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-adam-hamilton-win-the-2028-dem
 
 ## Related Markets
 
-- [Will Manchester United win the 2026-27 UEFA Champions League Championship?](/odds/will-manchester-united-win-the-2026-27-uefa-champions-league-championship) — 1% YES
-- [Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?](/odds/will-jadarian-price-have-5495-rushing-yards-in-the-2026-27-nfl-regular-season) — 6% YES
-- [Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-jamarr-chase-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 92% YES
+- [Will Manchester City be relegated from the Premier League in 2026-27?](/odds/will-manchester-city-be-relegated-from-the-premier-league-in-2026-27) — 46% YES
+- [Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?](/odds/will-jadarian-price-have-5495-rushing-yards-in-the-2026-27-nfl-regular-season) — 7% YES
+- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 30% YES
 
 ## Frequently Asked Questions
 

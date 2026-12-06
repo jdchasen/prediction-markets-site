@@ -3,7 +3,7 @@ title: "Will Google have the best AI model on LiveBench (Coding) at the end of D
 description: "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026? Odds: 25.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

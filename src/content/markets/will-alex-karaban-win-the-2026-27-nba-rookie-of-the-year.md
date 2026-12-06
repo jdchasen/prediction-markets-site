@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 
 ## Related Markets
 
-- [Will Manchester United win the 2026-27 UEFA Champions League Championship?](/odds/will-manchester-united-win-the-2026-27-uefa-champions-league-championship) — 1% YES
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?](/odds/will-jadarian-price-have-5495-rushing-yards-in-the-2026-27-nfl-regular-season) — 6% YES
+- [Will Manchester City be relegated from the Premier League in 2026-27?](/odds/will-manchester-city-be-relegated-from-the-premier-league-in-2026-27) — 46% YES
+- [Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?](/odds/will-jadarian-price-have-5495-rushing-yards-in-the-2026-27-nfl-regular-season) — 7% YES
 
 ## Frequently Asked Questions
 

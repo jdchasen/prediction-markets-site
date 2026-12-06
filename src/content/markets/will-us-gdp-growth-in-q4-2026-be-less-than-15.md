@@ -1,15 +1,15 @@
 ---
 title: "Will US GDP growth in Q4 2026 be less than 1.5%?"
-description: "Will US GDP growth in Q4 2026 be less than 1.5%? Odds: 9.5% YES on Polymarket. See live prices and trade this market."
+description: "Will US GDP growth in Q4 2026 be less than 1.5%? Odds: 14.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will US GDP growth in Q4 2026 be less than 1.5%?"
 category: "economics"
 status: "active"
 lastUpdated: 2026-12-06
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 9.5
-polymarketNo: 90.5
-polymarketVolume: 9884
+polymarketYes: 14.0
+polymarketNo: 86.0
+polymarketVolume: 9908
 polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-less-than-1pt5pct"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-le
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 9.5% | 90.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 14.0% | 86.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting) — 1% YES
-- [Bank of England increases interest rates by 25 bps after December 2026 meeting?](/odds/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting) — 78% YES
-- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
+- [No change in Bank of England’s interest rates after December 2026 meeting?](/odds/no-change-in-bank-of-englands-interest-rates-after-december-2026-meeting) — 18% YES
+- [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 13% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will US GDP growth in Q4 2026 be less than 1.5%?"?
 
-As of December 06, 2026, Polymarket prices YES at 9.5%.
+As of December 06, 2026, Polymarket prices YES at 14.0%.
 
 ### Where can I trade on this prediction market?
 

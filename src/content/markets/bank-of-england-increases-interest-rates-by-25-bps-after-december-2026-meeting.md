@@ -3,7 +3,7 @@ title: "Bank of England increases interest rates by 25 bps after December 2026 m
 description: "Bank of England increases interest rates by 25 bps after December 2026 meeting? Odds: 77.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bank of England increases interest rates by 25 bps after December 2026 meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2026-12-17
 tags: ["economics", "interest-rates", "polymarket"]

@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/ostium-fdv-above-75m-one-day-after-
 
 ## Related Markets
 
-- [Opensea FDV above $300M one day after launch?](/odds/opensea-fdv-above-300m-one-day-after-launch) — 1% YES
 - [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 2% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
 
 ## Frequently Asked Questions
 

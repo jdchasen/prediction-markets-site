@@ -1,15 +1,15 @@
 ---
 title: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?"
-description: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season? Odds: 6.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season? Odds: 6.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-06
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
-polymarketYes: 6.0
-polymarketNo: 94.0
-polymarketVolume: 9962
+polymarketYes: 6.7
+polymarketNo: 93.3
+polymarketVolume: 9992
 polymarketUrl: "https://polymarket.com/event/jadarian-price-549pt5-rushing-yards-2026-27"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/jadarian-price-549pt5-rushing-yards
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 6.0% | 94.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 6.7% | 93.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Manchester United win the 2026-27 UEFA Champions League Championship?](/odds/will-manchester-united-win-the-2026-27-uefa-champions-league-championship) — 1% YES
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-jamarr-chase-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 92% YES
+- [Will Manchester City be relegated from the Premier League in 2026-27?](/odds/will-manchester-city-be-relegated-from-the-premier-league-in-2026-27) — 46% YES
+- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 30% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?"?
 
-As of December 06, 2026, Polymarket prices YES at 6.0%.
+As of December 06, 2026, Polymarket prices YES at 6.7%.
 
 ### Where can I trade on this prediction market?
 

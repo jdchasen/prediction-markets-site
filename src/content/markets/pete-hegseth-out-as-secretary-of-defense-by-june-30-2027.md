@@ -3,7 +3,7 @@ title: "Pete Hegseth out as Secretary of Defense by June 30, 2027?"
 description: "Pete Hegseth out as Secretary of Defense by June 30, 2027? Odds: 51.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Pete Hegseth out as Secretary of Defense by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-06
 expiryDate: 2027-07-01
 tags: ["ethereum", "politics", "polymarket"]

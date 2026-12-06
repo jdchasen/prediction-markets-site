@@ -9,7 +9,7 @@ expiryDate: 2028-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 100.0
-polymarketVolume: 99120
+polymarketVolume: 99140
 polymarketUrl: "https://polymarket.com/event/will-ana-brnabic-be-the-next-prime-minister-of-serbia-20260629223938646"
 ---
 
