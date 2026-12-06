@@ -4,12 +4,12 @@ description: "Will Manchester United win the 2026-27 UEFA Champions League Champ
 marketQuestion: "Will Manchester United win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2027-05-30
 tags: ["polymarket", "sports"]
 polymarketYes: 0.9
 polymarketNo: 99.1
-polymarketVolume: 992666
+polymarketVolume: 992936
 polymarketUrl: "https://polymarket.com/event/will-manchester-united-win-the-2026-27-uefa-champions-league-championship-20260701202025554"
 ---
 
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-manchester-united-win-the-2026
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
+- [Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?](/odds/will-jadarian-price-have-5495-rushing-yards-in-the-2026-27-nfl-regular-season) — 6% YES
 - [Will Ja'Marr Chase have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-jamarr-chase-have-1000-receiving-yards-in-the-2026-27-nfl-regular-season) — 92% YES
-- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Manchester United win the 2026-27 UEFA Champions League Championship?"?
 
-As of December 05, 2026, Polymarket prices YES at 0.9%.
+As of December 06, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

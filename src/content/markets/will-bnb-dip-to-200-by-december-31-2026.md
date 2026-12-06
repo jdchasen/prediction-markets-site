@@ -1,15 +1,15 @@
 ---
 title: "Will BNB dip to $200 by December 31, 2026?"
-description: "Will BNB dip to $200 by December 31, 2026? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
+description: "Will BNB dip to $200 by December 31, 2026? Odds: 7.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will BNB dip to $200 by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 8.5
-polymarketNo: 91.5
-polymarketVolume: 9943
+polymarketYes: 7.2
+polymarketNo: 92.8
+polymarketVolume: 9991
 polymarketUrl: "https://polymarket.com/event/will-bnb-dip-to-200-by-december-31-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-bnb-dip-to-200-by-december-31-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 8.5% | 91.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 7.2% | 92.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-bnb-dip-to-200-by-december-31-
 
 ### What are the current odds for "Will BNB dip to $200 by December 31, 2026?"?
 
-As of December 05, 2026, Polymarket prices YES at 8.5%.
+As of December 06, 2026, Polymarket prices YES at 7.2%.
 
 ### Where can I trade on this prediction market?
 

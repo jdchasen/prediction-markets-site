@@ -1,15 +1,15 @@
 ---
 title: "Opensea FDV above $300M one day after launch?"
-description: "Opensea FDV above $300M one day after launch? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
+description: "Opensea FDV above $300M one day after launch? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Opensea FDV above $300M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 1.8
-polymarketNo: 98.2
-polymarketVolume: 99745
+polymarketYes: 1.4
+polymarketNo: 98.6
+polymarketVolume: 99747
 polymarketUrl: "https://polymarket.com/event/opensea-fdv-above-300m-one-day-after-launch-444-132-763-296"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/opensea-fdv-above-300m-one-day-afte
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.8% | 98.2% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.4% | 98.6% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/opensea-fdv-above-300m-one-day-afte
 
 ### What are the current odds for "Opensea FDV above $300M one day after launch?"?
 
-As of December 05, 2026, Polymarket prices YES at 1.8%.
+As of December 06, 2026, Polymarket prices YES at 1.4%.
 
 ### Where can I trade on this prediction market?
 

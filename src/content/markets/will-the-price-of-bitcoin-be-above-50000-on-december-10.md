@@ -3,8 +3,8 @@ title: "Will the price of Bitcoin be above $50,000 on December 10?"
 description: "Will the price of Bitcoin be above $50,000 on December 10? Odds: 15.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the price of Bitcoin be above $50,000 on December 10?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-05
+status: "settled"
+lastUpdated: 2026-12-06
 expiryDate: 2026-12-10
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 15.0

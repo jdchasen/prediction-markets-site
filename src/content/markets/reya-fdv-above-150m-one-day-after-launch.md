@@ -4,7 +4,7 @@ description: "Reya FDV above $150M one day after launch? Odds: 2.3% YES on Polym
 marketQuestion: "Reya FDV above $150M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 2.3
@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-l
 
 ## Related Markets
 
-- [Opensea FDV above $300M one day after launch?](/odds/opensea-fdv-above-300m-one-day-after-launch) — 2% YES
+- [Opensea FDV above $300M one day after launch?](/odds/opensea-fdv-above-300m-one-day-after-launch) — 1% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-l
 
 ### What are the current odds for "Reya FDV above $150M one day after launch?"?
 
-As of December 05, 2026, Polymarket prices YES at 2.3%.
+As of December 06, 2026, Polymarket prices YES at 2.3%.
 
 ### Where can I trade on this prediction market?
 

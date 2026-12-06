@@ -4,7 +4,7 @@ description: "Exact Score: Any Other Score? Odds: 19.5% YES on Polymarket. See l
 marketQuestion: "Exact Score: Any Other Score?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2026-12-10
 tags: ["politics", "polymarket"]
 polymarketYes: 19.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/col-agf-twe-2026-12-10-exact-score-
 
 ### What are the current odds for "Exact Score: Any Other Score?"?
 
-As of December 05, 2026, Polymarket prices YES at 19.5%.
+As of December 06, 2026, Polymarket prices YES at 19.5%.
 
 ### Where can I trade on this prediction market?
 

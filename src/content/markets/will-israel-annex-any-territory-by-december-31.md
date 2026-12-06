@@ -4,7 +4,7 @@ description: "Will Israel annex any territory by December 31? Odds: 1.8% YES on 
 marketQuestion: "Will Israel annex any territory by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 1.8
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-
 
 ### What are the current odds for "Will Israel annex any territory by December 31?"?
 
-As of December 05, 2026, Polymarket prices YES at 1.8%.
+As of December 06, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

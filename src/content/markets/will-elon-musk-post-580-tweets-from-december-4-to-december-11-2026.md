@@ -3,8 +3,8 @@ title: "Will Elon Musk post 580+ tweets from December 4 to December 11, 2026?"
 description: "Will Elon Musk post 580+ tweets from December 4 to December 11, 2026? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Elon Musk post 580+ tweets from December 4 to December 11, 2026?"
 category: "tech"
-status: "active"
-lastUpdated: 2026-12-05
+status: "settled"
+lastUpdated: 2026-12-06
 expiryDate: 2026-12-11
 tags: ["polymarket", "tech"]
 polymarketYes: 0.2

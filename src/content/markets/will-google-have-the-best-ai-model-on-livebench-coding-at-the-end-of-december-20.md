@@ -1,15 +1,15 @@
 ---
 title: "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026?"
-description: "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026? Odds: 26.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026? Odds: 25.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 26.5
-polymarketNo: 73.5
-polymarketVolume: 9974
+polymarketYes: 25.4
+polymarketNo: 74.6
+polymarketVolume: 9984
 polymarketUrl: "https://polymarket.com/event/will-google-have-the-best-ai-model-on-livebench-coding-at-the-end-of-december-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-google-have-the-best-ai-model-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 26.5% | 73.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 25.4% | 74.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-google-have-the-best-ai-model-
 
 ### What are the current odds for "Will Google have the best AI model on LiveBench (Coding) at the end of December 2026?"?
 
-As of December 05, 2026, Polymarket prices YES at 26.5%.
+As of December 06, 2026, Polymarket prices YES at 25.4%.
 
 ### Where can I trade on this prediction market?
 

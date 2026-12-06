@@ -4,7 +4,7 @@ description: "Will Shi Taifeng be a member of China’s 21st Politburo Standing 
 marketQuestion: "Will Shi Taifeng be a member of China’s 21st Politburo Standing Committee?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 17.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-shi-taifeng-be-a-member-of-chi
 
 ### What are the current odds for "Will Shi Taifeng be a member of China’s 21st Politburo Standing Committee?"?
 
-As of December 05, 2026, Polymarket prices YES at 17.5%.
+As of December 06, 2026, Polymarket prices YES at 17.5%.
 
 ### Where can I trade on this prediction market?
 

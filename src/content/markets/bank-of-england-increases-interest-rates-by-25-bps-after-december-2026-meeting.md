@@ -4,12 +4,12 @@ description: "Bank of England increases interest rates by 25 bps after December 
 marketQuestion: "Bank of England increases interest rates by 25 bps after December 2026 meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 expiryDate: 2026-12-17
 tags: ["economics", "interest-rates", "polymarket"]
 polymarketYes: 77.5
 polymarketNo: 22.5
-polymarketVolume: 98408
+polymarketVolume: 98437
 polymarketUrl: "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting"
 ---
 
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/bank-of-england-increases-interest-
 ## Related Markets
 
 - [Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting) — 1% YES
-- [Will November 2026 CPI MoM be 0.1%?](/odds/will-november-2026-cpi-mom-be-01) — 5% YES
-- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 9% YES
+- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 10% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Bank of England increases interest rates by 25 bps after December 2026 meeting?"?
 
-As of December 05, 2026, Polymarket prices YES at 77.5%.
+As of December 06, 2026, Polymarket prices YES at 77.5%.
 
 ### Where can I trade on this prediction market?
 
