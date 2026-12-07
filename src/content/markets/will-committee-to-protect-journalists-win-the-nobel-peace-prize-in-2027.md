@@ -4,7 +4,7 @@ description: "Will Committee to Protect Journalists win the Nobel Peace Prize in
 marketQuestion: "Will Committee to Protect Journalists win the Nobel Peace Prize in 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2028-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 10.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-committee-to-protect-journalis
 
 ### What are the current odds for "Will Committee to Protect Journalists win the Nobel Peace Prize in 2027?"?
 
-As of December 06, 2026, Polymarket prices YES at 10.5%.
+As of December 07, 2026, Polymarket prices YES at 10.5%.
 
 ### Where can I trade on this prediction market?
 

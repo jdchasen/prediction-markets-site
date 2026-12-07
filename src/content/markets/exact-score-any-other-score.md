@@ -1,14 +1,14 @@
 ---
 title: "Exact Score: Any Other Score?"
-description: "Exact Score: Any Other Score? Odds: 9.5% YES on Polymarket. See live prices and trade this market."
+description: "Exact Score: Any Other Score? Odds: 9.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Exact Score: Any Other Score?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2026-12-10
 tags: ["politics", "polymarket"]
-polymarketYes: 9.5
-polymarketNo: 90.5
+polymarketYes: 9.0
+polymarketNo: 91.0
 polymarketVolume: 9900
 polymarketUrl: "https://polymarket.com/event/col-haj-nor-2026-12-10-exact-score-any-other"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/col-haj-nor-2026-12-10-exact-score-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 9.5% | 90.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 9.0% | 91.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/col-haj-nor-2026-12-10-exact-score-
 
 ### What are the current odds for "Exact Score: Any Other Score?"?
 
-As of December 06, 2026, Polymarket prices YES at 9.5%.
+As of December 07, 2026, Polymarket prices YES at 9.0%.
 
 ### Where can I trade on this prediction market?
 

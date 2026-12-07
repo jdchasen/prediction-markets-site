@@ -4,11 +4,11 @@ description: "Will Canva's valuation hit (HIGH) $75B by December 31? Odds: 2.9% 
 marketQuestion: "Will Canva's valuation hit (HIGH) $75B by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.9
-polymarketNo: 97.1
+polymarketNo: 97.2
 polymarketVolume: 9936
 polymarketUrl: "https://polymarket.com/event/will-canvas-valuation-hit-high-75b-by-december-31"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-canvas-valuation-hit-high-75b-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.9% | 97.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.9% | 97.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-canvas-valuation-hit-high-75b-
 
 ### What are the current odds for "Will Canva's valuation hit (HIGH) $75B by December 31?"?
 
-As of December 06, 2026, Polymarket prices YES at 2.9%.
+As of December 07, 2026, Polymarket prices YES at 2.9%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Ostium FDV above $75M one day after launch?"
-description: "Ostium FDV above $75M one day after launch? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
+description: "Ostium FDV above $75M one day after launch? Odds: 1.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Ostium FDV above $75M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 1.8
-polymarketNo: 98.2
+polymarketYes: 1.7
+polymarketNo: 98.3
 polymarketVolume: 9984
 polymarketUrl: "https://polymarket.com/event/ostium-fdv-above-75m-one-day-after-launch"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/ostium-fdv-above-75m-one-day-after-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.7% | 98.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 2% YES
+- [Variational FDV above $200M one day after launch?](/odds/variational-fdv-above-200m-one-day-after-launch) — 98% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Ostium FDV above $75M one day after launch?"?
 
-As of December 06, 2026, Polymarket prices YES at 1.8%.
+As of December 07, 2026, Polymarket prices YES at 1.7%.
 
 ### Where can I trade on this prediction market?
 

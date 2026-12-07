@@ -4,12 +4,12 @@ description: "Will the Fed increase interest rates by 50+ bps after the March 20
 marketQuestion: "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2027-03-18
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 1.2
 polymarketNo: 98.8
-polymarketVolume: 99798
+polymarketVolume: 99849
 polymarketUrl: "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting"
 ---
 
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-the-fed-increase-interest-rate
 ## Related Markets
 
 - [No change in Bank of England’s interest rates after December 2026 meeting?](/odds/no-change-in-bank-of-englands-interest-rates-after-december-2026-meeting) — 18% YES
-- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 14% YES
+- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 10% YES
 - [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 13% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?"?
 
-As of December 06, 2026, Polymarket prices YES at 1.2%.
+As of December 07, 2026, Polymarket prices YES at 1.2%.
 
 ### Where can I trade on this prediction market?
 

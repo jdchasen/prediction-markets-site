@@ -4,12 +4,12 @@ description: "Will Notre Dame Fighting Irish win the 2027 CFP National Champions
 marketQuestion: "Will Notre Dame Fighting Irish win the 2027 CFP National Championship?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-26
 tags: ["politics", "polymarket"]
 polymarketYes: 20.5
 polymarketNo: 79.5
-polymarketVolume: 99521
+polymarketVolume: 99523
 polymarketUrl: "https://polymarket.com/event/will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-notre-dame-fighting-irish-win-
 
 ### What are the current odds for "Will Notre Dame Fighting Irish win the 2027 CFP National Championship?"?
 
-As of December 06, 2026, Polymarket prices YES at 20.5%.
+As of December 07, 2026, Polymarket prices YES at 20.5%.
 
 ### Where can I trade on this prediction market?
 

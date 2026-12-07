@@ -1,15 +1,15 @@
 ---
 title: "Will US GDP growth in Q4 2026 be less than 1.5%?"
-description: "Will US GDP growth in Q4 2026 be less than 1.5%? Odds: 14.0% YES on Polymarket. See live prices and trade this market."
+description: "Will US GDP growth in Q4 2026 be less than 1.5%? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will US GDP growth in Q4 2026 be less than 1.5%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 14.0
-polymarketNo: 86.0
-polymarketVolume: 9908
+polymarketYes: 10.5
+polymarketNo: 89.5
+polymarketVolume: 9953
 polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-less-than-1pt5pct"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-le
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 14.0% | 86.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 10.5% | 89.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-le
 
 ### What are the current odds for "Will US GDP growth in Q4 2026 be less than 1.5%?"?
 
-As of December 06, 2026, Polymarket prices YES at 14.0%.
+As of December 07, 2026, Polymarket prices YES at 10.5%.
 
 ### Where can I trade on this prediction market?
 

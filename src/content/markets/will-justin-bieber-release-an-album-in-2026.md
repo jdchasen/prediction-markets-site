@@ -3,8 +3,8 @@ title: "Will Justin Bieber release an album in 2026?"
 description: "Will Justin Bieber release an album in 2026? Odds: 2.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Justin Bieber release an album in 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-06
+status: "settled"
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.2

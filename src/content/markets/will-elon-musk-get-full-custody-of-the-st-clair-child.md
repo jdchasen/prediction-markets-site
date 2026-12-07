@@ -1,14 +1,14 @@
 ---
 title: "Will Elon Musk get full custody of the St. Clair child?"
-description: "Will Elon Musk get full custody of the St. Clair child? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Elon Musk get full custody of the St. Clair child? Odds: 4.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Elon Musk get full custody of the St. Clair child?"
 category: "tech"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-01
 tags: ["ai", "polymarket", "tech"]
-polymarketYes: 4.0
-polymarketNo: 96.0
+polymarketYes: 4.1
+polymarketNo: 95.9
 polymarketVolume: 9939
 polymarketUrl: "https://polymarket.com/event/will-elon-musk-get-full-custody-of-the-st-clair-child"
 ---
@@ -17,13 +17,13 @@ polymarketUrl: "https://polymarket.com/event/will-elon-musk-get-full-custody-of-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 4.0% | 96.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 4.1% | 95.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Elon Musk get full custody of the St. Clair child?"?
 
-As of December 06, 2026, Polymarket prices YES at 4.0%.
+As of December 07, 2026, Polymarket prices YES at 4.1%.
 
 ### Where can I trade on this prediction market?
 

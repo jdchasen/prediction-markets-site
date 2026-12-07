@@ -3,8 +3,8 @@ title: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular
 description: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season? Odds: 6.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jadarian Price have 549.5+ rushing yards in the 2026-27 NFL regular season?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-06
+status: "settled"
+lastUpdated: 2026-12-07
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
 polymarketYes: 6.7

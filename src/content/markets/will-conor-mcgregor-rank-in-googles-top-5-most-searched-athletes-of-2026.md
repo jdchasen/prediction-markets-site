@@ -1,14 +1,14 @@
 ---
 title: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026?"
-description: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026? Odds: 34.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026? Odds: 37.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-07
 expiryDate: 2026-12-31
 tags: ["politics", "polymarket"]
-polymarketYes: 34.0
-polymarketNo: 66.0
+polymarketYes: 37.5
+polymarketNo: 62.5
 polymarketVolume: 9926
 polymarketUrl: "https://polymarket.com/event/will-conor-mcgregor-rank-in-googles-top-5-most-searched-athletes-of-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-conor-mcgregor-rank-in-googles
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 34.0% | 66.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 37.5% | 62.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-conor-mcgregor-rank-in-googles
 
 ### What are the current odds for "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026?"?
 
-As of December 06, 2026, Polymarket prices YES at 34.0%.
+As of December 07, 2026, Polymarket prices YES at 37.5%.
 
 ### Where can I trade on this prediction market?
 
