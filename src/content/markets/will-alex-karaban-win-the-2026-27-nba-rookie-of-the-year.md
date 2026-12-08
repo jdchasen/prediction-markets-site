@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Brock Purdy win the 2026 NFL MVP?](/odds/will-brock-purdy-win-the-2026-nfl-mvp) — 64% YES
-- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 18% YES
+- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 20% YES
+- [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
 
 ## Frequently Asked Questions
 

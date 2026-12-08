@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 
 ## Related Markets
 
-- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 11% YES
-- [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 14% YES
-- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
+- [Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting) — 1% YES
+- [Will the Fed increase interest rates by 25 bps after the April 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2027-meeting) — 20% YES
+- [Will US GDP growth in Q4 2026 be greater than 4.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-greater-than-40) — 10% YES
 
 ## Frequently Asked Questions
 

@@ -1,14 +1,14 @@
 ---
 title: "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards?"
-description: "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards? Odds: 12.4% YES on Polymarket. See live prices and trade this market."
+description: "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards? Odds: 11.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
-polymarketYes: 12.4
-polymarketNo: 87.5
+polymarketYes: 11.4
+polymarketNo: 88.6
 polymarketVolume: 9980
 polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards-20261013180153422"
 ---
@@ -17,18 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 12.4% | 87.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 11.4% | 88.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?](/odds/will-nuisance-bear-win-best-documentary-feature-film-at-the-99th-academy-awards) — 1% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 42% YES
+- [Will "The End of Oak Street" be nominated for Best Sound at the 99th Academy Awards?](/odds/will-the-end-of-oak-street-be-nominated-for-best-sound-at-the-99th-academy-award) — 10% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 41% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?"?
 
-As of December 08, 2026, Polymarket prices YES at 12.4%.
+As of December 08, 2026, Polymarket prices YES at 11.4%.
 
 ### Where can I trade on this prediction market?
 

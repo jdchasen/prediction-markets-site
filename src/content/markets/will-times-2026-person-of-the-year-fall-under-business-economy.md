@@ -3,7 +3,7 @@ title: "Will TIME’s 2026 Person of the Year fall under Business / Economy?"
 description: "Will TIME’s 2026 Person of the Year fall under Business / Economy? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will TIME’s 2026 Person of the Year fall under Business / Economy?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will US GDP growth in Q4 2026 be less than 1.5%?"
 description: "Will US GDP growth in Q4 2026 be less than 1.5%? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will US GDP growth in Q4 2026 be less than 1.5%?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]

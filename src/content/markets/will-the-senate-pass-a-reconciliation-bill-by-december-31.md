@@ -3,7 +3,7 @@ title: "Will the Senate pass a reconciliation bill by December 31?"
 description: "Will the Senate pass a reconciliation bill by December 31? Odds: 4.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Senate pass a reconciliation bill by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will South Korea's SA Unemployment Rate increase between October and Nov
 description: "Will South Korea's SA Unemployment Rate increase between October and November 2026? Odds: 45.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will South Korea's SA Unemployment Rate increase between October and November 2026?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2026-12-16
 tags: ["economics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Israel military action against Greater Beirut by December 31?"
 description: "Israel military action against Greater Beirut by December 31? Odds: 19.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Israel military action against Greater Beirut by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Bitcoin reach $55,000 in December?"
 description: "Will Bitcoin reach $55,000 in December? Odds: 39.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Bitcoin reach $55,000 in December?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["bitcoin", "crypto", "polymarket"]

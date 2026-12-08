@@ -9,7 +9,7 @@ expiryDate: 2027-01-26
 tags: ["politics", "polymarket"]
 polymarketYes: 20.5
 polymarketNo: 79.5
-polymarketVolume: 99523
+polymarketVolume: 99987
 polymarketUrl: "https://polymarket.com/event/will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-notre-dame-fighting-irish-win-
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 7% YES
+- [Will the average Ornn B300 rental price in January 2027 be above $14.00?](/odds/will-the-average-ornn-b300-rental-price-in-january-2027-be-above-1400) — 8% YES
 
 ## Frequently Asked Questions
 

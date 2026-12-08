@@ -3,7 +3,7 @@ title: "Will Brock Bowers have 10+ receiving touchdowns in the 2026-27 NFL regul
 description: "Will Brock Bowers have 10+ receiving touchdowns in the 2026-27 NFL regular season? Odds: 16.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Brock Bowers have 10+ receiving touchdowns in the 2026-27 NFL regular season?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]

@@ -3,7 +3,7 @@ title: "Will Brock Purdy win the 2026 NFL MVP?"
 description: "Will Brock Purdy win the 2026 NFL MVP? Odds: 64.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Brock Purdy win the 2026 NFL MVP?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-02-15
 tags: ["polymarket", "sports"]

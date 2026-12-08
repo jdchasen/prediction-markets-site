@@ -3,7 +3,7 @@ title: "England A Women Tour of India Unofficial ODIs: India A Women vs England 
 description: "England A Women Tour of India Unofficial ODIs: India A Women vs England A Women Odds: 79.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "England A Women Tour of India Unofficial ODIs: India A Women vs England A Women"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2026-12-15
 tags: ["politics", "polymarket"]

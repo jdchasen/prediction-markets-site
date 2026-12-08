@@ -3,7 +3,7 @@ title: "Will the average Ornn H100 rental price in June 2027 be above $5.20?"
 description: "Will the average Ornn H100 rental price in June 2027 be above $5.20? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn H100 rental price in June 2027 be above $5.20?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

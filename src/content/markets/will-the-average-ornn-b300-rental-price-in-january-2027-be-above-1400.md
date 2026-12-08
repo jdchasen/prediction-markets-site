@@ -9,7 +9,7 @@ expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 7.5
 polymarketNo: 92.5
-polymarketVolume: 99835
+polymarketVolume: 99935
 polymarketUrl: "https://polymarket.com/event/b300-average-rental-price-in-january-2027-above-14pt00"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/b300-average-rental-price-in-januar
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 7% YES
+- [Will Notre Dame Fighting Irish win the 2027 CFP National Championship?](/odds/will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship) — 20% YES
 
 ## Frequently Asked Questions
 

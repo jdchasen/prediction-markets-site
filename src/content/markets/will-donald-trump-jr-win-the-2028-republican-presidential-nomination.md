@@ -9,7 +9,7 @@ expiryDate: 2028-11-08
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 0.9
 polymarketNo: 99.1
-polymarketVolume: 9971729
+polymarketVolume: 9971951
 polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-republican-presidential-nomination"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-r
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
-- [Will BYD be removed from Chinese Military Companies list by June 30, 2027?](/odds/will-byd-be-removed-from-chinese-military-companies-list-by-june-30-2027) — 6% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 7% YES
+- [Will Notre Dame Fighting Irish win the 2027 CFP National Championship?](/odds/will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship) — 20% YES
+- [Will the average Ornn B300 rental price in January 2027 be above $14.00?](/odds/will-the-average-ornn-b300-rental-price-in-january-2027-be-above-1400) — 8% YES
 
 ## Frequently Asked Questions
 

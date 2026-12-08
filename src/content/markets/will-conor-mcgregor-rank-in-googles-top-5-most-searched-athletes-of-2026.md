@@ -3,7 +3,7 @@ title: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2
 description: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026? Odds: 33.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Conor McGregor rank in Google’s Top 5 Most Searched Athletes of 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2026-12-31
 tags: ["politics", "polymarket"]

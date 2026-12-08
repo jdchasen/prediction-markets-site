@@ -1,14 +1,14 @@
 ---
 title: "Will Ilia Topuria fight Paddy Pimblett next?"
-description: "Will Ilia Topuria fight Paddy Pimblett next? Odds: 70.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Ilia Topuria fight Paddy Pimblett next? Odds: 71.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ilia Topuria fight Paddy Pimblett next?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-06-17
 tags: ["politics", "polymarket"]
-polymarketYes: 70.5
-polymarketNo: 29.5
+polymarketYes: 71.0
+polymarketNo: 29.0
 polymarketVolume: 9974
 polymarketUrl: "https://polymarket.com/event/will-ilia-topuria-fight-paddy-pimblett-next-20260616144856073"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-ilia-topuria-fight-paddy-pimbl
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 70.5% | 29.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 71.0% | 29.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 7% YES
+- [Will Notre Dame Fighting Irish win the 2027 CFP National Championship?](/odds/will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship) — 20% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ilia Topuria fight Paddy Pimblett next?"?
 
-As of December 08, 2026, Polymarket prices YES at 70.5%.
+As of December 08, 2026, Polymarket prices YES at 71.0%.
 
 ### Where can I trade on this prediction market?
 

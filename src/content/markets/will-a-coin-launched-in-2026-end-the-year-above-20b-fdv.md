@@ -3,7 +3,7 @@ title: "Will a coin launched in 2026 end the year above $20B FDV?"
 description: "Will a coin launched in 2026 end the year above $20B FDV? Odds: 10.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will a coin launched in 2026 end the year above $20B FDV?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
