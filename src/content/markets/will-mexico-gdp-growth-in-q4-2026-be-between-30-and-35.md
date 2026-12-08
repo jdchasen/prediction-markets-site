@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 ## Related Markets
 
-- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 12% YES
-- [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 13% YES
+- [Will US GDP growth in Q4 2026 be less than 1.5%?](/odds/will-us-gdp-growth-in-q4-2026-be-less-than-15) — 11% YES
+- [Will US GDP growth in Q4 2026 be between 1.5% and 2.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-between-15-and-20) — 14% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
 
 ## Frequently Asked Questions

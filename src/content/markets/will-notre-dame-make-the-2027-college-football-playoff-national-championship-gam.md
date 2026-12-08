@@ -1,13 +1,13 @@
 ---
 title: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"
-description: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game? Odds: 45.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game? Odds: 49.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 tags: ["politics", "polymarket"]
-polymarketYes: 45.0
-polymarketNo: 55.0
+polymarketYes: 49.5
+polymarketNo: 50.5
 polymarketVolume: 9912
 polymarketUrl: "https://polymarket.com/event/will-notre-dame-make-the-2027-college-football-playoff-national-championship-game-20260803190747147"
 ---
@@ -16,7 +16,7 @@ polymarketUrl: "https://polymarket.com/event/will-notre-dame-make-the-2027-colle
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 45.0% | 55.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 49.5% | 50.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/will-notre-dame-make-the-2027-colle
 
 ### What are the current odds for "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"?
 
-As of December 08, 2026, Polymarket prices YES at 45.0%.
+As of December 08, 2026, Polymarket prices YES at 49.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 ## Related Markets
 
 - [Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?](/odds/will-nuisance-bear-win-best-documentary-feature-film-at-the-99th-academy-awards) — 1% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 43% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 42% YES
 
 ## Frequently Asked Questions
 

@@ -1,14 +1,14 @@
 ---
 title: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?"
-description: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards? Odds: 43.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards? Odds: 42.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
-polymarketYes: 43.0
-polymarketNo: 57.0
+polymarketYes: 42.0
+polymarketNo: 58.0
 polymarketVolume: 9943
 polymarketUrl: "https://polymarket.com/event/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-awards-20261013180153422"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-edward-norton-be-nominated-for
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 43.0% | 57.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 42.0% | 58.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/will-edward-norton-be-nominated-for
 
 ### What are the current odds for "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?"?
 
-As of December 08, 2026, Polymarket prices YES at 43.0%.
+As of December 08, 2026, Polymarket prices YES at 42.0%.
 
 ### Where can I trade on this prediction market?
 

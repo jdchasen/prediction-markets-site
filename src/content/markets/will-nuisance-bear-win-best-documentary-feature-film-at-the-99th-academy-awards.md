@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-nuisance-bear-win-best-documen
 ## Related Markets
 
 - [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 12% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 43% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 42% YES
 
 ## Frequently Asked Questions
 

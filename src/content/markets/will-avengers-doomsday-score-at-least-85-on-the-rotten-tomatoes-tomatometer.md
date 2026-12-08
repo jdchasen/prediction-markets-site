@@ -1,14 +1,14 @@
 ---
 title: "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Tomatometer?"
-description: "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Tomatometer? Odds: 36.5% YES on Polymarket. See live prices and trade this market."
+description: "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Tomatometer? Odds: 37.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Tomatometer?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2026-12-21
 tags: ["politics", "polymarket"]
-polymarketYes: 36.5
-polymarketNo: 63.5
+polymarketYes: 37.0
+polymarketNo: 63.0
 polymarketVolume: 9908
 polymarketUrl: "https://polymarket.com/event/will-avengers-doomsday-score-at-least-85-on-the-rotten-tomatoes-tomatometer-20261221"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-avengers-doomsday-score-at-lea
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 36.5% | 63.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 37.0% | 63.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-avengers-doomsday-score-at-lea
 
 ### What are the current odds for "Will "Avengers: Doomsday" score at least 85 on the Rotten Tomatoes Tomatometer?"?
 
-As of December 08, 2026, Polymarket prices YES at 36.5%.
+As of December 08, 2026, Polymarket prices YES at 37.0%.
 
 ### Where can I trade on this prediction market?
 

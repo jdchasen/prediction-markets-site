@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-folarin-balogun-monaco-be-the-
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 30% YES
-- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Brock Purdy win the 2026 NFL MVP?](/odds/will-brock-purdy-win-the-2026-nfl-mvp) — 64% YES
+- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 18% YES
 
 ## Frequently Asked Questions
 

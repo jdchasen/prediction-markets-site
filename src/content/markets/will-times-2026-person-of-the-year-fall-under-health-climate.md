@@ -3,7 +3,7 @@ title: "Will TIME’s 2026 Person of the Year fall under Health / Climate?"
 description: "Will TIME’s 2026 Person of the Year fall under Health / Climate? Odds: 1.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will TIME’s 2026 Person of the Year fall under Health / Climate?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]

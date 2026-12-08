@@ -1,14 +1,14 @@
 ---
 title: "Israel military action against Greater Beirut by December 31?"
-description: "Israel military action against Greater Beirut by December 31? Odds: 20.0% YES on Polymarket. See live prices and trade this market."
+description: "Israel military action against Greater Beirut by December 31? Odds: 19.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Israel military action against Greater Beirut by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 20.0
-polymarketNo: 80.0
+polymarketYes: 19.5
+polymarketNo: 80.5
 polymarketVolume: 9937
 polymarketUrl: "https://polymarket.com/event/israel-military-action-against-greater-beirut-by-december-31"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/israel-military-action-against-grea
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 20.0% | 80.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 19.5% | 80.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/israel-military-action-against-grea
 
 ### What are the current odds for "Israel military action against Greater Beirut by December 31?"?
 
-As of December 08, 2026, Polymarket prices YES at 20.0%.
+As of December 08, 2026, Polymarket prices YES at 19.5%.
 
 ### Where can I trade on this prediction market?
 

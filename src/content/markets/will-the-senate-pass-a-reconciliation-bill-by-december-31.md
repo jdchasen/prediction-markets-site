@@ -1,14 +1,14 @@
 ---
 title: "Will the Senate pass a reconciliation bill by December 31?"
-description: "Will the Senate pass a reconciliation bill by December 31? Odds: 5.0% YES on Polymarket. See live prices and trade this market."
+description: "Will the Senate pass a reconciliation bill by December 31? Odds: 4.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Senate pass a reconciliation bill by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 5.0
-polymarketNo: 95.0
+polymarketYes: 4.8
+polymarketNo: 95.2
 polymarketVolume: 9973
 polymarketUrl: "https://polymarket.com/event/will-the-senate-pass-a-reconciliation-bill-by-december-31-20260626182136411"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-senate-pass-a-reconciliati
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.0% | 95.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 4.8% | 95.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-senate-pass-a-reconciliati
 
 ### What are the current odds for "Will the Senate pass a reconciliation bill by December 31?"?
 
-As of December 08, 2026, Polymarket prices YES at 5.0%.
+As of December 08, 2026, Polymarket prices YES at 4.8%.
 
 ### Where can I trade on this prediction market?
 

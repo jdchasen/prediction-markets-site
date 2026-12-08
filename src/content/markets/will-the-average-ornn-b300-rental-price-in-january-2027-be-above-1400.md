@@ -1,15 +1,15 @@
 ---
 title: "Will the average Ornn B300 rental price in January 2027 be above $14.00?"
-description: "Will the average Ornn B300 rental price in January 2027 be above $14.00? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the average Ornn B300 rental price in January 2027 be above $14.00? Odds: 7.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn B300 rental price in January 2027 be above $14.00?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
-polymarketYes: 8.5
-polymarketNo: 91.5
-polymarketVolume: 99159
+polymarketYes: 7.5
+polymarketNo: 92.5
+polymarketVolume: 99835
 polymarketUrl: "https://polymarket.com/event/b300-average-rental-price-in-january-2027-above-14pt00"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/b300-average-rental-price-in-januar
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 8.5% | 91.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 7.5% | 92.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/b300-average-rental-price-in-januar
 
 ### What are the current odds for "Will the average Ornn B300 rental price in January 2027 be above $14.00?"?
 
-As of December 08, 2026, Polymarket prices YES at 8.5%.
+As of December 08, 2026, Polymarket prices YES at 7.5%.
 
 ### Where can I trade on this prediction market?
 

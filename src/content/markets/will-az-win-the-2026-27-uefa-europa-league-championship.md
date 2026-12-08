@@ -1,14 +1,14 @@
 ---
 title: "Will AZ win the 2026-27 UEFA Europa League Championship?"
-description: "Will AZ win the 2026-27 UEFA Europa League Championship? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
+description: "Will AZ win the 2026-27 UEFA Europa League Championship? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will AZ win the 2026-27 UEFA Europa League Championship?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-06-19
 tags: ["politics", "polymarket"]
-polymarketYes: 1.4
-polymarketNo: 98.7
+polymarketYes: 1.2
+polymarketNo: 98.8
 polymarketVolume: 9912
 polymarketUrl: "https://polymarket.com/event/will-az-win-the-2026-27-uefa-europa-league-championship-20260701202403693"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-az-win-the-2026-27-uefa-europa
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.4% | 98.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.2% | 98.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-az-win-the-2026-27-uefa-europa
 
 ### What are the current odds for "Will AZ win the 2026-27 UEFA Europa League Championship?"?
 
-As of December 08, 2026, Polymarket prices YES at 1.4%.
+As of December 08, 2026, Polymarket prices YES at 1.2%.
 
 ### Where can I trade on this prediction market?
 

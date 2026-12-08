@@ -3,7 +3,7 @@ title: "Will Yin Li be the next member of China’s Politburo Standing Committee
 description: "Will Yin Li be the next member of China’s Politburo Standing Committee? Odds: 7.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Yin Li be the next member of China’s Politburo Standing Committee?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-08
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

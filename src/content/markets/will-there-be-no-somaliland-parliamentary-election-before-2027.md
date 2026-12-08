@@ -1,14 +1,14 @@
 ---
 title: "Will there be no Somaliland parliamentary election before 2027?"
-description: "Will there be no Somaliland parliamentary election before 2027? Odds: 99.0% YES on Polymarket. See live prices and trade this market."
+description: "Will there be no Somaliland parliamentary election before 2027? Odds: 98.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will there be no Somaliland parliamentary election before 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 99.0
-polymarketNo: 1.0
+polymarketYes: 98.8
+polymarketNo: 1.2
 polymarketVolume: 99085
 polymarketUrl: "https://polymarket.com/event/will-there-be-no-somaliland-parliamentary-election-before-2027"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-there-be-no-somaliland-parliam
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 99.0% | 1.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 98.8% | 1.2% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-there-be-no-somaliland-parliam
 
 ### What are the current odds for "Will there be no Somaliland parliamentary election before 2027?"?
 
-As of December 08, 2026, Polymarket prices YES at 99.0%.
+As of December 08, 2026, Polymarket prices YES at 98.8%.
 
 ### Where can I trade on this prediction market?
 

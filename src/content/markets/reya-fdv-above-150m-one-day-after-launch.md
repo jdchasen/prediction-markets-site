@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-l
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Will Bitcoin reach $55,000 in December?](/odds/will-bitcoin-reach-55000-in-december) — 40% YES
 - [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
 
 ## Frequently Asked Questions
 
