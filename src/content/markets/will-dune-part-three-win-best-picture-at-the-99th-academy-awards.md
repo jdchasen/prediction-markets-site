@@ -3,8 +3,8 @@ title: "Will Dune: Part Three win Best Picture at the 99th Academy Awards?"
 description: "Will Dune: Part Three win Best Picture at the 99th Academy Awards? Odds: 5.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Dune: Part Three win Best Picture at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
 polymarketYes: 5.8

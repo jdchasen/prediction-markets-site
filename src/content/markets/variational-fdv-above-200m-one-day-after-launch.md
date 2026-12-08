@@ -3,8 +3,8 @@ title: "Variational FDV above $200M one day after launch?"
 description: "Variational FDV above $200M one day after launch? Odds: 98.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Variational FDV above $200M one day after launch?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 98.0

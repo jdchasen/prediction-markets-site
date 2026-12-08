@@ -1,14 +1,14 @@
 ---
 title: "Will Drake appear at the 2027 Big Game halftime show?"
-description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 14.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Drake appear at the 2027 Big Game halftime show?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-08
 expiryDate: 2027-02-18
 tags: ["politics", "polymarket"]
-polymarketYes: 14.5
-polymarketNo: 85.5
+polymarketYes: 15.5
+polymarketNo: 84.5
 polymarketVolume: 9973
 polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-game-halftime-show"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-g
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 14.5% | 85.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 15.5% | 84.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
 - [Will Abigail Spanberger win the 2028 US Presidential Election?](/odds/will-abigail-spanberger-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Drake appear at the 2027 Big Game halftime show?"?
 
-As of December 07, 2026, Polymarket prices YES at 14.5%.
+As of December 08, 2026, Polymarket prices YES at 15.5%.
 
 ### Where can I trade on this prediction market?
 

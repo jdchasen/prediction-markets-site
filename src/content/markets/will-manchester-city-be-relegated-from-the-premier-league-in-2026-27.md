@@ -3,8 +3,8 @@ title: "Will Manchester City be relegated from the Premier League in 2026-27?"
 description: "Will Manchester City be relegated from the Premier League in 2026-27? Odds: 45.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Manchester City be relegated from the Premier League in 2026-27?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2027-07-01
 tags: ["polymarket", "sports"]
 polymarketYes: 45.5

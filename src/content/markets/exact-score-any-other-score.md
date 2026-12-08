@@ -3,8 +3,8 @@ title: "Exact Score: Any Other Score?"
 description: "Exact Score: Any Other Score? Odds: 9.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Exact Score: Any Other Score?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2026-12-10
 tags: ["politics", "polymarket"]
 polymarketYes: 9.0

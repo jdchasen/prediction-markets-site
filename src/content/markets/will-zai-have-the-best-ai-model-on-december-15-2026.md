@@ -3,8 +3,8 @@ title: "Will Z.ai have the best AI model on December 15, 2026?"
 description: "Will Z.ai have the best AI model on December 15, 2026? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Z.ai have the best AI model on December 15, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2026-12-16
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 0.1

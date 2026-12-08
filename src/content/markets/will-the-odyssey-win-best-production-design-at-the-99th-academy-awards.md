@@ -3,8 +3,8 @@ title: "Will The Odyssey win Best Production Design at the 99th Academy Awards?"
 description: "Will The Odyssey win Best Production Design at the 99th Academy Awards? Odds: 75.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will The Odyssey win Best Production Design at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
 polymarketYes: 75.0

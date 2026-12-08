@@ -3,8 +3,8 @@ title: "Israel x Lebanon diplomatic meeting by December 31, 2026?"
 description: "Israel x Lebanon diplomatic meeting by December 31, 2026? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Israel x Lebanon diplomatic meeting by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 15.5

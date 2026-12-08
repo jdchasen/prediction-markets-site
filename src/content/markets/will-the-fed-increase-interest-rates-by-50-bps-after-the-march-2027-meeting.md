@@ -3,8 +3,8 @@ title: "Will the Fed increase interest rates by 50+ bps after the March 2027 mee
 description: "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-07
+status: "settled"
+lastUpdated: 2026-12-08
 expiryDate: 2027-03-18
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 1.2
