@@ -4,12 +4,12 @@ description: "Will the Fed increase interest rates by 50+ bps after the January 
 marketQuestion: "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-09
 expiryDate: 2027-01-28
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 1.1
 polymarketNo: 98.9
-polymarketVolume: 992139
+polymarketVolume: 999820
 polymarketUrl: "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-fed-increase-interest-rate
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.1% | 98.9% | $992K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 98.9% | $1000K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the Fed increase interest rates by 25 bps after the April 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2027-meeting) — 20% YES
-- [Will US GDP growth in Q4 2026 be greater than 4.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-greater-than-40) — 10% YES
+- [Will the Fed increase interest rates by 25 bps after the April 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2027-meeting) — 18% YES
+- [Will US GDP growth in Q4 2026 be greater than 4.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-greater-than-40) — 7% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?"?
 
-As of December 08, 2026, Polymarket prices YES at 1.1%.
+As of December 09, 2026, Polymarket prices YES at 1.1%.
 
 ### Where can I trade on this prediction market?
 

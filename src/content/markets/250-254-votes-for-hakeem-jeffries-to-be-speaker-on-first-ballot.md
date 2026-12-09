@@ -3,8 +3,8 @@ title: "250-254 votes for Hakeem Jeffries to be Speaker on first ballot?"
 description: "250-254 votes for Hakeem Jeffries to be Speaker on first ballot? Odds: 45.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "250-254 votes for Hakeem Jeffries to be Speaker on first ballot?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-08
+status: "settled"
+lastUpdated: 2026-12-09
 expiryDate: 2027-01-04
 tags: ["politics", "polymarket"]
 polymarketYes: 45.0

@@ -3,8 +3,8 @@ title: "Will BYD be removed from Chinese Military Companies list by June 30, 202
 description: "Will BYD be removed from Chinese Military Companies list by June 30, 2027? Odds: 5.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will BYD be removed from Chinese Military Companies list by June 30, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-08
+status: "settled"
+lastUpdated: 2026-12-09
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 5.5

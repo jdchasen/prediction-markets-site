@@ -1,15 +1,15 @@
 ---
 title: "Will the price of Bitcoin be above $38,000 on December 12?"
-description: "Will the price of Bitcoin be above $38,000 on December 12? Odds: 97.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the price of Bitcoin be above $38,000 on December 12? Odds: 97.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the price of Bitcoin be above $38,000 on December 12?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-09
 expiryDate: 2026-12-12
 tags: ["bitcoin", "crypto", "polymarket"]
-polymarketYes: 97.5
-polymarketNo: 2.5
-polymarketVolume: 9948
+polymarketYes: 97.8
+polymarketNo: 2.2
+polymarketVolume: 9951
 polymarketUrl: "https://polymarket.com/event/bitcoin-above-38k-on-december-12-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/bitcoin-above-38k-on-december-12-20
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 97.5% | 2.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 97.8% | 2.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/bitcoin-above-38k-on-december-12-20
 
 ### What are the current odds for "Will the price of Bitcoin be above $38,000 on December 12?"?
 
-As of December 08, 2026, Polymarket prices YES at 97.5%.
+As of December 09, 2026, Polymarket prices YES at 97.8%.
 
 ### Where can I trade on this prediction market?
 

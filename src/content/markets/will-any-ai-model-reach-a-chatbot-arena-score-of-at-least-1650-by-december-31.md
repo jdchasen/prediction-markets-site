@@ -1,14 +1,14 @@
 ---
 title: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"
-description: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31? Odds: 2.0% YES on Polymarket. See live prices and trade this market."
+description: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-09
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 2.0
-polymarketNo: 98.0
+polymarketYes: 1.9
+polymarketNo: 98.1
 polymarketVolume: 9930
 polymarketUrl: "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.0% | 98.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.9% | 98.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 7% YES
-- [Will Notre Dame Fighting Irish win the 2027 CFP National Championship?](/odds/will-notre-dame-fighting-irish-win-the-2027-cfp-national-championship) — 20% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
+- [Will Ivanka Popović be the next Prime Minister of Serbia?](/odds/will-ivanka-popovi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"?
 
-As of December 08, 2026, Polymarket prices YES at 2.0%.
+As of December 09, 2026, Polymarket prices YES at 1.9%.
 
 ### Where can I trade on this prediction market?
 

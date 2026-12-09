@@ -3,8 +3,8 @@ title: "Will Solana dip to $40 December 7-13?"
 description: "Will Solana dip to $40 December 7-13? Odds: 5.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Solana dip to $40 December 7-13?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-08
+status: "settled"
+lastUpdated: 2026-12-09
 expiryDate: 2026-12-14
 tags: ["politics", "polymarket"]
 polymarketYes: 5.3

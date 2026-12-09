@@ -3,8 +3,8 @@ title: "Will Houston win the 2027 NCAA Men's Basketball National Championship?"
 description: "Will Houston win the 2027 NCAA Men's Basketball National Championship? Odds: 10.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Houston win the 2027 NCAA Men's Basketball National Championship?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-08
+status: "settled"
+lastUpdated: 2026-12-09
 expiryDate: 2027-04-20
 tags: ["politics", "polymarket"]
 polymarketYes: 10.8

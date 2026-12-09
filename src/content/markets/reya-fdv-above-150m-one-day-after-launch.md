@@ -1,15 +1,15 @@
 ---
 title: "Reya FDV above $150M one day after launch?"
-description: "Reya FDV above $150M one day after launch? Odds: 2.3% YES on Polymarket. See live prices and trade this market."
+description: "Reya FDV above $150M one day after launch? Odds: 2.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Reya FDV above $150M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-08
+lastUpdated: 2026-12-09
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 2.3
-polymarketNo: 97.7
-polymarketVolume: 99870
+polymarketYes: 2.2
+polymarketNo: 97.8
+polymarketVolume: 99910
 polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-launch-514-746-976"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/reya-fdv-above-150m-one-day-after-l
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.3% | 97.7% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.2% | 97.8% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
+- [Will the price of Bitcoin be above $38,000 on December 12?](/odds/will-the-price-of-bitcoin-be-above-38000-on-december-12) — 98% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Reya FDV above $150M one day after launch?"?
 
-As of December 08, 2026, Polymarket prices YES at 2.3%.
+As of December 09, 2026, Polymarket prices YES at 2.2%.
 
 ### Where can I trade on this prediction market?
 

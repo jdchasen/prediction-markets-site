@@ -3,8 +3,8 @@ title: "Will November 2026 CPI MoM be -0.2%?"
 description: "Will November 2026 CPI MoM be -0.2%? Odds: 27.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will November 2026 CPI MoM be -0.2%?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-08
+status: "settled"
+lastUpdated: 2026-12-09
 expiryDate: 2026-12-11
 tags: ["economics", "polymarket"]
 polymarketYes: 27.5
