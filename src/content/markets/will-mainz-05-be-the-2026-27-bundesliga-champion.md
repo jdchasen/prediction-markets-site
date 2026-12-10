@@ -4,7 +4,7 @@ description: "Will Mainz 05 be the 2026-27 Bundesliga champion? Odds: 0.1% YES o
 marketQuestion: "Will Mainz 05 be the 2026-27 Bundesliga champion?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 expiryDate: 2027-06-15
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 0.1
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-mainz-05-be-the-2026-27-bundes
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Ivanka Popović be the next Prime Minister of Serbia?](/odds/will-ivanka-popovi-be-the-next-prime-minister-of-serbia) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
+- [Shanghai Sharks vs. Shanxi Loongs](/odds/shanghai-sharks-vs-shanxi-loongs) — 100% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mainz 05 be the 2026-27 Bundesliga champion?"?
 
-As of December 09, 2026, Polymarket prices YES at 0.1%.
+As of December 10, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

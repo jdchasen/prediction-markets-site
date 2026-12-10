@@ -3,8 +3,8 @@ title: "Ostium FDV above $75M one day after launch?"
 description: "Ostium FDV above $75M one day after launch? Odds: 2.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Ostium FDV above $75M one day after launch?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 2.0

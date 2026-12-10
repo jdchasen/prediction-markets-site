@@ -3,8 +3,8 @@ title: "Another NVIDIA board member announced resignation or removal by March 31
 description: "Another NVIDIA board member announced resignation or removal by March 31, 2027? Odds: 64.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Another NVIDIA board member announced resignation or removal by March 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 64.0

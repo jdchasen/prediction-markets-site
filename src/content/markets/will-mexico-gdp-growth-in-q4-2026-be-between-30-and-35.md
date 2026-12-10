@@ -1,14 +1,14 @@
 ---
 title: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?"
-description: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
+description: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 1.6
-polymarketNo: 98.4
+polymarketYes: 1.5
+polymarketNo: 98.5
 polymarketVolume: 9758
 polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-be-between-3pt0-and-3pt5"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.6% | 98.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.5% | 98.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting) — 1% YES
-- [Will the Fed increase interest rates by 25 bps after the April 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2027-meeting) — 18% YES
-- [Will US GDP growth in Q4 2026 be greater than 4.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-greater-than-40) — 7% YES
+- [Will US GDP growth in Q4 2026 be greater than 4.0%?](/odds/will-us-gdp-growth-in-q4-2026-be-greater-than-40) — 6% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
+- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?"?
 
-As of December 09, 2026, Polymarket prices YES at 1.6%.
+As of December 10, 2026, Polymarket prices YES at 1.5%.
 
 ### Where can I trade on this prediction market?
 

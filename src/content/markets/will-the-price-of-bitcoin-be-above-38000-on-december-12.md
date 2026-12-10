@@ -3,8 +3,8 @@ title: "Will the price of Bitcoin be above $38,000 on December 12?"
 description: "Will the price of Bitcoin be above $38,000 on December 12? Odds: 97.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the price of Bitcoin be above $38,000 on December 12?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2026-12-12
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 97.8

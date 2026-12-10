@@ -3,8 +3,8 @@ title: "Russia x Ukraine ceasefire agreement by December 31, 2027?"
 description: "Russia x Ukraine ceasefire agreement by December 31, 2027? Odds: 65.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Russia x Ukraine ceasefire agreement by December 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 65.0

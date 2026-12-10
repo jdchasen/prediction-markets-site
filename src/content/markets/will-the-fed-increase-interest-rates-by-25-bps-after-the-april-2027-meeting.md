@@ -3,8 +3,8 @@ title: "Will the Fed increase interest rates by 25 bps after the April 2027 meet
 description: "Will the Fed increase interest rates by 25 bps after the April 2027 meeting? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-04-28
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 18.5

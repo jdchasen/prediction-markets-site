@@ -1,14 +1,14 @@
 ---
 title: "Will Israel annex any territory by December 31?"
-description: "Will Israel annex any territory by December 31? Odds: 2.6% YES on Polymarket. See live prices and trade this market."
+description: "Will Israel annex any territory by December 31? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Israel annex any territory by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 2.6
-polymarketNo: 97.4
+polymarketYes: 1.9
+polymarketNo: 98.1
 polymarketVolume: 99264
 polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-december-31-348"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.6% | 97.4% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.9% | 98.1% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Ivanka Popović be the next Prime Minister of Serbia?](/odds/will-ivanka-popovi-be-the-next-prime-minister-of-serbia) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
+- [Shanghai Sharks vs. Shanxi Loongs](/odds/shanghai-sharks-vs-shanxi-loongs) — 100% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Israel annex any territory by December 31?"?
 
-As of December 09, 2026, Polymarket prices YES at 2.6%.
+As of December 10, 2026, Polymarket prices YES at 1.9%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,8 +3,8 @@ title: "Will Atiku Abubakar win the 2027 Nigerian Presidential Election?"
 description: "Will Atiku Abubakar win the 2027 Nigerian Presidential Election? Odds: 3.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Atiku Abubakar win the 2027 Nigerian Presidential Election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-16
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 3.4

@@ -1,14 +1,14 @@
 ---
 title: "Will Ilia Topuria fight Paddy Pimblett next?"
-description: "Will Ilia Topuria fight Paddy Pimblett next? Odds: 71.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Ilia Topuria fight Paddy Pimblett next? Odds: 70.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ilia Topuria fight Paddy Pimblett next?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 expiryDate: 2027-06-17
 tags: ["politics", "polymarket"]
-polymarketYes: 71.0
-polymarketNo: 29.0
+polymarketYes: 70.5
+polymarketNo: 29.5
 polymarketVolume: 9974
 polymarketUrl: "https://polymarket.com/event/will-ilia-topuria-fight-paddy-pimblett-next-20260616144856073"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-ilia-topuria-fight-paddy-pimbl
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 71.0% | 29.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 70.5% | 29.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 8% YES
-- [Will Ivanka Popović be the next Prime Minister of Serbia?](/odds/will-ivanka-popovi-be-the-next-prime-minister-of-serbia) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
+- [Shanghai Sharks vs. Shanxi Loongs](/odds/shanghai-sharks-vs-shanxi-loongs) — 100% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ilia Topuria fight Paddy Pimblett next?"?
 
-As of December 09, 2026, Polymarket prices YES at 71.0%.
+As of December 10, 2026, Polymarket prices YES at 70.5%.
 
 ### Where can I trade on this prediction market?
 

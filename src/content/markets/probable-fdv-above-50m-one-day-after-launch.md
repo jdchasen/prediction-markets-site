@@ -4,7 +4,7 @@ description: "Probable FDV above $50M one day after launch? Odds: 10.5% YES on P
 marketQuestion: "Probable FDV above $50M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 10.5
@@ -21,15 +21,14 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 ## Related Markets
 
-- [Reya FDV above $150M one day after launch?](/odds/reya-fdv-above-150m-one-day-after-launch) — 2% YES
-- [Ostium FDV above $75M one day after launch?](/odds/ostium-fdv-above-75m-one-day-after-launch) — 2% YES
-- [Will the price of Bitcoin be above $38,000 on December 12?](/odds/will-the-price-of-bitcoin-be-above-38000-on-december-12) — 98% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
+- [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Probable FDV above $50M one day after launch?"?
 
-As of December 09, 2026, Polymarket prices YES at 10.5%.
+As of December 10, 2026, Polymarket prices YES at 10.5%.
 
 ### Where can I trade on this prediction market?
 

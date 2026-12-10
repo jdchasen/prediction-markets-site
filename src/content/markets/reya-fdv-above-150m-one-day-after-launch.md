@@ -3,8 +3,8 @@ title: "Reya FDV above $150M one day after launch?"
 description: "Reya FDV above $150M one day after launch? Odds: 2.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Reya FDV above $150M one day after launch?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 2.2

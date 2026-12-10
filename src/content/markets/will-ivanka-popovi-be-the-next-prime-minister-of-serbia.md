@@ -3,8 +3,8 @@ title: "Will Ivanka Popović be the next Prime Minister of Serbia?"
 description: "Will Ivanka Popović be the next Prime Minister of Serbia? Odds: 0.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ivanka Popović be the next Prime Minister of Serbia?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2028-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.3

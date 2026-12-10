@@ -3,8 +3,8 @@ title: "Will Arsenal finish first in UCL league phase?"
 description: "Will Arsenal finish first in UCL league phase? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Arsenal finish first in UCL league phase?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
 polymarketYes: 1.8

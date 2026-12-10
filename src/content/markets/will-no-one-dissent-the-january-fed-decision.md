@@ -3,8 +3,8 @@ title: "Will no one dissent the January Fed decision?"
 description: "Will no one dissent the January Fed decision? Odds: 49.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will no one dissent the January Fed decision?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-09
+status: "settled"
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-28
 tags: ["federal-reserve", "politics", "polymarket"]
 polymarketYes: 49.5

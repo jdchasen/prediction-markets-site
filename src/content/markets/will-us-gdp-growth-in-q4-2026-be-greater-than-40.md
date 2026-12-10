@@ -1,15 +1,15 @@
 ---
 title: "Will US GDP growth in Q4 2026 be greater than 4.0%?"
-description: "Will US GDP growth in Q4 2026 be greater than 4.0%? Odds: 7.0% YES on Polymarket. See live prices and trade this market."
+description: "Will US GDP growth in Q4 2026 be greater than 4.0%? Odds: 6.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will US GDP growth in Q4 2026 be greater than 4.0%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 7.0
-polymarketNo: 93.0
-polymarketVolume: 9849
+polymarketYes: 6.5
+polymarketNo: 93.5
+polymarketVolume: 9879
 polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-greater-than-4pt0pct"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-gr
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 7.0% | 93.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 6.5% | 93.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting) — 1% YES
-- [Will the Fed increase interest rates by 25 bps after the April 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2027-meeting) — 18% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
+- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
+- [Will Canada's annual inflation increase by ≤2.9% in November?](/odds/will-canadas-annual-inflation-increase-by-29-in-november) — 96% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will US GDP growth in Q4 2026 be greater than 4.0%?"?
 
-As of December 09, 2026, Polymarket prices YES at 7.0%.
+As of December 10, 2026, Polymarket prices YES at 6.5%.
 
 ### Where can I trade on this prediction market?
 
