@@ -3,7 +3,7 @@ title: "Will Sheikh Hasina return to Bangladesh by December 31?"
 description: "Will Sheikh Hasina return to Bangladesh by December 31? Odds: 14.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sheikh Hasina return to Bangladesh by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-10
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

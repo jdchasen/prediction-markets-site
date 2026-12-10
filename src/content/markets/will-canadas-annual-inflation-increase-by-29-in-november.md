@@ -3,7 +3,7 @@ title: "Will Canada's annual inflation increase by ≤2.9% in November?"
 description: "Will Canada's annual inflation increase by ≤2.9% in November? Odds: 95.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Canada's annual inflation increase by ≤2.9% in November?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-10
 expiryDate: 2026-12-15
 tags: ["economics", "polymarket", "sports"]

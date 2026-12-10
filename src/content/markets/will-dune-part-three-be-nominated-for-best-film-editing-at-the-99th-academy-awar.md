@@ -3,7 +3,7 @@ title: "Will \"Dune: Part Three\" be nominated for Best Film Editing at the 99th
 description: "Will \"Dune: Part Three\" be nominated for Best Film Editing at the 99th Academy Awards? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Dune: Part Three\" be nominated for Best Film Editing at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-10
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]

@@ -3,7 +3,7 @@ title: "Shanghai Sharks vs. Shanxi Loongs"
 description: "Shanghai Sharks vs. Shanxi Loongs Odds: 100.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Shanghai Sharks vs. Shanxi Loongs"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-10
 expiryDate: 2026-12-16
 tags: ["ai", "politics", "polymarket"]

@@ -9,7 +9,7 @@ expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
 polymarketYes: 6.5
 polymarketNo: 93.5
-polymarketVolume: 9879
+polymarketVolume: 9884
 polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-greater-than-4pt0pct"
 ---
 
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-us-gdp-growth-in-q4-2026-be-gr
 
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
-- [Will Canada's annual inflation increase by ≤2.9% in November?](/odds/will-canadas-annual-inflation-increase-by-29-in-november) — 96% YES
+- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 2% YES
 
 ## Frequently Asked Questions
 

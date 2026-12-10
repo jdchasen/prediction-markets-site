@@ -9,7 +9,7 @@ expiryDate: 2027-04-01
 tags: ["polymarket", "sports"]
 polymarketYes: 11.0
 polymarketNo: 89.0
-polymarketVolume: 98944
+polymarketVolume: 99122
 polymarketUrl: "https://polymarket.com/event/will-denver-broncos-win-the-2027-nfl-afc-championship-938"
 ---
 

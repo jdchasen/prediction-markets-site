@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-the-end-of-oak-street-be-nomin
 ## Related Markets
 
 - [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 15% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 40% YES
-- [Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?](/odds/will-nuisance-bear-win-best-documentary-feature-film-at-the-99th-academy-awards) — 1% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 48% YES
+- [Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?](/odds/will-nuisance-bear-win-best-documentary-feature-film-at-the-99th-academy-awards) — 0% YES
 
 ## Frequently Asked Questions
 

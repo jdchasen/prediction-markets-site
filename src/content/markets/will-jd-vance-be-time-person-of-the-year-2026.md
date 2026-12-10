@@ -3,7 +3,7 @@ title: "Will JD Vance be TIME Person of the Year 2026?"
 description: "Will JD Vance be TIME Person of the Year 2026? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will JD Vance be TIME Person of the Year 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-10
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

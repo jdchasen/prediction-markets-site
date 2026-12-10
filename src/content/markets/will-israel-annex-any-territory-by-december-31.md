@@ -1,14 +1,14 @@
 ---
 title: "Will Israel annex any territory by December 31?"
-description: "Will Israel annex any territory by December 31? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
+description: "Will Israel annex any territory by December 31? Odds: 1.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Israel annex any territory by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-10
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 1.9
-polymarketNo: 98.1
+polymarketYes: 1.7
+polymarketNo: 98.3
 polymarketVolume: 99264
 polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-december-31-348"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-israel-annex-any-territory-by-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.9% | 98.1% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.7% | 98.3% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
-- [Shanghai Sharks vs. Shanxi Loongs](/odds/shanghai-sharks-vs-shanxi-loongs) — 100% YES
+- [Clavicular sentenced to prison by December 31, 2026?](/odds/clavicular-sentenced-to-prison-by-december-31-2026) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Israel annex any territory by December 31?"?
 
-As of December 10, 2026, Polymarket prices YES at 1.9%.
+As of December 10, 2026, Polymarket prices YES at 1.7%.
 
 ### Where can I trade on this prediction market?
 

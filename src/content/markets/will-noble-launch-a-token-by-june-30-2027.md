@@ -9,7 +9,7 @@ expiryDate: 2027-07-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 6.5
 polymarketNo: 93.5
-polymarketVolume: 9894
+polymarketVolume: 9918
 polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-30-2027"
 ---
 
@@ -22,7 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-3
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 9% YES
+- [Will Predict.fun launch a token by December 31, 2027?](/odds/will-predictfun-launch-a-token-by-december-31-2027) — 100% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 8% YES
 
 ## Frequently Asked Questions
 

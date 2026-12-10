@@ -1,13 +1,13 @@
 ---
 title: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"
-description: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game? Odds: 46.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game? Odds: 45.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-10
 tags: ["politics", "polymarket"]
-polymarketYes: 46.0
-polymarketNo: 54.0
+polymarketYes: 45.5
+polymarketNo: 54.5
 polymarketVolume: 9912
 polymarketUrl: "https://polymarket.com/event/will-notre-dame-make-the-2027-college-football-playoff-national-championship-game-20260803190747147"
 ---
@@ -16,19 +16,19 @@ polymarketUrl: "https://polymarket.com/event/will-notre-dame-make-the-2027-colle
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 46.0% | 54.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 45.5% | 54.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
-- [Shanghai Sharks vs. Shanxi Loongs](/odds/shanghai-sharks-vs-shanxi-loongs) — 100% YES
+- [Clavicular sentenced to prison by December 31, 2026?](/odds/clavicular-sentenced-to-prison-by-december-31-2026) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"?
 
-As of December 10, 2026, Polymarket prices YES at 46.0%.
+As of December 10, 2026, Polymarket prices YES at 45.5%.
 
 ### Where can I trade on this prediction market?
 
