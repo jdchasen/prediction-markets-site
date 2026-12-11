@@ -1,14 +1,14 @@
 ---
 title: "Will Canada have the highest unemployment rate since 2016 this year?"
-description: "Will Canada have the highest unemployment rate since 2016 this year? Odds: 3.4% YES on Polymarket. See live prices and trade this market."
+description: "Will Canada have the highest unemployment rate since 2016 this year? Odds: 5.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Canada have the highest unemployment rate since 2016 this year?"
 category: "economics"
 status: "active"
 lastUpdated: 2026-12-11
 expiryDate: 2027-02-16
 tags: ["economics", "polymarket"]
-polymarketYes: 3.4
-polymarketNo: 96.6
+polymarketYes: 5.1
+polymarketNo: 94.8
 polymarketVolume: 9846
 polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unemployment-rate-since-2016-this-year"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.4% | 96.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 5.1% | 94.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
-- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 1% YES
+- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 2% YES
 - [Will Mexico’s 2026 Annual Inflation be at least 5.50%?](/odds/will-mexicos-2026-annual-inflation-be-at-least-550) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Canada have the highest unemployment rate since 2016 this year?"?
 
-As of December 11, 2026, Polymarket prices YES at 3.4%.
+As of December 11, 2026, Polymarket prices YES at 5.1%.
 
 ### Where can I trade on this prediction market?
 

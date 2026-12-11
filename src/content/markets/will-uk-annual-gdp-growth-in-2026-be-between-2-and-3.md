@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 ## Related Markets
 
-- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 3% YES
-- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 1% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
+- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 2% YES
 - [Will Mexico’s 2026 Annual Inflation be at least 5.50%?](/odds/will-mexicos-2026-annual-inflation-be-at-least-550) — 0% YES
 
 ## Frequently Asked Questions

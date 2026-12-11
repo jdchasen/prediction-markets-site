@@ -3,7 +3,7 @@ title: "Will Li Ganjie be the next member of China’s Politburo Standing Commit
 description: "Will Li Ganjie be the next member of China’s Politburo Standing Committee? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Li Ganjie be the next member of China’s Politburo Standing Committee?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-11
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

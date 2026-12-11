@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-adam-hamilton-win-the-2028-dem
 
 ## Related Markets
 
-- [Will Denver Broncos win the 2027 NFL AFC Championship?](/odds/will-denver-broncos-win-the-2027-nfl-afc-championship) — 12% YES
-- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 19% YES
+- [Will Denver Broncos win the 2027 NFL AFC Championship?](/odds/will-denver-broncos-win-the-2027-nfl-afc-championship) — 11% YES
+- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 18% YES
 - [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
 
 ## Frequently Asked Questions
