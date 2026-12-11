@@ -3,8 +3,8 @@ title: "Will Ilia Topuria fight Paddy Pimblett next?"
 description: "Will Ilia Topuria fight Paddy Pimblett next? Odds: 70.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ilia Topuria fight Paddy Pimblett next?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-10
+status: "settled"
+lastUpdated: 2026-12-11
 expiryDate: 2027-06-17
 tags: ["politics", "polymarket"]
 polymarketYes: 70.5

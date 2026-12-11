@@ -1,14 +1,14 @@
 ---
 title: "Will Drake appear at the 2027 Big Game halftime show?"
-description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 25.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Drake appear at the 2027 Big Game halftime show?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-11
 expiryDate: 2027-02-18
 tags: ["politics", "polymarket"]
-polymarketYes: 25.5
-polymarketNo: 74.5
+polymarketYes: 11.5
+polymarketNo: 88.5
 polymarketVolume: 9973
 polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-game-halftime-show"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-g
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 25.5% | 74.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 11.5% | 88.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
+- [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
-- [Clavicular sentenced to prison by December 31, 2026?](/odds/clavicular-sentenced-to-prison-by-december-31-2026) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Drake appear at the 2027 Big Game halftime show?"?
 
-As of December 10, 2026, Polymarket prices YES at 25.5%.
+As of December 11, 2026, Polymarket prices YES at 11.5%.
 
 ### Where can I trade on this prediction market?
 

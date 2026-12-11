@@ -4,7 +4,7 @@ description: "Will Avigdor Lieberman receive the second mandate to form a govern
 marketQuestion: "Will Avigdor Lieberman receive the second mandate to form a government after the 2026 Israeli election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-11
 expiryDate: 2027-01-01
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.1
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-avigdor-lieberman-receive-the-
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
+- [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 6% YES
-- [Clavicular sentenced to prison by December 31, 2026?](/odds/clavicular-sentenced-to-prison-by-december-31-2026) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Avigdor Lieberman receive the second mandate to form a government after the 2026 Israeli election?"?
 
-As of December 10, 2026, Polymarket prices YES at 0.1%.
+As of December 11, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

@@ -4,7 +4,7 @@ description: "Will Noble launch a token by June 30, 2027? Odds: 6.5% YES on Poly
 marketQuestion: "Will Noble launch a token by June 30, 2027?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-11
 expiryDate: 2027-07-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 6.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-3
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Will Predict.fun launch a token by December 31, 2027?](/odds/will-predictfun-launch-a-token-by-december-31-2027) — 100% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 8% YES
+- [Will Ethereum reach $2,000 in December?](/odds/will-ethereum-reach-2000-in-december) — 6% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Noble launch a token by June 30, 2027?"?
 
-As of December 10, 2026, Polymarket prices YES at 6.5%.
+As of December 11, 2026, Polymarket prices YES at 6.5%.
 
 ### Where can I trade on this prediction market?
 

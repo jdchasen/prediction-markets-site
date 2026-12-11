@@ -3,8 +3,8 @@ title: "Will Predict.fun launch a token by December 31, 2027?"
 description: "Will Predict.fun launch a token by December 31, 2027? Odds: 99.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Predict.fun launch a token by December 31, 2027?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-10
+status: "settled"
+lastUpdated: 2026-12-11
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 99.7

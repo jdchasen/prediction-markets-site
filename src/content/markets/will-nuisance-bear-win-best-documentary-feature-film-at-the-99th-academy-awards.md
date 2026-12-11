@@ -4,7 +4,7 @@ description: "Will Nuisance Bear win Best Documentary Feature Film at the 99th A
 marketQuestion: "Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-11
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
 polymarketYes: 0.4
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-nuisance-bear-win-best-documen
 
 - [Will "The End of Oak Street" be nominated for Best Sound at the 99th Academy Awards?](/odds/will-the-end-of-oak-street-be-nominated-for-best-sound-at-the-99th-academy-award) — 10% YES
 - [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 15% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 48% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 44% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?"?
 
-As of December 10, 2026, Polymarket prices YES at 0.4%.
+As of December 11, 2026, Polymarket prices YES at 0.4%.
 
 ### Where can I trade on this prediction market?
 

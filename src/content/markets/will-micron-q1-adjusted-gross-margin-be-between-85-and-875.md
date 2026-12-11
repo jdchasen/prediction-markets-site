@@ -3,8 +3,8 @@ title: "Will Micron Q1 adjusted gross margin be between 85% and 87.5%?"
 description: "Will Micron Q1 adjusted gross margin be between 85% and 87.5%? Odds: 75.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Micron Q1 adjusted gross margin be between 85% and 87.5%?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-10
+status: "settled"
+lastUpdated: 2026-12-11
 expiryDate: 2026-12-23
 tags: ["politics", "polymarket"]
 polymarketYes: 75.0

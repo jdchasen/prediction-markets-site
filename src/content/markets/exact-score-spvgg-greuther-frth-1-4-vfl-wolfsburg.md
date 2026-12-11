@@ -3,8 +3,8 @@ title: "Exact Score: SpVgg Greuther Fürth 1 - 4 VfL Wolfsburg?"
 description: "Exact Score: SpVgg Greuther Fürth 1 - 4 VfL Wolfsburg? Odds: 2.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Exact Score: SpVgg Greuther Fürth 1 - 4 VfL Wolfsburg?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-10
+status: "settled"
+lastUpdated: 2026-12-11
 expiryDate: 2026-12-13
 tags: ["politics", "polymarket"]
 polymarketYes: 2.7

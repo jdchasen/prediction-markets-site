@@ -3,8 +3,8 @@ title: "Israel military action against Syria by December 31, 2026?"
 description: "Israel military action against Syria by December 31, 2026? Odds: 46.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Israel military action against Syria by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-10
+status: "settled"
+lastUpdated: 2026-12-11
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 46.5

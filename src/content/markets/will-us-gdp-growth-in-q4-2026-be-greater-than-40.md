@@ -3,8 +3,8 @@ title: "Will US GDP growth in Q4 2026 be greater than 4.0%?"
 description: "Will US GDP growth in Q4 2026 be greater than 4.0%? Odds: 6.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will US GDP growth in Q4 2026 be greater than 4.0%?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-10
+status: "settled"
+lastUpdated: 2026-12-11
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
 polymarketYes: 6.5
