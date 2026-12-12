@@ -3,7 +3,7 @@ title: "Will \"The End of Oak Street\" be nominated for Best Sound at the 99th A
 description: "Will \"The End of Oak Street\" be nominated for Best Sound at the 99th Academy Awards? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"The End of Oak Street\" be nominated for Best Sound at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-12
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Kansas win the 2027 NCAA Men's Basketball National Championship?"
 description: "Will Kansas win the 2027 NCAA Men's Basketball National Championship? Odds: 4.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Kansas win the 2027 NCAA Men's Basketball National Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-12
 expiryDate: 2027-04-20
 tags: ["politics", "polymarket"]

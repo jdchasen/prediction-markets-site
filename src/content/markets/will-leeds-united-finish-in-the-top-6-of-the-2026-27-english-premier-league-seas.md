@@ -9,7 +9,7 @@ expiryDate: 2027-06-14
 tags: ["polymarket", "sports"]
 polymarketYes: 44.5
 polymarketNo: 55.5
-polymarketVolume: 9921
+polymarketVolume: 9935
 polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season"
 ---
 

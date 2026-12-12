@@ -3,7 +3,7 @@ title: "Will Russia capture Orikhiv by March 31, 2027?"
 description: "Will Russia capture Orikhiv by March 31, 2027? Odds: 14.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia capture Orikhiv by March 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-12
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]

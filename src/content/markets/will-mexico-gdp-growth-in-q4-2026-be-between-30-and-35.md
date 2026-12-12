@@ -8,7 +8,7 @@ lastUpdated: 2026-12-12
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
 polymarketYes: 1.1
-polymarketNo: 98.9
+polymarketNo: 99.0
 polymarketVolume: 9778
 polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-be-between-3pt0-and-3pt5"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.1% | 98.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 99.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 

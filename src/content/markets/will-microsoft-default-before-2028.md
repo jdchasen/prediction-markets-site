@@ -3,7 +3,7 @@ title: "Will Microsoft default before 2028?"
 description: "Will Microsoft default before 2028? Odds: 6.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Microsoft default before 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-12
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]

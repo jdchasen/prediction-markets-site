@@ -8,8 +8,8 @@ lastUpdated: 2026-12-12
 expiryDate: 2027-10-25
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 1.7
-polymarketNo: 98.4
-polymarketVolume: 99516
+polymarketNo: 98.3
+polymarketVolume: 99605
 polymarketUrl: "https://polymarket.com/event/will-myriam-bregman-win-the-2027-argentina-presidential-election"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-myriam-bregman-win-the-2027-ar
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.7% | 98.4% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.7% | 98.3% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
