@@ -3,8 +3,8 @@ title: "Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy
 description: "Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards? Odds: 0.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Nuisance Bear win Best Documentary Feature Film at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
 polymarketYes: 0.5

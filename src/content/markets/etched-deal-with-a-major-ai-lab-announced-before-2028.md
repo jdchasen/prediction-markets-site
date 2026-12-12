@@ -3,8 +3,8 @@ title: "Etched deal with a major AI lab announced before 2028?"
 description: "Etched deal with a major AI lab announced before 2028? Odds: 41.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Etched deal with a major AI lab announced before 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 41.5

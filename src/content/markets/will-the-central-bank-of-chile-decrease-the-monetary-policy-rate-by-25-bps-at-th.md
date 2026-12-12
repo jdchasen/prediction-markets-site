@@ -3,8 +3,8 @@ title: "Will the Central Bank of Chile decrease the monetary policy rate by 25 b
 description: "Will the Central Bank of Chile decrease the monetary policy rate by 25 bps at the December meeting? Odds: 0.1% YES on Polymarket. See live prices and trade t..."
 marketQuestion: "Will the Central Bank of Chile decrease the monetary policy rate by 25 bps at the December meeting?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2026-12-15
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1

@@ -3,8 +3,8 @@ title: "Will the ECB increase the deposit facility rate by 25 bps at the Februar
 description: "Will the ECB increase the deposit facility rate by 25 bps at the February meeting? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the ECB increase the deposit facility rate by 25 bps at the February meeting?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-02-04
 tags: ["politics", "polymarket"]
 polymarketYes: 4.0

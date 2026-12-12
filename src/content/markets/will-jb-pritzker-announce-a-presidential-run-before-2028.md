@@ -3,8 +3,8 @@ title: "Will J.B. Pritzker announce a Presidential run before 2028?"
 description: "Will J.B. Pritzker announce a Presidential run before 2028? Odds: 94.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will J.B. Pritzker announce a Presidential run before 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 94.0

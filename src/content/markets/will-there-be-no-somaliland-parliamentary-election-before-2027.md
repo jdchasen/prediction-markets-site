@@ -3,8 +3,8 @@ title: "Will there be no Somaliland parliamentary election before 2027?"
 description: "Will there be no Somaliland parliamentary election before 2027? Odds: 98.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will there be no Somaliland parliamentary election before 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 98.8

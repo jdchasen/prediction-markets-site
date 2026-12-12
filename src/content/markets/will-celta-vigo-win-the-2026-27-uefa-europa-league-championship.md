@@ -3,8 +3,8 @@ title: "Will Celta Vigo win the 2026-27 UEFA Europa League Championship?"
 description: "Will Celta Vigo win the 2026-27 UEFA Europa League Championship? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Celta Vigo win the 2026-27 UEFA Europa League Championship?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-05-30
 tags: ["politics", "polymarket"]
 polymarketYes: 1.6

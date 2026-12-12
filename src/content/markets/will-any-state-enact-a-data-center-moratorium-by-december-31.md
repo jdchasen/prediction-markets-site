@@ -3,8 +3,8 @@ title: "Will any state enact a data center moratorium by December 31?"
 description: "Will any state enact a data center moratorium by December 31? Odds: 53.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will any state enact a data center moratorium by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 53.2

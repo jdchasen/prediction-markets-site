@@ -1,14 +1,14 @@
 ---
 title: "Will Denver Broncos win the 2027 NFL AFC Championship?"
-description: "Will Denver Broncos win the 2027 NFL AFC Championship? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Denver Broncos win the 2027 NFL AFC Championship? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Denver Broncos win the 2027 NFL AFC Championship?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-11
+lastUpdated: 2026-12-12
 expiryDate: 2027-04-01
 tags: ["polymarket", "sports"]
-polymarketYes: 11.0
-polymarketNo: 89.0
+polymarketYes: 11.5
+polymarketNo: 88.5
 polymarketVolume: 99125
 polymarketUrl: "https://polymarket.com/event/will-denver-broncos-win-the-2027-nfl-afc-championship-938"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-denver-broncos-win-the-2027-nf
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 11.0% | 89.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 11.5% | 88.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Inter Milan reach the 2027 UEFA Champions League semifinal?](/odds/will-inter-milan-reach-the-2027-uefa-champions-league-semifinal) — 18% YES
 - [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?](/odds/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-seas) — 44% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Denver Broncos win the 2027 NFL AFC Championship?"?
 
-As of December 11, 2026, Polymarket prices YES at 11.0%.
+As of December 12, 2026, Polymarket prices YES at 11.5%.
 
 ### Where can I trade on this prediction market?
 

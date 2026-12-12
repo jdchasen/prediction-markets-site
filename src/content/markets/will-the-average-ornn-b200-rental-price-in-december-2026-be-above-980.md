@@ -3,8 +3,8 @@ title: "Will the average Ornn B200 rental price in December 2026 be above $9.80?
 description: "Will the average Ornn B200 rental price in December 2026 be above $9.80? Odds: 3.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn B200 rental price in December 2026 be above $9.80?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 3.0

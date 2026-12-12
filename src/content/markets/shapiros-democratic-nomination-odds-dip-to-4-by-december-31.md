@@ -3,8 +3,8 @@ title: "Shapiro's Democratic nomination odds dip to 4% by December 31?"
 description: "Shapiro's Democratic nomination odds dip to 4% by December 31? Odds: 9.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Shapiro's Democratic nomination odds dip to 4% by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 9.0

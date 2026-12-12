@@ -3,8 +3,8 @@ title: "AOC's Democratic nomination odds hit 20% by December 31?"
 description: "AOC's Democratic nomination odds hit 20% by December 31? Odds: 0.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "AOC's Democratic nomination odds hit 20% by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.5

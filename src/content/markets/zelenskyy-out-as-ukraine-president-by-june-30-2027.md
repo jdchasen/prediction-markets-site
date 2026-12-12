@@ -3,8 +3,8 @@ title: "Zelenskyy out as Ukraine president by June 30, 2027?"
 description: "Zelenskyy out as Ukraine president by June 30, 2027? Odds: 13.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Zelenskyy out as Ukraine president by June 30, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-07-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 13.5

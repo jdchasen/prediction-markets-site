@@ -3,8 +3,8 @@ title: "Will Inter Milan reach the 2027 UEFA Champions League semifinal?"
 description: "Will Inter Milan reach the 2027 UEFA Champions League semifinal? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Inter Milan reach the 2027 UEFA Champions League semifinal?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-04-18
 tags: ["polymarket", "sports"]
 polymarketYes: 18.5

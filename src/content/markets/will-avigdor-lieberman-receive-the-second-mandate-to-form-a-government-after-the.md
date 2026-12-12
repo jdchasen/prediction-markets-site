@@ -3,8 +3,8 @@ title: "Will Avigdor Lieberman receive the second mandate to form a government a
 description: "Will Avigdor Lieberman receive the second mandate to form a government after the 2026 Israeli election? Odds: 0.1% YES on Polymarket. See live prices and tra..."
 marketQuestion: "Will Avigdor Lieberman receive the second mandate to form a government after the 2026 Israeli election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-11
+status: "settled"
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.1

@@ -4,12 +4,12 @@ description: "Will Ethereum reach $2,000 in December? Odds: 5.5% YES on Polymark
 marketQuestion: "Will Ethereum reach $2,000 in December?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-11
+lastUpdated: 2026-12-12
 expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 5.5
 polymarketNo: 94.5
-polymarketVolume: 99132
+polymarketVolume: 99259
 polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-2000-in-december-2026"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-2000-in-decembe
 
 ### What are the current odds for "Will Ethereum reach $2,000 in December?"?
 
-As of December 11, 2026, Polymarket prices YES at 5.5%.
+As of December 12, 2026, Polymarket prices YES at 5.5%.
 
 ### Where can I trade on this prediction market?
 
