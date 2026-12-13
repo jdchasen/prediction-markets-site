@@ -9,7 +9,7 @@ expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
 polymarketYes: 15.4
 polymarketNo: 84.6
-polymarketVolume: 9980
+polymarketVolume: 9990
 polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards-20261013180153422"
 ---
 
@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 
 ## Related Markets
 
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 44% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 46% YES
 - [Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?](/odds/will-inde-navarrette-be-nominated-for-best-actress-at-the-99th-academy-awards) — 86% YES
 
 ## Frequently Asked Questions

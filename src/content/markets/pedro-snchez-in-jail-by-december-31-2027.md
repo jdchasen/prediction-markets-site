@@ -3,7 +3,7 @@ title: "Pedro Sánchez in jail by December 31, 2027?"
 description: "Pedro Sánchez in jail by December 31, 2027? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Pedro Sánchez in jail by December 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-13
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]

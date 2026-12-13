@@ -1,14 +1,14 @@
 ---
 title: "Will Marseille finish top 8 in UEL league phase?"
-description: "Will Marseille finish top 8 in UEL league phase? Odds: 2.3% YES on Polymarket. See live prices and trade this market."
+description: "Will Marseille finish top 8 in UEL league phase? Odds: 2.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Marseille finish top 8 in UEL league phase?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-13
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
-polymarketYes: 2.3
-polymarketNo: 97.7
+polymarketYes: 2.6
+polymarketNo: 97.4
 polymarketVolume: 9957
 polymarketUrl: "https://polymarket.com/event/will-marseille-finish-top-8-in-uel-league-phase"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-marseille-finish-top-8-in-uel-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.3% | 97.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.6% | 97.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Marseille finish top 8 in UEL league phase?"?
 
-As of December 13, 2026, Polymarket prices YES at 2.3%.
+As of December 13, 2026, Polymarket prices YES at 2.6%.
 
 ### Where can I trade on this prediction market?
 

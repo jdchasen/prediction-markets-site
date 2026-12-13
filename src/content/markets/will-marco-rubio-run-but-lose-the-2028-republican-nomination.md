@@ -3,7 +3,7 @@ title: "Will Marco Rubio run but lose the 2028 Republican nomination?"
 description: "Will Marco Rubio run but lose the 2028 Republican nomination? Odds: 33.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Marco Rubio run but lose the 2028 Republican nomination?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-13
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]

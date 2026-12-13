@@ -1,14 +1,14 @@
 ---
 title: "Will a coin launched in 2026 end the year in the top 50?"
-description: "Will a coin launched in 2026 end the year in the top 50? Odds: 25.0% YES on Polymarket. See live prices and trade this market."
+description: "Will a coin launched in 2026 end the year in the top 50? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will a coin launched in 2026 end the year in the top 50?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-13
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 25.0
-polymarketNo: 75.0
+polymarketYes: 23.5
+polymarketNo: 76.5
 polymarketVolume: 9951
 polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-in-the-top-50"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-th
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 25.0% | 75.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 23.5% | 76.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will a coin launched in 2026 end the year in the top 50?"?
 
-As of December 13, 2026, Polymarket prices YES at 25.0%.
+As of December 13, 2026, Polymarket prices YES at 23.5%.
 
 ### Where can I trade on this prediction market?
 

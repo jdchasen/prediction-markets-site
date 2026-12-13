@@ -9,7 +9,7 @@ expiryDate: 2027-01-10
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 50.5
 polymarketNo: 49.5
-polymarketVolume: 97438
+polymarketVolume: 97440
 polymarketUrl: "https://polymarket.com/event/will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0"
 ---
 

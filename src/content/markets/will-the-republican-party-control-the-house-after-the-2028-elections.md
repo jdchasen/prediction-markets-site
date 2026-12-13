@@ -3,7 +3,7 @@ title: "Will the Republican Party control the House after the 2028 elections?"
 description: "Will the Republican Party control the House after the 2028 elections? Odds: 20.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Republican Party control the House after the 2028 elections?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-13
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]

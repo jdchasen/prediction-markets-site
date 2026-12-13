@@ -3,7 +3,7 @@ title: "AI lab announces P vs NP solution in 2026?"
 description: "AI lab announces P vs NP solution in 2026? Odds: 3.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "AI lab announces P vs NP solution in 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-13
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
