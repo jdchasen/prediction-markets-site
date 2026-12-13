@@ -3,8 +3,8 @@ title: "Will Ethereum dip to $1,200 in December?"
 description: "Will Ethereum dip to $1,200 in December? Odds: 26.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ethereum dip to $1,200 in December?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-12
+status: "settled"
+lastUpdated: 2026-12-13
 expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 26.0

@@ -1,14 +1,14 @@
 ---
 title: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"
-description: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season? Odds: 44.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season? Odds: 45.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-13
 expiryDate: 2027-06-14
 tags: ["polymarket", "sports"]
-polymarketYes: 44.5
-polymarketNo: 55.5
+polymarketYes: 45.5
+polymarketNo: 54.5
 polymarketVolume: 9935
 polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 44.5% | 55.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 45.5% | 54.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top
 
 ### What are the current odds for "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"?
 
-As of December 12, 2026, Polymarket prices YES at 44.5%.
+As of December 13, 2026, Polymarket prices YES at 45.5%.
 
 ### Where can I trade on this prediction market?
 

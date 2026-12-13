@@ -3,8 +3,8 @@ title: "Will Google be the best AI lab on January 15, 2027?"
 description: "Will Google be the best AI lab on January 15, 2027? Odds: 77.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Google be the best AI lab on January 15, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-12
+status: "settled"
+lastUpdated: 2026-12-13
 expiryDate: 2027-01-16
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 77.5

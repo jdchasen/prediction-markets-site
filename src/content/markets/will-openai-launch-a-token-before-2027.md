@@ -4,7 +4,7 @@ description: "Will OpenAI launch a token before 2027? Odds: 1.2% YES on Polymark
 marketQuestion: "Will OpenAI launch a token before 2027?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-13
 expiryDate: 2027-01-01
 tags: ["ai", "crypto", "polymarket"]
 polymarketYes: 1.2
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-openai-launch-a-token-before-2
 
 ## Related Markets
 
-- [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Will Ethereum dip to $1,200 in December?](/odds/will-ethereum-dip-to-1200-in-december) — 26% YES
 - [Will Ethereum reach $2,000 in December?](/odds/will-ethereum-reach-2000-in-december) — 6% YES
+- [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will OpenAI launch a token before 2027?"?
 
-As of December 12, 2026, Polymarket prices YES at 1.2%.
+As of December 13, 2026, Polymarket prices YES at 1.2%.
 
 ### Where can I trade on this prediction market?
 

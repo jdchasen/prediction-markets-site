@@ -4,12 +4,12 @@ description: "Will Myriam Bregman win the 2027 Argentina presidential election? 
 marketQuestion: "Will Myriam Bregman win the 2027 Argentina presidential election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-13
 expiryDate: 2027-10-25
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 1.7
 polymarketNo: 98.3
-polymarketVolume: 99605
+polymarketVolume: 99616
 polymarketUrl: "https://polymarket.com/event/will-myriam-bregman-win-the-2027-argentina-presidential-election"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-myriam-bregman-win-the-2027-ar
 
 ### What are the current odds for "Will Myriam Bregman win the 2027 Argentina presidential election?"?
 
-As of December 12, 2026, Polymarket prices YES at 1.7%.
+As of December 13, 2026, Polymarket prices YES at 1.7%.
 
 ### Where can I trade on this prediction market?
 

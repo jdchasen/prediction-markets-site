@@ -3,8 +3,8 @@ title: "Will Jensen Huang join a new company by December 31, 2026?"
 description: "Will Jensen Huang join a new company by December 31, 2026? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jensen Huang join a new company by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-12
+status: "settled"
+lastUpdated: 2026-12-13
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 1.5
