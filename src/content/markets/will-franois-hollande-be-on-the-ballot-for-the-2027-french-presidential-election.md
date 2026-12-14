@@ -3,7 +3,7 @@ title: "Will François Hollande be on the ballot for the 2027 French presidentia
 description: "Will François Hollande be on the ballot for the 2027 French presidential election? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will François Hollande be on the ballot for the 2027 French presidential election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-14
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]

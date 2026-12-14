@@ -1,14 +1,14 @@
 ---
 title: "Will a coin launched in 2026 end the year in the top 50?"
-description: "Will a coin launched in 2026 end the year in the top 50? Odds: 24.0% YES on Polymarket. See live prices and trade this market."
+description: "Will a coin launched in 2026 end the year in the top 50? Odds: 28.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will a coin launched in 2026 end the year in the top 50?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-14
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 24.0
-polymarketNo: 76.0
+polymarketYes: 28.5
+polymarketNo: 71.5
 polymarketVolume: 9951
 polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-in-the-top-50"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-th
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 24.0% | 76.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 28.5% | 71.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-th
 
 ### What are the current odds for "Will a coin launched in 2026 end the year in the top 50?"?
 
-As of December 14, 2026, Polymarket prices YES at 24.0%.
+As of December 14, 2026, Polymarket prices YES at 28.5%.
 
 ### Where can I trade on this prediction market?
 

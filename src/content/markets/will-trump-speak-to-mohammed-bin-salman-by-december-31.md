@@ -1,14 +1,14 @@
 ---
 title: "Will Trump speak to Mohammed bin Salman by December 31?"
-description: "Will Trump speak to Mohammed bin Salman by December 31? Odds: 45.7% YES on Polymarket. See live prices and trade this market."
+description: "Will Trump speak to Mohammed bin Salman by December 31? Odds: 45.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump speak to Mohammed bin Salman by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-14
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket", "trump"]
-polymarketYes: 45.7
-polymarketNo: 54.3
+polymarketYes: 45.6
+polymarketNo: 54.4
 polymarketVolume: 9888
 polymarketUrl: "https://polymarket.com/event/will-trump-speak-to-mohammed-bin-salman-by-december-31-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-trump-speak-to-mohammed-bin-sa
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 45.7% | 54.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 45.6% | 54.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-trump-speak-to-mohammed-bin-sa
 
 ### What are the current odds for "Will Trump speak to Mohammed bin Salman by December 31?"?
 
-As of December 14, 2026, Polymarket prices YES at 45.7%.
+As of December 14, 2026, Polymarket prices YES at 45.6%.
 
 ### Where can I trade on this prediction market?
 

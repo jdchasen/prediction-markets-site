@@ -19,11 +19,6 @@ polymarketUrl: "https://polymarket.com/event/elon-musk-of-tweets-december-2026-8
 |----------|-----|-----|--------|-------|
 | Polymarket | 0.2% | 99.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
-## Related Markets
-
-- [Will Elon Musk post 1320-1359 tweets in December 2026?](/odds/will-elon-musk-post-1320-1359-tweets-in-december-2026) — 6% YES
-- [Will Elon Musk post 380-399 tweets from December 11 to December 18, 2026?](/odds/will-elon-musk-post-380-399-tweets-from-december-11-to-december-18-2026) — 8% YES
-
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Elon Musk post 840-879 tweets in December 2026?"?

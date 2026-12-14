@@ -1,15 +1,15 @@
 ---
 title: "Bitcoin quantum-resistant upgrade activated by June 30, 2027?"
-description: "Bitcoin quantum-resistant upgrade activated by June 30, 2027? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
+description: "Bitcoin quantum-resistant upgrade activated by June 30, 2027? Odds: 23.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bitcoin quantum-resistant upgrade activated by June 30, 2027?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-14
 expiryDate: 2027-07-01
 tags: ["bitcoin", "crypto", "polymarket"]
-polymarketYes: 23.5
-polymarketNo: 76.5
-polymarketVolume: 99585
+polymarketYes: 23.0
+polymarketNo: 77.0
+polymarketVolume: 99722
 polymarketUrl: "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 23.5% | 76.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 23.0% | 77.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-a
 
 ### What are the current odds for "Bitcoin quantum-resistant upgrade activated by June 30, 2027?"?
 
-As of December 14, 2026, Polymarket prices YES at 23.5%.
+As of December 14, 2026, Polymarket prices YES at 23.0%.
 
 ### Where can I trade on this prediction market?
 

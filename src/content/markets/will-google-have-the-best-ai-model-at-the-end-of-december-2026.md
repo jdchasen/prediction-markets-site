@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 88.5
 polymarketNo: 11.5
-polymarketVolume: 994758
+polymarketVolume: 995300
 polymarketUrl: "https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026"
 ---
 

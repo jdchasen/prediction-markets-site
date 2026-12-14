@@ -21,9 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 
 ## Related Markets
 
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 46% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 44% YES
 - [Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?](/odds/will-inde-navarrette-be-nominated-for-best-actress-at-the-99th-academy-awards) — 86% YES
-- [Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?](/odds/will-robert-aramayo-be-nominated-for-best-actor-at-the-99th-academy-awards) — 2% YES
 
 ## Frequently Asked Questions
 

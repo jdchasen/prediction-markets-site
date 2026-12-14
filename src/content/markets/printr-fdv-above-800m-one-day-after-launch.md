@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 ## Related Markets
 
+- [Bitcoin quantum-resistant upgrade activated by June 30, 2027?](/odds/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027) — 23% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Bitcoin quantum-resistant upgrade activated by June 30, 2027?](/odds/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027) — 24% YES
 - [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions

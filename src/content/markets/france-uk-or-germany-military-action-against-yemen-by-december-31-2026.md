@@ -1,13 +1,13 @@
 ---
 title: "France, UK, or Germany military action against Yemen by December 31, 2026?"
-description: "France, UK, or Germany military action against Yemen by December 31, 2026? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
+description: "France, UK, or Germany military action against Yemen by December 31, 2026? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "France, UK, or Germany military action against Yemen by December 31, 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-14
 expiryDate: 2026-12-31
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 1.5
+polymarketYes: 1.4
 polymarketNo: 98.6
 polymarketVolume: 9910
 polymarketUrl: "https://polymarket.com/event/france-uk-or-germany-military-action-against-yemen-by-december-31-2026-20260914"
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/france-uk-or-germany-military-actio
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.5% | 98.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.4% | 98.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/france-uk-or-germany-military-actio
 
 ### What are the current odds for "France, UK, or Germany military action against Yemen by December 31, 2026?"?
 
-As of December 14, 2026, Polymarket prices YES at 1.5%.
+As of December 14, 2026, Polymarket prices YES at 1.4%.
 
 ### Where can I trade on this prediction market?
 

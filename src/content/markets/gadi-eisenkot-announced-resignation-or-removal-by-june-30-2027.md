@@ -3,7 +3,7 @@ title: "Gadi Eisenkot announced resignation or removal by June 30, 2027?"
 description: "Gadi Eisenkot announced resignation or removal by June 30, 2027? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Gadi Eisenkot announced resignation or removal by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-14
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

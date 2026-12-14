@@ -1,14 +1,14 @@
 ---
 title: "Will Anthropic be the second-best AI Agent Lab at the end of December 2026?"
-description: "Will Anthropic be the second-best AI Agent Lab at the end of December 2026? Odds: 6.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Anthropic be the second-best AI Agent Lab at the end of December 2026? Odds: 7.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Anthropic be the second-best AI Agent Lab at the end of December 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-14
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 6.5
-polymarketNo: 93.5
+polymarketYes: 7.0
+polymarketNo: 93.0
 polymarketVolume: 9954
 polymarketUrl: "https://polymarket.com/event/will-anthropic-be-the-second-best-ai-agent-lab-at-the-end-of-december-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-anthropic-be-the-second-best-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 6.5% | 93.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 7.0% | 93.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-anthropic-be-the-second-best-a
 
 ### What are the current odds for "Will Anthropic be the second-best AI Agent Lab at the end of December 2026?"?
 
-As of December 14, 2026, Polymarket prices YES at 6.5%.
+As of December 14, 2026, Polymarket prices YES at 7.0%.
 
 ### Where can I trade on this prediction market?
 

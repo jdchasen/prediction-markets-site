@@ -9,7 +9,7 @@ expiryDate: 2027-01-10
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 50.0
 polymarketNo: 50.0
-polymarketVolume: 97464
+polymarketVolume: 97484
 polymarketUrl: "https://polymarket.com/event/will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-chinas-annual-inflation-in-202
 
 ## Related Markets
 
-- [Will South African inflation be between 4.1% and 4.4% in 2026?](/odds/will-south-african-inflation-be-between-41-and-44-in-2026) — 10% YES
-- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
+- [Will South African inflation be between 4.1% and 4.4% in 2026?](/odds/will-south-african-inflation-be-between-41-and-44-in-2026) — 9% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 1% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
 
 ## Frequently Asked Questions
 
