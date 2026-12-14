@@ -4,7 +4,7 @@ description: "Will Marseille finish top 8 in UEL league phase? Odds: 2.6% YES on
 marketQuestion: "Will Marseille finish top 8 in UEL league phase?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-13
+lastUpdated: 2026-12-14
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
 polymarketYes: 2.6
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-marseille-finish-top-8-in-uel-
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 5% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Marseille finish top 8 in UEL league phase?"?
 
-As of December 13, 2026, Polymarket prices YES at 2.6%.
+As of December 14, 2026, Polymarket prices YES at 2.6%.
 
 ### Where can I trade on this prediction market?
 

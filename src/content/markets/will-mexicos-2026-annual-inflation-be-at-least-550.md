@@ -4,7 +4,7 @@ description: "Will Mexico’s 2026 Annual Inflation be at least 5.50%? Odds: 0.1
 marketQuestion: "Will Mexico’s 2026 Annual Inflation be at least 5.50%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-13
+lastUpdated: 2026-12-14
 expiryDate: 2027-01-09
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 0.1
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-mexicos-2026-annual-inflation-
 ## Related Markets
 
 - [Will China's annual inflation in 2026 be between 0.6% and 1.0%?](/odds/will-chinas-annual-inflation-in-2026-be-between-06-and-10) — 50% YES
+- [Will South African inflation be between 4.1% and 4.4% in 2026?](/odds/will-south-african-inflation-be-between-41-and-44-in-2026) — 10% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
-- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mexico’s 2026 Annual Inflation be at least 5.50%?"?
 
-As of December 13, 2026, Polymarket prices YES at 0.1%.
+As of December 14, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

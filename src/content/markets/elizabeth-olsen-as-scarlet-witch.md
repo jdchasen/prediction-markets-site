@@ -3,8 +3,8 @@ title: "Elizabeth Olsen as Scarlet Witch?"
 description: "Elizabeth Olsen as Scarlet Witch? Odds: 96.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Elizabeth Olsen as Scarlet Witch?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-13
+status: "settled"
+lastUpdated: 2026-12-14
 expiryDate: 2027-07-01
 tags: ["ethereum", "politics", "polymarket"]
 polymarketYes: 96.5

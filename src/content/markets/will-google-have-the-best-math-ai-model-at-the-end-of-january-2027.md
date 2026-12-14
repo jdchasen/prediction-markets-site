@@ -3,8 +3,8 @@ title: "Will Google have the best Math AI model at the end of January 2027?"
 description: "Will Google have the best Math AI model at the end of January 2027? Odds: 75.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Google have the best Math AI model at the end of January 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-13
+status: "settled"
+lastUpdated: 2026-12-14
 expiryDate: 2027-02-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 75.5

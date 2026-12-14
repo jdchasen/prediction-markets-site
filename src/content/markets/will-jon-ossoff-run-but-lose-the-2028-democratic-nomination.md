@@ -3,8 +3,8 @@ title: "Will Jon Ossoff run but lose the 2028 Democratic nomination?"
 description: "Will Jon Ossoff run but lose the 2028 Democratic nomination? Odds: 35.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jon Ossoff run but lose the 2028 Democratic nomination?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-13
+status: "settled"
+lastUpdated: 2026-12-14
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
 polymarketYes: 35.0

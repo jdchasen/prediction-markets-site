@@ -1,15 +1,15 @@
 ---
 title: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"
-description: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season? Odds: 45.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season? Odds: 44.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-13
+lastUpdated: 2026-12-14
 expiryDate: 2027-06-14
 tags: ["polymarket", "sports"]
-polymarketYes: 45.5
-polymarketNo: 54.5
-polymarketVolume: 9935
+polymarketYes: 44.5
+polymarketNo: 55.5
+polymarketVolume: 9937
 polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-season"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 45.5% | 54.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 44.5% | 55.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Denver Broncos win the 2027 NFL AFC Championship?](/odds/will-denver-broncos-win-the-2027-nfl-afc-championship) — 12% YES
 - [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 42% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"?
 
-As of December 13, 2026, Polymarket prices YES at 45.5%.
+As of December 14, 2026, Polymarket prices YES at 44.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,8 +3,8 @@ title: "Will Notre Dame Make the 2027 College Football Playoff National Champion
 description: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game? Odds: 45.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Notre Dame Make the 2027 College Football Playoff National Championship Game?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-13
+status: "settled"
+lastUpdated: 2026-12-14
 tags: ["politics", "polymarket"]
 polymarketYes: 45.0
 polymarketNo: 55.0

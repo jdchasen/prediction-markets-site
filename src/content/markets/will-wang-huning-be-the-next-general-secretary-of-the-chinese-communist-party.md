@@ -3,8 +3,8 @@ title: "Will Wang Huning be the next General Secretary of the Chinese Communist 
 description: "Will Wang Huning be the next General Secretary of the Chinese Communist Party? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Wang Huning be the next General Secretary of the Chinese Communist Party?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-13
+status: "settled"
+lastUpdated: 2026-12-14
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1

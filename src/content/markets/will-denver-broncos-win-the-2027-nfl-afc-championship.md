@@ -3,8 +3,8 @@ title: "Will Denver Broncos win the 2027 NFL AFC Championship?"
 description: "Will Denver Broncos win the 2027 NFL AFC Championship? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Denver Broncos win the 2027 NFL AFC Championship?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-13
+status: "settled"
+lastUpdated: 2026-12-14
 expiryDate: 2027-04-01
 tags: ["polymarket", "sports"]
 polymarketYes: 11.5
