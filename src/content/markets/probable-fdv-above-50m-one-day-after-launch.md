@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 ## Related Markets
 
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?](/odds/will-openrouter-process-at-least-1075t-tokens-nov-30-to-dec-27-2026) — 26% YES
 - [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
+- [Will OpenAI launch a token before 2027?](/odds/will-openai-launch-a-token-before-2027) — 1% YES
 
 ## Frequently Asked Questions
 

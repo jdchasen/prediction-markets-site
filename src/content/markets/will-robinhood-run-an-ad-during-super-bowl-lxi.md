@@ -1,14 +1,14 @@
 ---
 title: "Will Robinhood run an Ad during Super Bowl LXI?"
-description: "Will Robinhood run an Ad during Super Bowl LXI? Odds: 42.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Robinhood run an Ad during Super Bowl LXI? Odds: 47.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Robinhood run an Ad during Super Bowl LXI?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-15
 expiryDate: 2027-02-15
 tags: ["polymarket", "sports"]
-polymarketYes: 42.0
-polymarketNo: 58.0
+polymarketYes: 47.5
+polymarketNo: 52.5
 polymarketVolume: 9978
 polymarketUrl: "https://polymarket.com/event/will-robinhood-run-an-ad-during-super-bowl-lxi"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-robinhood-run-an-ad-during-sup
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 42.0% | 58.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 47.5% | 52.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-robinhood-run-an-ad-during-sup
 
 ### What are the current odds for "Will Robinhood run an Ad during Super Bowl LXI?"?
 
-As of December 15, 2026, Polymarket prices YES at 42.0%.
+As of December 15, 2026, Polymarket prices YES at 47.5%.
 
 ### Where can I trade on this prediction market?
 

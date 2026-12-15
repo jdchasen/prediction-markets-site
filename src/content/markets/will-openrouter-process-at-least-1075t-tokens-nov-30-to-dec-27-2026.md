@@ -3,7 +3,7 @@ title: "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?"
 description: "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026? Odds: 26.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-15
 expiryDate: 2026-12-28
 tags: ["crypto", "polymarket"]

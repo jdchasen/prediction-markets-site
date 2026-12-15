@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-openai-not-ipo-by-december-31-
 
 ## Related Markets
 
-- [Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?](/odds/will-apples-market-capitalization-be-between-550t-and-600t-at-the-end-of-2026) — 3% YES
+- [Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?](/odds/will-apples-market-capitalization-be-between-550t-and-600t-at-the-end-of-2026) — 5% YES
 
 ## Frequently Asked Questions
 

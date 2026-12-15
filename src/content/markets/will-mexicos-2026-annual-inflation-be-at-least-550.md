@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-mexicos-2026-annual-inflation-
 
 ## Related Markets
 
-- [Will China's annual inflation in 2026 be between 0.6% and 1.0%?](/odds/will-chinas-annual-inflation-in-2026-be-between-06-and-10) — 47% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 2% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
+- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 1% YES
 
 ## Frequently Asked Questions
 

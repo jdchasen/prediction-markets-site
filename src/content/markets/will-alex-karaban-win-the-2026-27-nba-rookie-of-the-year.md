@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 ## Related Markets
 
 - [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 42% YES
+- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 48% YES
 - [Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?](/odds/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-seas) — 44% YES
 
 ## Frequently Asked Questions

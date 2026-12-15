@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-3
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?](/odds/will-openrouter-process-at-least-1075t-tokens-nov-30-to-dec-27-2026) — 26% YES
+- [Will OpenAI launch a token before 2027?](/odds/will-openai-launch-a-token-before-2027) — 1% YES
 
 ## Frequently Asked Questions
 

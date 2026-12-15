@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["polymarket", "tech"]
 polymarketYes: 0.2
 polymarketNo: 99.8
-polymarketVolume: 9896
+polymarketVolume: 9996
 polymarketUrl: "https://polymarket.com/event/elon-musk-of-tweets-december-2026-840-879"
 ---
 

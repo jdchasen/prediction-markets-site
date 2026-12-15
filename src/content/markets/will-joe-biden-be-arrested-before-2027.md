@@ -3,7 +3,7 @@ title: "Will Joe Biden be arrested before 2027?"
 description: "Will Joe Biden be arrested before 2027? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Joe Biden be arrested before 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-15
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
