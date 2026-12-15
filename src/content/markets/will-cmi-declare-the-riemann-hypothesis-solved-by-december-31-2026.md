@@ -3,8 +3,8 @@ title: "Will CMI declare the Riemann Hypothesis solved by December 31, 2026?"
 description: "Will CMI declare the Riemann Hypothesis solved by December 31, 2026? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will CMI declare the Riemann Hypothesis solved by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 1.1

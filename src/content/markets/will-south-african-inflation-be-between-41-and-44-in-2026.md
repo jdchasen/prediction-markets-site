@@ -3,8 +3,8 @@ title: "Will South African inflation be between 4.1% and 4.4% in 2026?"
 description: "Will South African inflation be between 4.1% and 4.4% in 2026? Odds: 9.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will South African inflation be between 4.1% and 4.4% in 2026?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-21
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 9.4

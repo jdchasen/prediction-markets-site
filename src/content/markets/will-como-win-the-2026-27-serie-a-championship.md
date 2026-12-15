@@ -1,14 +1,14 @@
 ---
 title: "Will Como win the 2026-27 Serie A Championship?"
-description: "Will Como win the 2026-27 Serie A Championship? Odds: 6.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Como win the 2026-27 Serie A Championship? Odds: 6.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Como win the 2026-27 Serie A Championship?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-14
+lastUpdated: 2026-12-15
 expiryDate: 2027-05-30
 tags: ["politics", "polymarket"]
-polymarketYes: 6.0
-polymarketNo: 94.0
+polymarketYes: 6.5
+polymarketNo: 93.5
 polymarketVolume: 99658
 polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-serie-a-championship-20260701200118394"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-serie-a-c
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 6.0% | 94.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 6.5% | 93.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Google have the best AI model at the end of December 2026?](/odds/will-google-have-the-best-ai-model-at-the-end-of-december-2026) — 88% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Como win the 2026-27 Serie A Championship?"?
 
-As of December 14, 2026, Polymarket prices YES at 6.0%.
+As of December 15, 2026, Polymarket prices YES at 6.5%.
 
 ### Where can I trade on this prediction market?
 

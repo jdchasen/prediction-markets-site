@@ -3,8 +3,8 @@ title: "Will Marseille finish top 8 in UEL league phase?"
 description: "Will Marseille finish top 8 in UEL league phase? Odds: 2.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Marseille finish top 8 in UEL league phase?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
 polymarketYes: 2.6

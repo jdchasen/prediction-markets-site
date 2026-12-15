@@ -3,8 +3,8 @@ title: "Will Databricks' valuation hit (LOW) $130B by December 31?"
 description: "Will Databricks' valuation hit (LOW) $130B by December 31? Odds: 2.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Databricks' valuation hit (LOW) $130B by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]
 polymarketYes: 2.0

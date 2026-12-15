@@ -3,8 +3,8 @@ title: "Will Jay Z release an album in 2026?"
 description: "Will Jay Z release an album in 2026? Odds: 5.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jay Z release an album in 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 5.6

@@ -3,8 +3,8 @@ title: "Will Anthropic be the second-best AI Agent Lab at the end of December 20
 description: "Will Anthropic be the second-best AI Agent Lab at the end of December 2026? Odds: 7.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Anthropic be the second-best AI Agent Lab at the end of December 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 7.0

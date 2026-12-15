@@ -3,8 +3,8 @@ title: "Bitcoin quantum-resistant upgrade activated by June 30, 2027?"
 description: "Bitcoin quantum-resistant upgrade activated by June 30, 2027? Odds: 23.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bitcoin quantum-resistant upgrade activated by June 30, 2027?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-07-01
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 23.0

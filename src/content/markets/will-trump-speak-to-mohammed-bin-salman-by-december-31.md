@@ -3,8 +3,8 @@ title: "Will Trump speak to Mohammed bin Salman by December 31?"
 description: "Will Trump speak to Mohammed bin Salman by December 31? Odds: 45.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump speak to Mohammed bin Salman by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 45.6

@@ -4,7 +4,7 @@ description: "Will Canada have the highest unemployment rate since 2016 this yea
 marketQuestion: "Will Canada have the highest unemployment rate since 2016 this year?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-14
+lastUpdated: 2026-12-15
 expiryDate: 2027-02-16
 tags: ["economics", "polymarket"]
 polymarketYes: 5.1
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 
 ## Related Markets
 
-- [Will China's annual inflation in 2026 be between 0.6% and 1.0%?](/odds/will-chinas-annual-inflation-in-2026-be-between-06-and-10) — 50% YES
-- [Will South African inflation be between 4.1% and 4.4% in 2026?](/odds/will-south-african-inflation-be-between-41-and-44-in-2026) — 9% YES
-- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 1% YES
+- [Will China's annual inflation in 2026 be between 0.6% and 1.0%?](/odds/will-chinas-annual-inflation-in-2026-be-between-06-and-10) — 47% YES
+- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 2% YES
+- [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Canada have the highest unemployment rate since 2016 this year?"?
 
-As of December 14, 2026, Polymarket prices YES at 5.1%.
+As of December 15, 2026, Polymarket prices YES at 5.1%.
 
 ### Where can I trade on this prediction market?
 

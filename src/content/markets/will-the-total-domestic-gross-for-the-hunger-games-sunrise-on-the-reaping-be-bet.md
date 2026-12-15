@@ -3,8 +3,8 @@ title: "Will the total domestic gross for \"The Hunger Games: Sunrise on the Rea
 description: "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $340M and $360M by December 31? Odds: 1.4% YES on Polymarket. See liv..."
 marketQuestion: "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $340M and $360M by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 1.4

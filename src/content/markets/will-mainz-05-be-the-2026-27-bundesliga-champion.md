@@ -4,11 +4,11 @@ description: "Will Mainz 05 be the 2026-27 Bundesliga champion? Odds: 0.1% YES o
 marketQuestion: "Will Mainz 05 be the 2026-27 Bundesliga champion?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-14
+lastUpdated: 2026-12-15
 expiryDate: 2027-06-15
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 0.1
-polymarketNo: 99.9
+polymarketNo: 100.0
 polymarketVolume: 99519
 polymarketUrl: "https://polymarket.com/event/will-mainz-05-be-the-2026-27-bundesliga-champion-20260708164840312"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-mainz-05-be-the-2026-27-bundes
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.1% | 99.9% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.1% | 100.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 4% YES
+- [Will Google have the best AI model at the end of December 2026?](/odds/will-google-have-the-best-ai-model-at-the-end-of-december-2026) — 88% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mainz 05 be the 2026-27 Bundesliga champion?"?
 
-As of December 14, 2026, Polymarket prices YES at 0.1%.
+As of December 15, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

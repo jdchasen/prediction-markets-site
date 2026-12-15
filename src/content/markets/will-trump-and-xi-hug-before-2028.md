@@ -3,8 +3,8 @@ title: "Will Trump and Xi hug before 2028?"
 description: "Will Trump and Xi hug before 2028? Odds: 29.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump and Xi hug before 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 29.5

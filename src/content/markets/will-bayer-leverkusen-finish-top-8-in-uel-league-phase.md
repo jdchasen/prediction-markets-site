@@ -3,8 +3,8 @@ title: "Will Bayer Leverkusen finish top 8 in UEL league phase?"
 description: "Will Bayer Leverkusen finish top 8 in UEL league phase? Odds: 99.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Bayer Leverkusen finish top 8 in UEL league phase?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-14
+status: "settled"
+lastUpdated: 2026-12-15
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
 polymarketYes: 99.2
