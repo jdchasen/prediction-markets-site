@@ -4,7 +4,7 @@ description: "Will Adam Hamilton win the 2028 Democratic presidential nomination
 marketQuestion: "Will Adam Hamilton win the 2028 Democratic presidential nomination?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2028-11-07
 tags: ["polymarket", "sports"]
 polymarketYes: 0.1
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-adam-hamilton-win-the-2028-dem
 
 ## Related Markets
 
-- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 48% YES
+- [Will Jaxson Smith-Njigba win the 2026 NFL MVP?](/odds/will-jaxson-smith-njigba-win-the-2026-nfl-mvp) — 5% YES
+- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 58% YES
 - [Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?](/odds/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-seas) — 44% YES
-- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Adam Hamilton win the 2028 Democratic presidential nomination?"?
 
-As of December 15, 2026, Polymarket prices YES at 0.1%.
+As of December 16, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

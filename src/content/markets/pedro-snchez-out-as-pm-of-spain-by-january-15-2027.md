@@ -1,15 +1,15 @@
 ---
 title: "Pedro Sánchez out as PM of Spain by January 15, 2027?"
-description: "Pedro Sánchez out as PM of Spain by January 15, 2027? Odds: 39.5% YES on Polymarket. See live prices and trade this market."
+description: "Pedro Sánchez out as PM of Spain by January 15, 2027? Odds: 42.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Pedro Sánchez out as PM of Spain by January 15, 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2027-01-16
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 39.5
-polymarketNo: 60.5
-polymarketVolume: 98971
+polymarketYes: 42.5
+polymarketNo: 57.5
+polymarketVolume: 99043
 polymarketUrl: "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by-january-15-2027"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 39.5% | 60.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 42.5% | 57.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by-
 
 ### What are the current odds for "Pedro Sánchez out as PM of Spain by January 15, 2027?"?
 
-As of December 15, 2026, Polymarket prices YES at 39.5%.
+As of December 16, 2026, Polymarket prices YES at 42.5%.
 
 ### Where can I trade on this prediction market?
 

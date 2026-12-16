@@ -3,8 +3,8 @@ title: "Will Meta guide 2027 capex above $220B?"
 description: "Will Meta guide 2027 capex above $220B? Odds: 49.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Meta guide 2027 capex above $220B?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-15
+status: "settled"
+lastUpdated: 2026-12-16
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 49.0

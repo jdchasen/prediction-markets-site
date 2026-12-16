@@ -1,14 +1,14 @@
 ---
 title: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?"
-description: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
+description: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 1.2
-polymarketNo: 98.8
+polymarketYes: 0.8
+polymarketNo: 99.2
 polymarketVolume: 9778
 polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-be-between-3pt0-and-3pt5"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.2% | 98.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.8% | 99.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 ### What are the current odds for "Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?"?
 
-As of December 15, 2026, Polymarket prices YES at 1.2%.
+As of December 16, 2026, Polymarket prices YES at 0.8%.
 
 ### Where can I trade on this prediction market?
 

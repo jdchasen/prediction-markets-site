@@ -4,7 +4,7 @@ description: "Will Yan Diomande (Real Madrid) be the top goalscorer of the 2026-
 marketQuestion: "Will Yan Diomande (Real Madrid) be the top goalscorer of the 2026-27 La Liga season?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2027-06-15
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-yan-diomande-real-madrid-be-th
 
 ### What are the current odds for "Will Yan Diomande (Real Madrid) be the top goalscorer of the 2026-27 La Liga season?"?
 
-As of December 15, 2026, Polymarket prices YES at 0.1%.
+As of December 16, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

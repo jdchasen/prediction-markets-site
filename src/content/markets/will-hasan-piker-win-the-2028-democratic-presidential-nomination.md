@@ -4,7 +4,7 @@ description: "Will Hasan Piker win the 2028 Democratic presidential nomination? 
 marketQuestion: "Will Hasan Piker win the 2028 Democratic presidential nomination?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2028-11-07
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-hasan-piker-win-the-2028-democ
 
 ### What are the current odds for "Will Hasan Piker win the 2028 Democratic presidential nomination?"?
 
-As of December 15, 2026, Polymarket prices YES at 0.1%.
+As of December 16, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

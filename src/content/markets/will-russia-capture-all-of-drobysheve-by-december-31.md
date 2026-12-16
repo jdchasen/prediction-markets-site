@@ -1,15 +1,15 @@
 ---
 title: "Will Russia capture all of Drobysheve by December 31?"
-description: "Will Russia capture all of Drobysheve by December 31? Odds: 2.1% YES on Polymarket. See live prices and trade this market."
+description: "Will Russia capture all of Drobysheve by December 31? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia capture all of Drobysheve by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 2.1
-polymarketNo: 97.9
-polymarketVolume: 98680
+polymarketYes: 1.9
+polymarketNo: 98.0
+polymarketVolume: 98713
 polymarketUrl: "https://polymarket.com/event/will-russia-capture-all-of-drobysheve-by-december-31"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-all-of-drobyshe
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.1% | 97.9% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.9% | 98.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-all-of-drobyshe
 
 ### What are the current odds for "Will Russia capture all of Drobysheve by December 31?"?
 
-As of December 15, 2026, Polymarket prices YES at 2.1%.
+As of December 16, 2026, Polymarket prices YES at 1.9%.
 
 ### Where can I trade on this prediction market?
 

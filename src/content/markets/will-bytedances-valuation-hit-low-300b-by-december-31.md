@@ -4,7 +4,7 @@ description: "Will ByteDance's valuation hit (LOW) $300B by December 31? Odds: 1
 marketQuestion: "Will ByteDance's valuation hit (LOW) $300B by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]
 polymarketYes: 1.8
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-bytedances-valuation-hit-low-3
 
 ### What are the current odds for "Will ByteDance's valuation hit (LOW) $300B by December 31?"?
 
-As of December 15, 2026, Polymarket prices YES at 1.8%.
+As of December 16, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Probable FDV above $50M one day after launch?"
-description: "Probable FDV above $50M one day after launch? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
+description: "Probable FDV above $50M one day after launch? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Probable FDV above $50M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-16
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 10.5
-polymarketNo: 89.5
+polymarketYes: 11.0
+polymarketNo: 89.0
 polymarketVolume: 99620
 polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-after-launch"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 10.5% | 89.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 11.0% | 89.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
+- [Variational FDV above $800M one day after launch?](/odds/variational-fdv-above-800m-one-day-after-launch) — 58% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 - [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
-- [Will OpenAI launch a token before 2027?](/odds/will-openai-launch-a-token-before-2027) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Probable FDV above $50M one day after launch?"?
 
-As of December 15, 2026, Polymarket prices YES at 10.5%.
+As of December 16, 2026, Polymarket prices YES at 11.0%.
 
 ### Where can I trade on this prediction market?
 

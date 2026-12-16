@@ -3,8 +3,8 @@ title: "Will no Russia-Ukraine senior diplomatic meeting take place by December 
 description: "Will no Russia-Ukraine senior diplomatic meeting take place by December 31, 2027? Odds: 9.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will no Russia-Ukraine senior diplomatic meeting take place by December 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-15
+status: "settled"
+lastUpdated: 2026-12-16
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 9.7

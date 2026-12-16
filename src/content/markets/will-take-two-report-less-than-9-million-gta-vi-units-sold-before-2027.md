@@ -3,8 +3,8 @@ title: "Will Take-Two report less than 9 million GTA VI units sold before 2027?"
 description: "Will Take-Two report less than 9 million GTA VI units sold before 2027? Odds: 8.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Take-Two report less than 9 million GTA VI units sold before 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-15
+status: "settled"
+lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 8.1
