@@ -1,14 +1,14 @@
 ---
 title: "Will Besiktas finish top 8 in UEL league phase?"
-description: "Will Besiktas finish top 8 in UEL league phase? Odds: 26.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Besiktas finish top 8 in UEL league phase? Odds: 26.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Besiktas finish top 8 in UEL league phase?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-16
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
-polymarketYes: 26.0
-polymarketNo: 74.0
+polymarketYes: 26.5
+polymarketNo: 73.5
 polymarketVolume: 9943
 polymarketUrl: "https://polymarket.com/event/will-besiktas-finish-top-8-in-uel-league-phase"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-besiktas-finish-top-8-in-uel-l
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 26.0% | 74.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 26.5% | 73.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-besiktas-finish-top-8-in-uel-l
 
 ### What are the current odds for "Will Besiktas finish top 8 in UEL league phase?"?
 
-As of December 16, 2026, Polymarket prices YES at 26.0%.
+As of December 16, 2026, Polymarket prices YES at 26.5%.
 
 ### Where can I trade on this prediction market?
 

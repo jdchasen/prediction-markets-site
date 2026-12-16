@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 
 ## Related Markets
 
+- [Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?](/odds/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting) — 12% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 2% YES
 - [Will Mexico GDP growth in Q4 2026 be between 3.0% and 3.5%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-30-and-35) — 1% YES
-- [Will Mexico’s 2026 Annual Inflation be at least 5.50%?](/odds/will-mexicos-2026-annual-inflation-be-at-least-550) — 0% YES
 
 ## Frequently Asked Questions
 

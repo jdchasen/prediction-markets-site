@@ -3,7 +3,7 @@ title: "Will Jaxson Smith-Njigba win the 2026 NFL MVP?"
 description: "Will Jaxson Smith-Njigba win the 2026 NFL MVP? Odds: 5.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jaxson Smith-Njigba win the 2026 NFL MVP?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-03-01
 tags: ["polymarket", "sports"]

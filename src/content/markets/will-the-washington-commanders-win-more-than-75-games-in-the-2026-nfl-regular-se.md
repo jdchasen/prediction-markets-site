@@ -3,7 +3,7 @@ title: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL R
 description: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season? Odds: 61.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-01-16
 tags: ["polymarket", "sports"]

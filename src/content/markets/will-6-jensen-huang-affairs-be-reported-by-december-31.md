@@ -1,15 +1,15 @@
 ---
 title: "Will 6 Jensen Huang affairs be reported by December 31?"
-description: "Will 6 Jensen Huang affairs be reported by December 31? Odds: 5.9% YES on Polymarket. See live prices and trade this market."
+description: "Will 6 Jensen Huang affairs be reported by December 31? Odds: 13.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will 6 Jensen Huang affairs be reported by December 31?"
 category: "politics"
-status: "settled"
-lastUpdated: 2026-11-17
+status: "active"
+lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 5.9
-polymarketNo: 94.1
-polymarketVolume: 9946
+polymarketYes: 13.7
+polymarketNo: 86.4
+polymarketVolume: 99482
 polymarketUrl: "https://polymarket.com/event/will-6-jensen-huang-affairs-be-reported-by-december-31"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-6-jensen-huang-affairs-be-repo
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.9% | 94.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 13.7% | 86.4% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Kamala Harris win the 2028 US Presidential Election?](/odds/will-kamala-harris-win-the-2028-us-presidential-election) — 3% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 5% YES
+- [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will 6 Jensen Huang affairs be reported by December 31?"?
 
-As of November 17, 2026, Polymarket prices YES at 5.9%.
+As of December 16, 2026, Polymarket prices YES at 13.7%.
 
 ### Where can I trade on this prediction market?
 

@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 4.0
 polymarketNo: 96.0
-polymarketVolume: 9910
+polymarketVolume: 9916
 polymarketUrl: "https://polymarket.com/event/vances-republican-nomination-odds-dip-to-25-by-december-31"
 ---
 

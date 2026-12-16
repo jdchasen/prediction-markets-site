@@ -8,7 +8,7 @@ lastUpdated: 2026-12-16
 expiryDate: 2027-06-19
 tags: ["politics", "polymarket"]
 polymarketYes: 1.1
-polymarketNo: 98.9
+polymarketNo: 99.0
 polymarketVolume: 9968
 polymarketUrl: "https://polymarket.com/event/will-az-win-the-2026-27-uefa-europa-league-championship-20260701202403693"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-az-win-the-2026-27-uefa-europa
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.1% | 98.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 99.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 

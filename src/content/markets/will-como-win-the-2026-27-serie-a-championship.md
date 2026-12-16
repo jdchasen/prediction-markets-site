@@ -1,15 +1,15 @@
 ---
 title: "Will Como win the 2026-27 Serie A Championship?"
-description: "Will Como win the 2026-27 Serie A Championship? Odds: 7.2% YES on Polymarket. See live prices and trade this market."
+description: "Will Como win the 2026-27 Serie A Championship? Odds: 7.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Como win the 2026-27 Serie A Championship?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-16
 expiryDate: 2027-05-30
 tags: ["politics", "polymarket"]
-polymarketYes: 7.2
-polymarketNo: 92.8
-polymarketVolume: 99897
+polymarketYes: 7.8
+polymarketNo: 92.2
+polymarketVolume: 99902
 polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-serie-a-championship-20260701200118394"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-serie-a-c
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 7.2% | 92.8% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 7.8% | 92.2% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-como-win-the-2026-27-serie-a-c
 
 ### What are the current odds for "Will Como win the 2026-27 Serie A Championship?"?
 
-As of December 16, 2026, Polymarket prices YES at 7.2%.
+As of December 16, 2026, Polymarket prices YES at 7.8%.
 
 ### Where can I trade on this prediction market?
 

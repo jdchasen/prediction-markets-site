@@ -3,7 +3,7 @@ title: "Will SpaceX be the largest company by market cap end of January 2027?"
 description: "Will SpaceX be the largest company by market cap end of January 2027? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will SpaceX be the largest company by market cap end of January 2027?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-02-01
 tags: ["finance", "polymarket"]

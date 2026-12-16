@@ -1,14 +1,14 @@
 ---
 title: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?"
-description: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards? Odds: 80.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards? Odds: 76.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
 lastUpdated: 2026-12-16
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
-polymarketYes: 80.0
-polymarketNo: 20.0
+polymarketYes: 76.5
+polymarketNo: 23.5
 polymarketVolume: 9985
 polymarketUrl: "https://polymarket.com/event/will-inde-navarrette-be-nominated-for-best-actress-at-the-99th-academy-awards-20261013180153422"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-inde-navarrette-be-nominated-f
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 80.0% | 20.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 76.5% | 23.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 16% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 42% YES
-- [Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?](/odds/will-robert-aramayo-be-nominated-for-best-actor-at-the-99th-academy-awards) — 4% YES
+- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 43% YES
+- [Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?](/odds/will-robert-aramayo-be-nominated-for-best-actor-at-the-99th-academy-awards) — 3% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?"?
 
-As of December 16, 2026, Polymarket prices YES at 80.0%.
+As of December 16, 2026, Polymarket prices YES at 76.5%.
 
 ### Where can I trade on this prediction market?
 

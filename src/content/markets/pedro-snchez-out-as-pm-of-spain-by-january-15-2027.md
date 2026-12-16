@@ -9,7 +9,7 @@ expiryDate: 2027-01-16
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 42.5
 polymarketNo: 57.5
-polymarketVolume: 99043
+polymarketVolume: 99055
 polymarketUrl: "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by-january-15-2027"
 ---
 
