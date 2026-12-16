@@ -9,7 +9,7 @@ expiryDate: 2027-01-09
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 0.1
 polymarketNo: 99.9
-polymarketVolume: 9754
+polymarketVolume: 9774
 polymarketUrl: "https://polymarket.com/event/will-mexicos-2026-annual-inflation-be-at-least-5pt50"
 ---
 

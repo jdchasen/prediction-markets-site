@@ -3,7 +3,7 @@ title: "Will NVIDIA (NVDA) hit (LOW) $104 in December?"
 description: "Will NVIDIA (NVDA) hit (LOW) $104 in December? Odds: 24.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will NVIDIA (NVDA) hit (LOW) $104 in December?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will the highest score achieved by an OpenAI model on Humanity’s Last 
 description: "Will the highest score achieved by an OpenAI model on Humanity’s Last Exam in 2026 be 70% or higher? Odds: 4.8% YES on Polymarket. See live prices and trade ..."
 marketQuestion: "Will the highest score achieved by an OpenAI model on Humanity’s Last Exam in 2026 be 70% or higher?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

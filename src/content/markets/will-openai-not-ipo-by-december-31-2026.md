@@ -3,7 +3,7 @@ title: "Will OpenAI not IPO by December 31, 2026?"
 description: "Will OpenAI not IPO by December 31, 2026? Odds: 99.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI not IPO by December 31, 2026?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["ai", "finance", "polymarket"]

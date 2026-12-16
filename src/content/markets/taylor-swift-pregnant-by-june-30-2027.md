@@ -3,7 +3,7 @@ title: "Taylor Swift pregnant by June 30, 2027?"
 description: "Taylor Swift pregnant by June 30, 2027? Odds: 53.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Taylor Swift pregnant by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

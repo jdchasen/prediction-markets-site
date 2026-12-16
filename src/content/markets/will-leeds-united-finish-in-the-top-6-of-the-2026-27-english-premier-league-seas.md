@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top
 
 ## Related Markets
 
-- [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 58% YES
-- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 61% YES
+- [Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?](/odds/will-trey-mcbride-be-the-highest-scoring-te-of-the-2026-27-nfl-season) — 75% YES
+- [Will the Oklahoma City Thunder make the 2027 NBA Playoffs?](/odds/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs) — 84% YES
 
 ## Frequently Asked Questions
 

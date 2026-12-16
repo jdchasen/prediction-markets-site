@@ -3,7 +3,7 @@ title: "India Women Tour of South Africa ODIs: South Africa Women vs India Women
 description: "India Women Tour of South Africa ODIs: South Africa Women vs India Women Odds: 47.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "India Women Tour of South Africa ODIs: South Africa Women vs India Women"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2026-12-23
 tags: ["politics", "polymarket"]

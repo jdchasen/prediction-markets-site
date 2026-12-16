@@ -9,7 +9,7 @@ expiryDate: 2028-11-08
 tags: ["ethereum", "politics", "polymarket"]
 polymarketYes: 0.2
 polymarketNo: 99.8
-polymarketVolume: 9950363
+polymarketVolume: 9950408
 polymarketUrl: "https://polymarket.com/event/will-pete-hegseth-win-the-2028-republican-presidential-nomination"
 ---
 
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-pete-hegseth-win-the-2028-repu
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will the average Ornn H100 rental price in December 2026 be above $2.90?](/odds/will-the-average-ornn-h100-rental-price-in-december-2026-be-above-290) — 18% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
 
 ## Frequently Asked Questions
 

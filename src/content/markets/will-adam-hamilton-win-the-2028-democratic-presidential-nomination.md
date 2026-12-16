@@ -3,7 +3,7 @@ title: "Will Adam Hamilton win the 2028 Democratic presidential nomination?"
 description: "Will Adam Hamilton win the 2028 Democratic presidential nomination? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Adam Hamilton win the 2028 Democratic presidential nomination?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2028-11-07
 tags: ["polymarket", "sports"]

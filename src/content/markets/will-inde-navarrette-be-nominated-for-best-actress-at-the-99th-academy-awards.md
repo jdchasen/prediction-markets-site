@@ -22,7 +22,6 @@ polymarketUrl: "https://polymarket.com/event/will-inde-navarrette-be-nominated-f
 ## Related Markets
 
 - [Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?](/odds/will-wildwood-be-nominated-for-best-production-design-at-the-99th-academy-awards) — 16% YES
-- [Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?](/odds/will-edward-norton-be-nominated-for-best-supporting-actor-at-the-99th-academy-aw) — 43% YES
 - [Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?](/odds/will-robert-aramayo-be-nominated-for-best-actor-at-the-99th-academy-awards) — 3% YES
 
 ## Frequently Asked Questions

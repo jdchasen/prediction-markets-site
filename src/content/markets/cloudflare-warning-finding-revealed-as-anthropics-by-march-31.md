@@ -3,7 +3,7 @@ title: "Cloudflare warning finding revealed as Anthropic's by March 31?"
 description: "Cloudflare warning finding revealed as Anthropic's by March 31? Odds: 38.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Cloudflare warning finding revealed as Anthropic's by March 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]

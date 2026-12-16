@@ -1,0 +1,42 @@
+---
+title: "Will the Oklahoma City Thunder make the 2027 NBA Playoffs?"
+description: "Will the Oklahoma City Thunder make the 2027 NBA Playoffs? Odds: 84.5% YES on Polymarket. See live prices and trade this market."
+marketQuestion: "Will the Oklahoma City Thunder make the 2027 NBA Playoffs?"
+category: "sports"
+status: "active"
+lastUpdated: 2026-12-16
+expiryDate: 2027-05-16
+tags: ["polymarket", "sports"]
+polymarketYes: 84.5
+polymarketNo: 15.5
+polymarketVolume: 9931
+polymarketUrl: "https://polymarket.com/event/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs-20260708210742393"
+---
+
+## Current Odds
+
+| Platform | Yes | No | Volume | Trade |
+|----------|-----|-----|--------|-------|
+| Polymarket | 84.5% | 15.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+
+## Related Markets
+
+- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 61% YES
+- [Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?](/odds/will-trey-mcbride-be-the-highest-scoring-te-of-the-2026-27-nfl-season) — 75% YES
+- [Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?](/odds/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-seas) — 44% YES
+
+## Frequently Asked Questions
+
+### What are the current odds for "Will the Oklahoma City Thunder make the 2027 NBA Playoffs?"?
+
+As of December 16, 2026, Polymarket prices YES at 84.5%.
+
+### Where can I trade on this prediction market?
+
+You can trade this market on [Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) (crypto-based).
+
+## Learn More
+
+- [Bournemouth vs Man City Odds: 62% Bet on City Win](/blog/bournemouth-vs-man-city-odds-62-bet-on-city-win)
+- [Will Oil Hit $100? March Crude Prediction Market Odds](/blog/will-oil-hit-100-march-crude-prediction-market-odds)
+

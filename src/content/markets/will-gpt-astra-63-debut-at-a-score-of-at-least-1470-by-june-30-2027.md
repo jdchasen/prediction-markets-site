@@ -3,7 +3,7 @@ title: "Will GPT Astra 6.3+ debut at a score of at least 1470 by June 30, 2027?"
 description: "Will GPT Astra 6.3+ debut at a score of at least 1470 by June 30, 2027? Odds: 99.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will GPT Astra 6.3+ debut at a score of at least 1470 by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Como win the 2026-27 Serie A Championship?"
 description: "Will Como win the 2026-27 Serie A Championship? Odds: 7.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Como win the 2026-27 Serie A Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-05-30
 tags: ["politics", "polymarket"]

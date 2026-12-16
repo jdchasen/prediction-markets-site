@@ -3,7 +3,7 @@ title: "Will Besiktas finish top 8 in UEL league phase?"
 description: "Will Besiktas finish top 8 in UEL league phase? Odds: 26.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Besiktas finish top 8 in UEL league phase?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]

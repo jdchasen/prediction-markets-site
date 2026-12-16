@@ -3,7 +3,7 @@ title: "Will the median home value in Miami be between $851,000 and $870,000 on 
 description: "Will the median home value in Miami be between $851,000 and $870,000 on December 31? Odds: 44.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the median home value in Miami be between $851,000 and $870,000 on December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]

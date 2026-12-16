@@ -3,7 +3,7 @@ title: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Ac
 description: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards? Odds: 43.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Edward Norton be nominated for Best Supporting Actor at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]

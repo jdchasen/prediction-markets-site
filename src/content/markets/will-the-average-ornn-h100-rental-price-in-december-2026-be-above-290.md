@@ -3,7 +3,7 @@ title: "Will the average Ornn H100 rental price in December 2026 be above $2.90?
 description: "Will the average Ornn H100 rental price in December 2026 be above $2.90? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn H100 rental price in December 2026 be above $2.90?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-16
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
