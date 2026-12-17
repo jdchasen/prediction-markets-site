@@ -3,7 +3,7 @@ title: "Vance's Republican nomination odds dip to 25% by December 31?"
 description: "Vance's Republican nomination odds dip to 25% by December 31? Odds: 3.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Vance's Republican nomination odds dip to 25% by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-17
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

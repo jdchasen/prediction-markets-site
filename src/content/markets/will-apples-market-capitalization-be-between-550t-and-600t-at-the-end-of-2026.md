@@ -1,14 +1,14 @@
 ---
 title: "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?"
-description: "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026? Odds: 3.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?"
 category: "finance"
 status: "active"
 lastUpdated: 2026-12-17
 expiryDate: 2026-12-31
 tags: ["finance", "polymarket"]
-polymarketYes: 11.0
-polymarketNo: 89.0
+polymarketYes: 3.5
+polymarketNo: 96.5
 polymarketVolume: 9905
 polymarketUrl: "https://polymarket.com/event/will-apples-market-capitalization-be-between-5pt50t-and-6pt00t-at-the-end-of-2026-1785882876128"
 ---
@@ -17,13 +17,13 @@ polymarketUrl: "https://polymarket.com/event/will-apples-market-capitalization-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 11.0% | 89.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.5% | 96.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?"?
 
-As of December 17, 2026, Polymarket prices YES at 11.0%.
+As of December 17, 2026, Polymarket prices YES at 3.5%.
 
 ### Where can I trade on this prediction market?
 

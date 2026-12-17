@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 22.5
 polymarketNo: 77.5
-polymarketVolume: 9925
+polymarketVolume: 9928
 polymarketUrl: "https://polymarket.com/event/etched-names-a-second-customer-by-december-31-2026"
 ---
 

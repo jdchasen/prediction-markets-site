@@ -9,7 +9,7 @@ expiryDate: 2028-11-08
 tags: ["ethereum", "politics", "polymarket"]
 polymarketYes: 0.2
 polymarketNo: 99.8
-polymarketVolume: 9951258
+polymarketVolume: 9951739
 polymarketUrl: "https://polymarket.com/event/will-pete-hegseth-win-the-2028-republican-presidential-nomination"
 ---
 

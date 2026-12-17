@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 15.5
 polymarketNo: 84.5
-polymarketVolume: 9875
+polymarketVolume: 9925
 polymarketUrl: "https://polymarket.com/event/will-1-fed-rate-cut-happen-in-2027"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-1-fed-rate-cut-happen-in-2027"
 
 ## Related Markets
 
-- [Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?](/odds/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting) — 12% YES
-- [Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?](/odds/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting) — 12% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 2% YES
+- [Will Mexico’s 2026 Annual Inflation be at least 5.50%?](/odds/will-mexicos-2026-annual-inflation-be-at-least-550) — 0% YES
+- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
 
 ## Frequently Asked Questions
 

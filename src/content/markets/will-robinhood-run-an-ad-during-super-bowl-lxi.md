@@ -3,7 +3,7 @@ title: "Will Robinhood run an Ad during Super Bowl LXI?"
 description: "Will Robinhood run an Ad during Super Bowl LXI? Odds: 64.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Robinhood run an Ad during Super Bowl LXI?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-17
 expiryDate: 2027-02-15
 tags: ["polymarket", "sports"]

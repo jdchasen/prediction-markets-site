@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-folarin-balogun-monaco-be-the-
 
 ## Related Markets
 
-- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 64% YES
-- [Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?](/odds/will-trey-mcbride-be-the-highest-scoring-te-of-the-2026-27-nfl-season) — 75% YES
-- [Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?](/odds/will-leeds-united-finish-in-the-top-6-of-the-2026-27-english-premier-league-seas) — 44% YES
+- [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 86% YES
+- [Will the Oklahoma City Thunder make the 2027 NBA Playoffs?](/odds/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs) — 82% YES
+- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
 
 ## Frequently Asked Questions
 

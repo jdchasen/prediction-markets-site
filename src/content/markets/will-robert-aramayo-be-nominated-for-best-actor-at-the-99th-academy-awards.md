@@ -1,15 +1,15 @@
 ---
 title: "Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?"
-description: "Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards? Odds: 3.4% YES on Polymarket. See live prices and trade this market."
+description: "Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
 lastUpdated: 2026-12-17
 expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
-polymarketYes: 3.4
-polymarketNo: 96.6
-polymarketVolume: 9931
+polymarketYes: 2.4
+polymarketNo: 97.6
+polymarketVolume: 9941
 polymarketUrl: "https://polymarket.com/event/will-robert-aramayo-be-nominated-for-best-actor-at-the-99th-academy-awards"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-robert-aramayo-be-nominated-fo
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.4% | 96.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.4% | 97.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/will-robert-aramayo-be-nominated-fo
 
 ### What are the current odds for "Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?"?
 
-As of December 17, 2026, Polymarket prices YES at 3.4%.
+As of December 17, 2026, Polymarket prices YES at 2.4%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,15 +1,15 @@
 ---
 title: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"
-description: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season? Odds: 73.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season? Odds: 85.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
-status: "settled"
-lastUpdated: 2026-12-16
+status: "active"
+lastUpdated: 2026-12-17
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
-polymarketYes: 73.5
-polymarketNo: 26.5
-polymarketVolume: 9874
+polymarketYes: 85.5
+polymarketNo: 14.5
+polymarketVolume: 9950
 polymarketUrl: "https://polymarket.com/event/brock-bowers-899pt5-receiving-yards-2026-27"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/brock-bowers-899pt5-receiving-yards
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 73.5% | 26.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 85.5% | 14.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Adam Hamilton win the 2028 Democratic presidential nomination?](/odds/will-adam-hamilton-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Jaxson Smith-Njigba win the 2026 NFL MVP?](/odds/will-jaxson-smith-njigba-win-the-2026-nfl-mvp) — 5% YES
-- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 58% YES
+- [Will the Oklahoma City Thunder make the 2027 NBA Playoffs?](/odds/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs) — 82% YES
+- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of December 16, 2026, Polymarket prices YES at 73.5%.
+As of December 17, 2026, Polymarket prices YES at 85.5%.
 
 ### Where can I trade on this prediction market?
 

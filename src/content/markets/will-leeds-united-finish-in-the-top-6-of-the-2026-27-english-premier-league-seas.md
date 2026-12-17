@@ -3,7 +3,7 @@ title: "Will Leeds United finish in the top 6 of the 2026-27 English Premier Lea
 description: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season? Odds: 44.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-17
 expiryDate: 2027-06-14
 tags: ["polymarket", "sports"]

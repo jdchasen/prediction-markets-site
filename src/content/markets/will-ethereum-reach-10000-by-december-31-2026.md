@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 100.0
-polymarketVolume: 997830
+polymarketVolume: 999338
 polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-10000-by-december-31-2026"
 ---
 
@@ -17,13 +17,13 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-10000-by-decemb
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.1% | 100.0% | $998K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.1% | 100.0% | $999K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [GMGN FDV above $300M one day after launch](/odds/gmgn-fdv-above-300m-one-day-after-launch) — 24% YES
+- [Will Bitcoin reach $52,000 December 14-20?](/odds/will-bitcoin-reach-52000-december-14-20) — 5% YES
+- [Will the price of Bitcoin be above $46,000 on December 21?](/odds/will-the-price-of-bitcoin-be-above-46000-on-december-21) — 56% YES
 
 ## Frequently Asked Questions
 

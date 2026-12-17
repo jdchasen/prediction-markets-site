@@ -1,14 +1,14 @@
 ---
 title: "Bab el-Mandeb Strait effectively closed by December 31, 2027?"
-description: "Bab el-Mandeb Strait effectively closed by December 31, 2027? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
+description: "Bab el-Mandeb Strait effectively closed by December 31, 2027? Odds: 19.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bab el-Mandeb Strait effectively closed by December 31, 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-17
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 18.0
-polymarketNo: 82.0
+polymarketYes: 19.0
+polymarketNo: 81.0
 polymarketVolume: 9986
 polymarketUrl: "https://polymarket.com/event/bab-el-mandeb-strait-effectively-closed-by-december-31-2027"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/bab-el-mandeb-strait-effectively-cl
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 18.0% | 82.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 19.0% | 81.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/bab-el-mandeb-strait-effectively-cl
 
 ### What are the current odds for "Bab el-Mandeb Strait effectively closed by December 31, 2027?"?
 
-As of December 17, 2026, Polymarket prices YES at 18.0%.
+As of December 17, 2026, Polymarket prices YES at 19.0%.
 
 ### Where can I trade on this prediction market?
 

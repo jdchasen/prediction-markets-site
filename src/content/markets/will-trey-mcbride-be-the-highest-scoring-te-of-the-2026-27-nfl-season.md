@@ -3,7 +3,7 @@ title: "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
 description: "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season? Odds: 75.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-17
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]

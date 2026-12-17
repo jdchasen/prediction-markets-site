@@ -3,7 +3,7 @@ title: "Will the Fed decrease interest rates by 25 bps after the June 2027 meeti
 description: "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting? Odds: 12.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-17
 expiryDate: 2027-06-09
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]

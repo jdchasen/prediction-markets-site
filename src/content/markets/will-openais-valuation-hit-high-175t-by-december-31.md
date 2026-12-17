@@ -1,14 +1,14 @@
 ---
 title: "Will OpenAI's valuation hit (HIGH) $1.75T by December 31?"
-description: "Will OpenAI's valuation hit (HIGH) $1.75T by December 31? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
+description: "Will OpenAI's valuation hit (HIGH) $1.75T by December 31? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI's valuation hit (HIGH) $1.75T by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-17
 expiryDate: 2027-01-05
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 0.8
-polymarketNo: 99.2
+polymarketYes: 1.8
+polymarketNo: 98.2
 polymarketVolume: 98984
 polymarketUrl: "https://polymarket.com/event/will-openais-valuation-hit-high-1pt75t-by-december-31-882-628"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-openais-valuation-hit-high-1pt
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.8% | 99.2% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.8% | 98.2% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-openais-valuation-hit-high-1pt
 
 ### What are the current odds for "Will OpenAI's valuation hit (HIGH) $1.75T by December 31?"?
 
-As of December 17, 2026, Polymarket prices YES at 0.8%.
+As of December 17, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

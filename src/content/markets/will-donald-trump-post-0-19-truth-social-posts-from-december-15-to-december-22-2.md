@@ -3,7 +3,7 @@ title: "Will Donald Trump post 0-19 Truth Social posts from December 15 to Decem
 description: "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-17
 expiryDate: 2026-12-22
 tags: ["politics", "polymarket", "trump"]
