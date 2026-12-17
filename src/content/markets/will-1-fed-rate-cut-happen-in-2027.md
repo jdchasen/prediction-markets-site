@@ -4,12 +4,12 @@ description: "Will 1 Fed rate cut happen in 2027? Odds: 15.5% YES on Polymarket.
 marketQuestion: "Will 1 Fed rate cut happen in 2027?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2028-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 15.5
 polymarketNo: 84.5
-polymarketVolume: 9763
+polymarketVolume: 9875
 polymarketUrl: "https://polymarket.com/event/will-1-fed-rate-cut-happen-in-2027"
 ---
 
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-1-fed-rate-cut-happen-in-2027"
 ## Related Markets
 
 - [Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?](/odds/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting) — 12% YES
+- [Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?](/odds/will-the-fed-decrease-interest-rates-by-25-bps-after-the-june-2027-meeting) — 12% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 2% YES
-- [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will 1 Fed rate cut happen in 2027?"?
 
-As of December 16, 2026, Polymarket prices YES at 15.5%.
+As of December 17, 2026, Polymarket prices YES at 15.5%.
 
 ### Where can I trade on this prediction market?
 

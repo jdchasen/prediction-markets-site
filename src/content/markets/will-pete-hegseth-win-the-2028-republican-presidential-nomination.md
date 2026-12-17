@@ -4,12 +4,12 @@ description: "Will Pete Hegseth win the 2028 Republican presidential nomination?
 marketQuestion: "Will Pete Hegseth win the 2028 Republican presidential nomination?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2028-11-08
 tags: ["ethereum", "politics", "polymarket"]
 polymarketYes: 0.2
 polymarketNo: 99.8
-polymarketVolume: 9950408
+polymarketVolume: 9951258
 polymarketUrl: "https://polymarket.com/event/will-pete-hegseth-win-the-2028-republican-presidential-nomination"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-pete-hegseth-win-the-2028-repu
 
 ### What are the current odds for "Will Pete Hegseth win the 2028 Republican presidential nomination?"?
 
-As of December 16, 2026, Polymarket prices YES at 0.2%.
+As of December 17, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 

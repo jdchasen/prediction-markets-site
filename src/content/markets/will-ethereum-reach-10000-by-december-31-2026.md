@@ -4,7 +4,7 @@ description: "Will Ethereum reach $10,000 by December 31, 2026? Odds: 0.1% YES o
 marketQuestion: "Will Ethereum reach $10,000 by December 31, 2026?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 0.1
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-10000-by-decemb
 
 ### What are the current odds for "Will Ethereum reach $10,000 by December 31, 2026?"?
 
-As of December 16, 2026, Polymarket prices YES at 0.1%.
+As of December 17, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

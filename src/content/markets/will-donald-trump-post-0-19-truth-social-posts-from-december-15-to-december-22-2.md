@@ -1,15 +1,15 @@
 ---
 title: "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026?"
-description: "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026? Odds: 5.1% YES on Polymarket. See live prices and trade this market."
+description: "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2026-12-22
 tags: ["politics", "polymarket", "trump"]
-polymarketYes: 5.1
-polymarketNo: 95.0
-polymarketVolume: 9877
+polymarketYes: 1.6
+polymarketNo: 98.5
+polymarketVolume: 9958
 polymarketUrl: "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-15-december-22-2026-0-19"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/donald-trump-of-truth-social-posts-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.1% | 95.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.6% | 98.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/donald-trump-of-truth-social-posts-
 
 ### What are the current odds for "Will Donald Trump post 0-19 Truth Social posts from December 15 to December 22, 2026?"?
 
-As of December 16, 2026, Polymarket prices YES at 5.1%.
+As of December 17, 2026, Polymarket prices YES at 1.6%.
 
 ### Where can I trade on this prediction market?
 

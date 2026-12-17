@@ -4,7 +4,7 @@ description: "Will Anthropic (ANT) guide 2027 revenue above $140B? Odds: 19.5% Y
 marketQuestion: "Will Anthropic (ANT) guide 2027 revenue above $140B?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2027-05-01
 tags: ["politics", "polymarket"]
 polymarketYes: 19.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/anthropic-2027-revenue-guidance-abo
 
 ### What are the current odds for "Will Anthropic (ANT) guide 2027 revenue above $140B?"?
 
-As of December 16, 2026, Polymarket prices YES at 19.5%.
+As of December 17, 2026, Polymarket prices YES at 19.5%.
 
 ### Where can I trade on this prediction market?
 

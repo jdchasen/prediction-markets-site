@@ -1,15 +1,15 @@
 ---
 title: "Will Hyperliquid dip to $50 by December 31, 2026?"
-description: "Will Hyperliquid dip to $50 by December 31, 2026? Odds: 16.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Hyperliquid dip to $50 by December 31, 2026? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Hyperliquid dip to $50 by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 16.0
-polymarketNo: 84.0
-polymarketVolume: 98957
+polymarketYes: 15.5
+polymarketNo: 84.5
+polymarketVolume: 99070
 polymarketUrl: "https://polymarket.com/event/will-hyperliquid-dip-to-50-by-december-31-2026-from-june-8-456"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-hyperliquid-dip-to-50-by-decem
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 16.0% | 84.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 15.5% | 84.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-hyperliquid-dip-to-50-by-decem
 
 ### What are the current odds for "Will Hyperliquid dip to $50 by December 31, 2026?"?
 
-As of December 16, 2026, Polymarket prices YES at 16.0%.
+As of December 17, 2026, Polymarket prices YES at 15.5%.
 
 ### Where can I trade on this prediction market?
 

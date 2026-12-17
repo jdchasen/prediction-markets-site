@@ -3,8 +3,8 @@ title: "Will Li Qiang be a member of China’s 21st Politburo Standing Committee
 description: "Will Li Qiang be a member of China’s 21st Politburo Standing Committee? Odds: 82.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Li Qiang be a member of China’s 21st Politburo Standing Committee?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-16
+status: "settled"
+lastUpdated: 2026-12-17
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 82.5

@@ -4,7 +4,7 @@ description: "Will Italy win Eurovision 2027? Odds: 11.0% YES on Polymarket. See
 marketQuestion: "Will Italy win Eurovision 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2027-05-16
 tags: ["politics", "polymarket"]
 polymarketYes: 11.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-italy-win-eurovision-2027"
 
 ### What are the current odds for "Will Italy win Eurovision 2027?"?
 
-As of December 16, 2026, Polymarket prices YES at 11.0%.
+As of December 17, 2026, Polymarket prices YES at 11.0%.
 
 ### Where can I trade on this prediction market?
 

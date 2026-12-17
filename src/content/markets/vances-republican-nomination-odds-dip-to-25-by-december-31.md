@@ -1,14 +1,14 @@
 ---
 title: "Vance's Republican nomination odds dip to 25% by December 31?"
-description: "Vance's Republican nomination odds dip to 25% by December 31? Odds: 3.1% YES on Polymarket. See live prices and trade this market."
+description: "Vance's Republican nomination odds dip to 25% by December 31? Odds: 3.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Vance's Republican nomination odds dip to 25% by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 3.1
-polymarketNo: 96.9
+polymarketYes: 3.0
+polymarketNo: 97.0
 polymarketVolume: 9968
 polymarketUrl: "https://polymarket.com/event/vances-republican-nomination-odds-dip-to-25-by-december-31"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/vances-republican-nomination-odds-d
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.1% | 96.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.0% | 97.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/vances-republican-nomination-odds-d
 
 ### What are the current odds for "Vance's Republican nomination odds dip to 25% by December 31?"?
 
-As of December 16, 2026, Polymarket prices YES at 3.1%.
+As of December 17, 2026, Polymarket prices YES at 3.0%.
 
 ### Where can I trade on this prediction market?
 

@@ -4,7 +4,7 @@ description: "Will Leeds United finish in the top 6 of the 2026-27 English Premi
 marketQuestion: "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-16
+lastUpdated: 2026-12-17
 expiryDate: 2027-06-14
 tags: ["polymarket", "sports"]
 polymarketYes: 44.5
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-leeds-united-finish-in-the-top
 
 ## Related Markets
 
-- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 61% YES
+- [Will Robinhood run an Ad during Super Bowl LXI?](/odds/will-robinhood-run-an-ad-during-super-bowl-lxi) — 64% YES
 - [Will Trey McBride be the highest-scoring TE of the 2026-27 NFL season?](/odds/will-trey-mcbride-be-the-highest-scoring-te-of-the-2026-27-nfl-season) — 75% YES
-- [Will the Oklahoma City Thunder make the 2027 NBA Playoffs?](/odds/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs) — 84% YES
+- [Will the Oklahoma City Thunder make the 2027 NBA Playoffs?](/odds/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs) — 78% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Leeds United finish in the top 6 of the 2026-27 English Premier League season?"?
 
-As of December 16, 2026, Polymarket prices YES at 44.5%.
+As of December 17, 2026, Polymarket prices YES at 44.5%.
 
 ### Where can I trade on this prediction market?
 

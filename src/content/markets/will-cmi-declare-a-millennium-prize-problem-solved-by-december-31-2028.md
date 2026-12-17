@@ -3,8 +3,8 @@ title: "Will CMI declare a Millennium Prize Problem solved by December 31, 2028?
 description: "Will CMI declare a Millennium Prize Problem solved by December 31, 2028? Odds: 41.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will CMI declare a Millennium Prize Problem solved by December 31, 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-16
+status: "settled"
+lastUpdated: 2026-12-17
 expiryDate: 2029-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 41.0

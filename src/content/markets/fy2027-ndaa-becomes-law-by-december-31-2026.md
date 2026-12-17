@@ -3,8 +3,8 @@ title: "FY2027 NDAA becomes law by December 31, 2026?"
 description: "FY2027 NDAA becomes law by December 31, 2026? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "FY2027 NDAA becomes law by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-16
+status: "settled"
+lastUpdated: 2026-12-17
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 8.5
