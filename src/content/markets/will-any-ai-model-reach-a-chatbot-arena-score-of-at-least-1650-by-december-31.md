@@ -3,7 +3,7 @@ title: "Will any AI model reach a Chatbot Arena score of at least 1650 by Decemb
 description: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

@@ -1,14 +1,14 @@
 ---
 title: "Will OpenAI launch a token before 2027?"
-description: "Will OpenAI launch a token before 2027? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
+description: "Will OpenAI launch a token before 2027? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI launch a token before 2027?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["ai", "crypto", "polymarket"]
-polymarketYes: 1.2
-polymarketNo: 98.8
+polymarketYes: 0.8
+polymarketNo: 99.2
 polymarketVolume: 9913
 polymarketUrl: "https://polymarket.com/event/will-openai-launch-a-token-before-2027"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-openai-launch-a-token-before-2
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.2% | 98.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.8% | 99.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-openai-launch-a-token-before-2
 
 ### What are the current odds for "Will OpenAI launch a token before 2027?"?
 
-As of December 18, 2026, Polymarket prices YES at 1.2%.
+As of December 18, 2026, Polymarket prices YES at 0.8%.
 
 ### Where can I trade on this prediction market?
 

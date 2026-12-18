@@ -8,8 +8,8 @@ lastUpdated: 2026-12-18
 expiryDate: 2027-06-15
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1
-polymarketNo: 99.9
-polymarketVolume: 98816
+polymarketNo: 100.0
+polymarketVolume: 98827
 polymarketUrl: "https://polymarket.com/event/will-fc-augsburg-be-the-2026-27-bundesliga-champion-20260708164840315"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-fc-augsburg-be-the-2026-27-bun
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.1% | 99.9% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.1% | 100.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 

@@ -1,14 +1,14 @@
 ---
 title: "Will UK annual GDP growth in 2026 be between 2% and 3%?"
-description: "Will UK annual GDP growth in 2026 be between 2% and 3%? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
+description: "Will UK annual GDP growth in 2026 be between 2% and 3%? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will UK annual GDP growth in 2026 be between 2% and 3%?"
 category: "economics"
 status: "active"
 lastUpdated: 2026-12-18
 expiryDate: 2027-02-12
 tags: ["economics", "polymarket"]
-polymarketYes: 1.5
-polymarketNo: 98.6
+polymarketYes: 0.9
+polymarketNo: 99.1
 polymarketVolume: 9880
 polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.5% | 98.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting?](/odds/will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest) — 44% YES
-- [Will 1 Fed rate cut happen in 2027?](/odds/will-1-fed-rate-cut-happen-in-2027) — 16% YES
+- [Will 1 Fed rate cut happen in 2027?](/odds/will-1-fed-rate-cut-happen-in-2027) — 18% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 5% YES
+- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 15% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will UK annual GDP growth in 2026 be between 2% and 3%?"?
 
-As of December 18, 2026, Polymarket prices YES at 1.5%.
+As of December 18, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

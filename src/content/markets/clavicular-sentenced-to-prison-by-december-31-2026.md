@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.4
 polymarketNo: 97.7
-polymarketVolume: 99910
+polymarketVolume: 99927
 polymarketUrl: "https://polymarket.com/event/clavicular-sentenced-to-prison-114-798-627"
 ---
 

@@ -1,14 +1,14 @@
 ---
 title: "Will Eminem release an album in 2026?"
-description: "Will Eminem release an album in 2026? Odds: 2.6% YES on Polymarket. See live prices and trade this market."
+description: "Will Eminem release an album in 2026? Odds: 1.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Eminem release an album in 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-02
 tags: ["politics", "polymarket"]
-polymarketYes: 2.6
-polymarketNo: 97.4
+polymarketYes: 1.8
+polymarketNo: 98.2
 polymarketVolume: 9969
 polymarketUrl: "https://polymarket.com/event/will-eminem-release-an-album-in-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-eminem-release-an-album-in-202
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.6% | 97.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-eminem-release-an-album-in-202
 
 ### What are the current odds for "Will Eminem release an album in 2026?"?
 
-As of December 18, 2026, Polymarket prices YES at 2.6%.
+As of December 18, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

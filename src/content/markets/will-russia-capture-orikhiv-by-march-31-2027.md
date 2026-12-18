@@ -9,7 +9,7 @@ expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 12.5
 polymarketNo: 87.5
-polymarketVolume: 99449
+polymarketVolume: 99493
 polymarketUrl: "https://polymarket.com/event/will-russia-capture-orikhiv-by-march-31-2027"
 ---
 

@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 97.7
 polymarketNo: 2.4
-polymarketVolume: 987862
+polymarketVolume: 988168
 polymarketUrl: "https://polymarket.com/event/nothing-ever-happens-2026"
 ---
 

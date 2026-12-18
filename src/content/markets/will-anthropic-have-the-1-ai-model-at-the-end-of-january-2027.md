@@ -3,7 +3,7 @@ title: "Will Anthropic have the #1 AI model at the end of January 2027?"
 description: "Will Anthropic have the #1 AI model at the end of January 2027? Odds: 22.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Anthropic have the #1 AI model at the end of January 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-18
 expiryDate: 2027-02-01
 tags: ["ai", "politics", "polymarket"]

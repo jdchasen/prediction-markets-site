@@ -3,7 +3,7 @@ title: "Will the Central Bank of Colombia make no change to the monetary policy 
 description: "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting? Odds: 44.5% YES on Polymarket. See live prices ..."
 marketQuestion: "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-29
 tags: ["economics", "interest-rates", "polymarket"]

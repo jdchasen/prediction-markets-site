@@ -9,7 +9,7 @@ expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 68.5
 polymarketNo: 31.5
-polymarketVolume: 9893
+polymarketVolume: 9896
 polymarketUrl: "https://polymarket.com/event/will-russia-re-enter-dobropillia-by-january-31-2027"
 ---
 

@@ -1,14 +1,14 @@
 ---
 title: "Will Morocco win AFCON 2027 qualifying Group A?"
-description: "Will Morocco win AFCON 2027 qualifying Group A? Odds: 81.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Morocco win AFCON 2027 qualifying Group A? Odds: 80.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Morocco win AFCON 2027 qualifying Group A?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-18
 expiryDate: 2027-03-31
 tags: ["politics", "polymarket"]
-polymarketYes: 81.0
-polymarketNo: 18.9
+polymarketYes: 80.3
+polymarketNo: 19.7
 polymarketVolume: 9892
 polymarketUrl: "https://polymarket.com/event/will-morocco-win-afcon-2027-qualifying-group-a"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-morocco-win-afcon-2027-qualify
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 81.0% | 18.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 80.3% | 19.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-morocco-win-afcon-2027-qualify
 
 ### What are the current odds for "Will Morocco win AFCON 2027 qualifying Group A?"?
 
-As of December 18, 2026, Polymarket prices YES at 81.0%.
+As of December 18, 2026, Polymarket prices YES at 80.3%.
 
 ### Where can I trade on this prediction market?
 

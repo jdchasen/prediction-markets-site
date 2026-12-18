@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 
 ## Related Markets
 
-- [Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting?](/odds/will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest) — 44% YES
-- [Will 1 Fed rate cut happen in 2027?](/odds/will-1-fed-rate-cut-happen-in-2027) — 16% YES
-- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 2% YES
+- [Will 1 Fed rate cut happen in 2027?](/odds/will-1-fed-rate-cut-happen-in-2027) — 18% YES
+- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 1% YES
+- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 15% YES
 
 ## Frequently Asked Questions
 

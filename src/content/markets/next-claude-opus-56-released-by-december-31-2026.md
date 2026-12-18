@@ -3,7 +3,7 @@ title: "Next Claude Opus (5.6+) released by December 31, 2026?"
 description: "Next Claude Opus (5.6+) released by December 31, 2026? Odds: 37.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Next Claude Opus (5.6+) released by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 100.0
-polymarketVolume: 999672
+polymarketVolume: 999980
 polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-10000-by-december-31-2026"
 ---
 
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-reach-10000-by-decemb
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [GMGN FDV above $300M one day after launch](/odds/gmgn-fdv-above-300m-one-day-after-launch) — 22% YES
+- [GMGN FDV above $300M one day after launch](/odds/gmgn-fdv-above-300m-one-day-after-launch) — 23% YES
 
 ## Frequently Asked Questions
 

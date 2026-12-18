@@ -3,7 +3,7 @@ title: "Rubio's Republican nomination odds hit 30% by December 31?"
 description: "Rubio's Republican nomination odds hit 30% by December 31? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Rubio's Republican nomination odds hit 30% by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

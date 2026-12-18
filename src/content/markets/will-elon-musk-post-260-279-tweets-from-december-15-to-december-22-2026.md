@@ -3,7 +3,7 @@ title: "Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026
 description: "Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Elon Musk post 260-279 tweets from December 15 to December 22, 2026?"
 category: "tech"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-18
 expiryDate: 2026-12-22
 tags: ["polymarket", "tech"]

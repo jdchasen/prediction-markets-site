@@ -1,15 +1,15 @@
 ---
 title: "Will Etched name a second customer by December 31, 2026?"
-description: "Will Etched name a second customer by December 31, 2026? Odds: 22.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Etched name a second customer by December 31, 2026? Odds: 21.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Etched name a second customer by December 31, 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 22.5
-polymarketNo: 77.5
-polymarketVolume: 9933
+polymarketYes: 21.5
+polymarketNo: 78.5
+polymarketVolume: 9956
 polymarketUrl: "https://polymarket.com/event/etched-names-a-second-customer-by-december-31-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/etched-names-a-second-customer-by-d
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 22.5% | 77.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 21.5% | 78.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/etched-names-a-second-customer-by-d
 
 ### What are the current odds for "Will Etched name a second customer by December 31, 2026?"?
 
-As of December 18, 2026, Polymarket prices YES at 22.5%.
+As of December 18, 2026, Polymarket prices YES at 21.5%.
 
 ### Where can I trade on this prediction market?
 
