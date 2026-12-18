@@ -1,15 +1,15 @@
 ---
 title: "Rubio's Republican nomination odds hit 30% by December 31?"
-description: "Rubio's Republican nomination odds hit 30% by December 31? Odds: 24.5% YES on Polymarket. See live prices and trade this market."
+description: "Rubio's Republican nomination odds hit 30% by December 31? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Rubio's Republican nomination odds hit 30% by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-17
+lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 24.5
-polymarketNo: 75.5
-polymarketVolume: 9883
+polymarketYes: 18.5
+polymarketNo: 81.5
+polymarketVolume: 9983
 polymarketUrl: "https://polymarket.com/event/rubios-republican-nomination-odds-hit-30-by-december-31"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/rubios-republican-nomination-odds-h
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 24.5% | 75.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 18.5% | 81.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/rubios-republican-nomination-odds-h
 
 ### What are the current odds for "Rubio's Republican nomination odds hit 30% by December 31?"?
 
-As of December 17, 2026, Polymarket prices YES at 24.5%.
+As of December 18, 2026, Polymarket prices YES at 18.5%.
 
 ### Where can I trade on this prediction market?
 

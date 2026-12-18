@@ -3,8 +3,8 @@ title: "Will Valve add Cobblestone to the map pool by December 31?"
 description: "Will Valve add Cobblestone to the map pool by December 31? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Valve add Cobblestone to the map pool by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.8

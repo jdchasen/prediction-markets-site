@@ -3,8 +3,8 @@ title: "Will the Oklahoma City Thunder make the 2027 NBA Playoffs?"
 description: "Will the Oklahoma City Thunder make the 2027 NBA Playoffs? Odds: 82.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Oklahoma City Thunder make the 2027 NBA Playoffs?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2027-05-16
 tags: ["polymarket", "sports"]
 polymarketYes: 82.2

@@ -1,14 +1,14 @@
 ---
 title: "Will the U.S. tariff rate on China be less than 5% on December 31?"
-description: "Will the U.S. tariff rate on China be less than 5% on December 31? Odds: 3.6% YES on Polymarket. See live prices and trade this market."
+description: "Will the U.S. tariff rate on China be less than 5% on December 31? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the U.S. tariff rate on China be less than 5% on December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-17
+lastUpdated: 2026-12-18
 expiryDate: 2026-12-31
 tags: ["politics", "polymarket"]
-polymarketYes: 3.6
-polymarketNo: 96.4
+polymarketYes: 0.9
+polymarketNo: 99.1
 polymarketVolume: 9988
 polymarketUrl: "https://polymarket.com/event/will-the-us-tariff-rate-on-china-be-less-than-5-on-december-31-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-us-tariff-rate-on-china-be
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.6% | 96.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-us-tariff-rate-on-china-be
 
 ### What are the current odds for "Will the U.S. tariff rate on China be less than 5% on December 31?"?
 
-As of December 17, 2026, Polymarket prices YES at 3.6%.
+As of December 18, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

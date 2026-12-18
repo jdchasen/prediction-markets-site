@@ -4,7 +4,7 @@ description: "Will Alex Karaban win the 2026-27 NBA Rookie of the Year? Odds: 0.
 marketQuestion: "Will Alex Karaban win the 2026-27 NBA Rookie of the Year?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-17
+lastUpdated: 2026-12-18
 expiryDate: 2027-05-01
 tags: ["polymarket", "sports"]
 polymarketYes: 0.1
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 ## Related Markets
 
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 86% YES
-- [Will the Oklahoma City Thunder make the 2027 NBA Playoffs?](/odds/will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs) — 82% YES
 - [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
+- [Will the Utah Jazz be the 2027 NBA Western Conference Champion?](/odds/will-the-utah-jazz-be-the-2027-nba-western-conference-champion) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Alex Karaban win the 2026-27 NBA Rookie of the Year?"?
 
-As of December 17, 2026, Polymarket prices YES at 0.1%.
+As of December 18, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,8 +3,8 @@ title: "Pedro Sánchez out as PM of Spain by January 7, 2027?"
 description: "Pedro Sánchez out as PM of Spain by January 7, 2027? Odds: 2.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Pedro Sánchez out as PM of Spain by January 7, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2027-01-08
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 2.0

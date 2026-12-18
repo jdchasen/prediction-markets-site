@@ -1,15 +1,15 @@
 ---
 title: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"
-description: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31? Odds: 2.1% YES on Polymarket. See live prices and trade this market."
+description: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-17
+lastUpdated: 2026-12-18
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 2.1
-polymarketNo: 97.9
-polymarketVolume: 9975
+polymarketYes: 2.4
+polymarketNo: 97.7
+polymarketVolume: 9987
 polymarketUrl: "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1650-by-december-31-661-819-419"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.1% | 97.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.4% | 97.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-any-ai-model-reach-a-chatbot-a
 
 ### What are the current odds for "Will any AI model reach a Chatbot Arena score of at least 1650 by December 31?"?
 
-As of December 17, 2026, Polymarket prices YES at 2.1%.
+As of December 18, 2026, Polymarket prices YES at 2.4%.
 
 ### Where can I trade on this prediction market?
 

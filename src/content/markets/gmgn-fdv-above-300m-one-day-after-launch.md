@@ -1,14 +1,14 @@
 ---
 title: "GMGN FDV above $300M one day after launch"
-description: "GMGN FDV above $300M one day after launch Odds: 23.5% YES on Polymarket. See live prices and trade this market."
+description: "GMGN FDV above $300M one day after launch Odds: 22.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "GMGN FDV above $300M one day after launch"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-17
+lastUpdated: 2026-12-18
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 23.5
-polymarketNo: 76.5
+polymarketYes: 22.5
+polymarketNo: 77.5
 polymarketVolume: 9946
 polymarketUrl: "https://polymarket.com/event/gmgn-fdv-above-300m-one-day-after-launch"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/gmgn-fdv-above-300m-one-day-after-l
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 23.5% | 76.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 22.5% | 77.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ethereum reach $10,000 by December 31, 2026?](/odds/will-ethereum-reach-10000-by-december-31-2026) — 0% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
-- [Will Bitcoin reach $52,000 December 14-20?](/odds/will-bitcoin-reach-52000-december-14-20) — 5% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "GMGN FDV above $300M one day after launch"?
 
-As of December 17, 2026, Polymarket prices YES at 23.5%.
+As of December 18, 2026, Polymarket prices YES at 22.5%.
 
 ### Where can I trade on this prediction market?
 

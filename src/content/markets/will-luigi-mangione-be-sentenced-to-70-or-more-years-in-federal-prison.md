@@ -3,8 +3,8 @@ title: "Will Luigi Mangione be sentenced to 70 or more years in federal prison?"
 description: "Will Luigi Mangione be sentenced to 70 or more years in federal prison? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Luigi Mangione be sentenced to 70 or more years in federal prison?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2027-07-01
 tags: ["federal-reserve", "politics", "polymarket"]
 polymarketYes: 1.5

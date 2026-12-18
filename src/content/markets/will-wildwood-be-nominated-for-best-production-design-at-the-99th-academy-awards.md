@@ -4,7 +4,7 @@ description: "Will \"Wildwood\" be nominated for Best Production Design at the 9
 marketQuestion: "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-17
+lastUpdated: 2026-12-18
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
 polymarketYes: 16.4
@@ -19,16 +19,11 @@ polymarketUrl: "https://polymarket.com/event/will-wildwood-be-nominated-for-best
 |----------|-----|-----|--------|-------|
 | Polymarket | 16.4% | 83.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
-## Related Markets
-
-- [Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?](/odds/will-inde-navarrette-be-nominated-for-best-actress-at-the-99th-academy-awards) — 76% YES
-- [Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?](/odds/will-robert-aramayo-be-nominated-for-best-actor-at-the-99th-academy-awards) — 2% YES
-
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will "Wildwood" be nominated for Best Production Design at the 99th Academy Awards?"?
 
-As of December 17, 2026, Polymarket prices YES at 16.4%.
+As of December 18, 2026, Polymarket prices YES at 16.4%.
 
 ### Where can I trade on this prediction market?
 

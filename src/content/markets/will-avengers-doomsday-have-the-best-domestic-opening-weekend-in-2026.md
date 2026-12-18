@@ -3,8 +3,8 @@ title: "Will Avengers: Doomsday have the best domestic opening weekend in 2026?"
 description: "Will Avengers: Doomsday have the best domestic opening weekend in 2026? Odds: 54.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Avengers: Doomsday have the best domestic opening weekend in 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 54.5

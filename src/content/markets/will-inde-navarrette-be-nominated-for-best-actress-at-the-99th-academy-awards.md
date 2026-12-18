@@ -3,8 +3,8 @@ title: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy A
 description: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards? Odds: 76.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Inde Navarrette be nominated for Best Actress at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
 polymarketYes: 76.5

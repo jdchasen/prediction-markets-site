@@ -3,8 +3,8 @@ title: "Will Bitcoin reach $52,000 December 14-20?"
 description: "Will Bitcoin reach $52,000 December 14-20? Odds: 5.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Bitcoin reach $52,000 December 14-20?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-17
+status: "settled"
+lastUpdated: 2026-12-18
 expiryDate: 2026-12-21
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 5.1
