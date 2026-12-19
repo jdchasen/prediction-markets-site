@@ -3,7 +3,7 @@ title: "Will Ra'am join the new Israeli government within 60 days of its formati
 description: "Will Ra'am join the new Israeli government within 60 days of its formation? Odds: 40.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ra'am join the new Israeli government within 60 days of its formation?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-05-31
 tags: ["politics", "polymarket"]

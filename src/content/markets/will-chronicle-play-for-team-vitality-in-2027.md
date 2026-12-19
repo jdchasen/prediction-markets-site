@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 99.8
 polymarketNo: 0.2
-polymarketVolume: 9896
+polymarketVolume: 9904
 polymarketUrl: "https://polymarket.com/event/will-chronicle-play-for-team-vitality-in-2027-1788364450495"
 ---
 

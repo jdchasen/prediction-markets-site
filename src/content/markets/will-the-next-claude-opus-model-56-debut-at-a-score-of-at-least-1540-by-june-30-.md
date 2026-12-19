@@ -3,7 +3,7 @@ title: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540
 description: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027? Odds: 24.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

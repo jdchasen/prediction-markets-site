@@ -3,7 +3,7 @@ title: "Will the price of Bitcoin be above $46,000 on December 22?"
 description: "Will the price of Bitcoin be above $46,000 on December 22? Odds: 50.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the price of Bitcoin be above $46,000 on December 22?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2026-12-22
 tags: ["bitcoin", "crypto", "polymarket"]

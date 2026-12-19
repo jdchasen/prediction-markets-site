@@ -3,7 +3,7 @@ title: "Will Morocco win AFCON 2027 qualifying Group A?"
 description: "Will Morocco win AFCON 2027 qualifying Group A? Odds: 60.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Morocco win AFCON 2027 qualifying Group A?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-03-31
 tags: ["politics", "polymarket"]

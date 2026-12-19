@@ -1,0 +1,40 @@
+---
+title: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
+description: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027? Odds: 2.1% YES on Polymarket. See live prices and trade t..."
+marketQuestion: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
+category: "finance"
+status: "active"
+lastUpdated: 2026-12-19
+expiryDate: 2028-01-01
+tags: ["finance", "polymarket"]
+polymarketYes: 2.1
+polymarketNo: 98.0
+polymarketVolume: 9903
+polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31-2027-20260626185933226"
+---
+
+## Current Odds
+
+| Platform | Yes | No | Volume | Trade |
+|----------|-----|-----|--------|-------|
+| Polymarket | 2.1% | 98.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+
+## Related Markets
+
+- [Will Gold (XAUUSD) hit (LOW) $3,200 in December?](/odds/will-gold-xauusd-hit-low-3200-in-december) — 3% YES
+
+## Frequently Asked Questions
+
+### What are the current odds for "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"?
+
+As of December 19, 2026, Polymarket prices YES at 2.1%.
+
+### Where can I trade on this prediction market?
+
+You can trade this market on [Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) (crypto-based).
+
+## Learn More
+
+- [Will Oil Hit $100? March Crude Prediction Market Odds](/blog/will-oil-hit-100-march-crude-prediction-market-odds)
+- [Will MicroStrategy Sell Bitcoin? Market Odds](/blog/will-microstrategy-sell-bitcoin-market-odds)
+

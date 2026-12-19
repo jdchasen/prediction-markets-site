@@ -3,7 +3,7 @@ title: "Will Apple’s market capitalization be between $5.50T and $6.00T at the
 description: "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026? Odds: 4.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2026-12-31
 tags: ["finance", "polymarket"]

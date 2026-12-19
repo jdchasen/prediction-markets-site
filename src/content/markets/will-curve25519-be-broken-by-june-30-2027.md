@@ -9,7 +9,7 @@ expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 20.5
 polymarketNo: 79.5
-polymarketVolume: 9920
+polymarketVolume: 9923
 polymarketUrl: "https://polymarket.com/event/curve25519-broken-by-june-30-2027"
 ---
 

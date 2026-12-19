@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-xauusd-dip-to-3200-in-december
 
 ## Related Markets
 
-- [Will Apple’s market capitalization be between $5.50T and $6.00T at the end of 2026?](/odds/will-apples-market-capitalization-be-between-550t-and-600t-at-the-end-of-2026) — 4% YES
+- [Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?](/odds/will-discords-market-cap-be-between-17b-and-20b-at-market-close-on-ipo-day-by-de) — 2% YES
 
 ## Frequently Asked Questions
 

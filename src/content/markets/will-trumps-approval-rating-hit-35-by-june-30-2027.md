@@ -3,7 +3,7 @@ title: "Will Trump's approval rating hit 35% by June 30, 2027?"
 description: "Will Trump's approval rating hit 35% by June 30, 2027? Odds: 83.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump's approval rating hit 35% by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket", "trump"]

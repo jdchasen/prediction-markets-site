@@ -3,7 +3,7 @@ title: "Nothing Ever Happens: 2026"
 description: "Nothing Ever Happens: 2026 Odds: 98.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Nothing Ever Happens: 2026"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

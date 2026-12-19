@@ -9,7 +9,7 @@ expiryDate: 2027-02-15
 tags: ["polymarket", "sports"]
 polymarketYes: 0.1
 polymarketNo: 99.9
-polymarketVolume: 98917
+polymarketVolume: 98939
 polymarketUrl: "https://polymarket.com/event/will-justin-herbert-win-the-2026-nfl-mvp"
 ---
 

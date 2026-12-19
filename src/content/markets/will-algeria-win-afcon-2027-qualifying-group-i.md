@@ -1,14 +1,14 @@
 ---
 title: "Will Algeria win AFCON 2027 qualifying Group I?"
-description: "Will Algeria win AFCON 2027 qualifying Group I? Odds: 66.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Algeria win AFCON 2027 qualifying Group I? Odds: 65.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Algeria win AFCON 2027 qualifying Group I?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-19
 expiryDate: 2027-03-31
 tags: ["politics", "polymarket"]
-polymarketYes: 66.0
-polymarketNo: 34.0
+polymarketYes: 65.5
+polymarketNo: 34.5
 polymarketVolume: 9924
 polymarketUrl: "https://polymarket.com/event/will-algeria-win-afcon-2027-qualifying-group-i"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-algeria-win-afcon-2027-qualify
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 66.0% | 34.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 65.5% | 34.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-algeria-win-afcon-2027-qualify
 
 ### What are the current odds for "Will Algeria win AFCON 2027 qualifying Group I?"?
 
-As of December 19, 2026, Polymarket prices YES at 66.0%.
+As of December 19, 2026, Polymarket prices YES at 65.5%.
 
 ### Where can I trade on this prediction market?
 

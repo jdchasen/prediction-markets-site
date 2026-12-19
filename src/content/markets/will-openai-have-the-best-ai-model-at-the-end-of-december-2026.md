@@ -3,7 +3,7 @@ title: "Will OpenAI have the best AI model at the end of December 2026?"
 description: "Will OpenAI have the best AI model at the end of December 2026? Odds: 71.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI have the best AI model at the end of December 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

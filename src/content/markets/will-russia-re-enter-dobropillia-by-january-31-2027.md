@@ -3,7 +3,7 @@ title: "Will Russia re-enter Dobropillia by January 31, 2027?"
 description: "Will Russia re-enter Dobropillia by January 31, 2027? Odds: 65.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia re-enter Dobropillia by January 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
