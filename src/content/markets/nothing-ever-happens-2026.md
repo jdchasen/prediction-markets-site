@@ -1,15 +1,15 @@
 ---
 title: "Nothing Ever Happens: 2026"
-description: "Nothing Ever Happens: 2026 Odds: 98.0% YES on Polymarket. See live prices and trade this market."
+description: "Nothing Ever Happens: 2026 Odds: 97.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Nothing Ever Happens: 2026"
 category: "politics"
-status: "settled"
+status: "active"
 lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 98.0
-polymarketNo: 2.1
-polymarketVolume: 988647
+polymarketYes: 97.2
+polymarketNo: 2.9
+polymarketVolume: 990119
 polymarketUrl: "https://polymarket.com/event/nothing-ever-happens-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/nothing-ever-happens-2026"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 98.0% | 2.1% | $989K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 97.2% | 2.9% | $990K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/nothing-ever-happens-2026"
 
 ### What are the current odds for "Nothing Ever Happens: 2026"?
 
-As of December 19, 2026, Polymarket prices YES at 98.0%.
+As of December 19, 2026, Polymarket prices YES at 97.2%.
 
 ### Where can I trade on this prediction market?
 

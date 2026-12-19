@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-canada-have-the-highest-unempl
 ## Related Markets
 
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
-- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 15% YES
 - [Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the April meeting?](/odds/will-the-bank-of-japan-increase-the-uncollateralized-overnight-call-rate-by-25-b) — 22% YES
+- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 15% YES
 
 ## Frequently Asked Questions
 

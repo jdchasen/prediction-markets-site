@@ -3,7 +3,7 @@ title: "Will a GPU compute futures contract trade on a US exchange by March 31, 
 description: "Will a GPU compute futures contract trade on a US exchange by March 31, 2027? Odds: 52.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will a GPU compute futures contract trade on a US exchange by March 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]

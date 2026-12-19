@@ -3,7 +3,7 @@ title: "Will Curve25519 be broken by June 30, 2027?"
 description: "Will Curve25519 be broken by June 30, 2027? Odds: 20.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Curve25519 be broken by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-19
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

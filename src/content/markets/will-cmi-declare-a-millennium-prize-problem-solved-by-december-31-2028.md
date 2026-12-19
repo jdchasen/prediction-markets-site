@@ -9,7 +9,7 @@ expiryDate: 2029-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 40.5
 polymarketNo: 59.5
-polymarketVolume: 99708
+polymarketVolume: 99713
 polymarketUrl: "https://polymarket.com/event/will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2028-20260723160122982"
 ---
 

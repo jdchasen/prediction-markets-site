@@ -9,7 +9,7 @@ expiryDate: 2027-01-16
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 99.9
-polymarketVolume: 9901
+polymarketVolume: 9915
 polymarketUrl: "https://polymarket.com/event/will-seyi-makinde-win-the-2027-nigerian-presidential-election-20260602163030952"
 ---
 

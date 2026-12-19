@@ -9,7 +9,7 @@ expiryDate: 2027-03-31
 tags: ["politics", "polymarket"]
 polymarketYes: 65.5
 polymarketNo: 34.5
-polymarketVolume: 9924
+polymarketVolume: 9998
 polymarketUrl: "https://polymarket.com/event/will-algeria-win-afcon-2027-qualifying-group-i"
 ---
 

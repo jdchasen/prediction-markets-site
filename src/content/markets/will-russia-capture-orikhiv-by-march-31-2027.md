@@ -1,15 +1,15 @@
 ---
 title: "Will Russia capture Orikhiv by March 31, 2027?"
-description: "Will Russia capture Orikhiv by March 31, 2027? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Russia capture Orikhiv by March 31, 2027? Odds: 13.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia capture Orikhiv by March 31, 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-19
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
-polymarketYes: 11.5
-polymarketNo: 88.5
-polymarketVolume: 99493
+polymarketYes: 13.0
+polymarketNo: 87.0
+polymarketVolume: 99534
 polymarketUrl: "https://polymarket.com/event/will-russia-capture-orikhiv-by-march-31-2027"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-orikhiv-by-marc
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 11.5% | 88.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 13.0% | 87.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-orikhiv-by-marc
 
 ### What are the current odds for "Will Russia capture Orikhiv by March 31, 2027?"?
 
-As of December 19, 2026, Polymarket prices YES at 11.5%.
+As of December 19, 2026, Polymarket prices YES at 13.0%.
 
 ### Where can I trade on this prediction market?
 

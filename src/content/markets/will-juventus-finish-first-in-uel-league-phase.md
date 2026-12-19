@@ -1,14 +1,14 @@
 ---
 title: "Will Juventus finish first in UEL league phase?"
-description: "Will Juventus finish first in UEL league phase? Odds: 29.6% YES on Polymarket. See live prices and trade this market."
+description: "Will Juventus finish first in UEL league phase? Odds: 28.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Juventus finish first in UEL league phase?"
 category: "politics"
-status: "settled"
+status: "active"
 lastUpdated: 2026-12-19
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
-polymarketYes: 29.6
-polymarketNo: 70.3
+polymarketYes: 28.7
+polymarketNo: 71.3
 polymarketVolume: 9881
 polymarketUrl: "https://polymarket.com/event/will-juventus-finish-first-in-uel-league-phase"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-juventus-finish-first-in-uel-l
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 29.6% | 70.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 28.7% | 71.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-juventus-finish-first-in-uel-l
 
 ### What are the current odds for "Will Juventus finish first in UEL league phase?"?
 
-As of December 19, 2026, Polymarket prices YES at 29.6%.
+As of December 19, 2026, Polymarket prices YES at 28.7%.
 
 ### Where can I trade on this prediction market?
 

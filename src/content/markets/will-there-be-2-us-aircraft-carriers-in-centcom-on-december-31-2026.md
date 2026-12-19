@@ -1,14 +1,14 @@
 ---
 title: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026?"
-description: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026? Odds: 96.6% YES on Polymarket. See live prices and trade this market."
+description: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026? Odds: 96.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 96.6
-polymarketNo: 3.4
+polymarketYes: 96.5
+polymarketNo: 3.5
 polymarketVolume: 9913
 polymarketUrl: "https://polymarket.com/event/will-there-be-2-us-aircraft-carriers-in-centcom-on-december-31-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-there-be-2-us-aircraft-carrier
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 96.6% | 3.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 96.5% | 3.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-there-be-2-us-aircraft-carrier
 
 ### What are the current odds for "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026?"?
 
-As of December 19, 2026, Polymarket prices YES at 96.6%.
+As of December 19, 2026, Polymarket prices YES at 96.5%.
 
 ### Where can I trade on this prediction market?
 

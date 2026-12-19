@@ -3,7 +3,7 @@ title: "Will FC Augsburg be the 2026-27 Bundesliga champion?"
 description: "Will FC Augsburg be the 2026-27 Bundesliga champion? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will FC Augsburg be the 2026-27 Bundesliga champion?"
 category: "politics"
-status: "settled"
+status: "active"
 lastUpdated: 2026-12-19
 expiryDate: 2027-06-15
 tags: ["politics", "polymarket"]
