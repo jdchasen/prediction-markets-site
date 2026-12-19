@@ -3,8 +3,8 @@ title: "Will Iran target the United Arab Emirates by December 31, 2026?"
 description: "Will Iran target the United Arab Emirates by December 31, 2026? Odds: 11.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Iran target the United Arab Emirates by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-18
+status: "settled"
+lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 11.0

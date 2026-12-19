@@ -3,8 +3,8 @@ title: "Will 1 Fed rate cut happen in 2027?"
 description: "Will 1 Fed rate cut happen in 2027? Odds: 17.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will 1 Fed rate cut happen in 2027?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-18
+status: "settled"
+lastUpdated: 2026-12-19
 expiryDate: 2028-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
 polymarketYes: 17.5

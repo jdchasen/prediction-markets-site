@@ -3,8 +3,8 @@ title: "Howard Lutnick out as Secretary of Commerce by December 31?"
 description: "Howard Lutnick out as Secretary of Commerce by December 31? Odds: 6.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Howard Lutnick out as Secretary of Commerce by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-18
+status: "settled"
+lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 6.0

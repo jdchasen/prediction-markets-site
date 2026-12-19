@@ -4,7 +4,7 @@ description: "Will Daniil Medvedev win the 2027 Australian Open? Odds: 2.2% YES 
 marketQuestion: "Will Daniil Medvedev win the 2027 Australian Open?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-19
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.2
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-daniil-medvedev-win-the-2027-a
 
 ### What are the current odds for "Will Daniil Medvedev win the 2027 Australian Open?"?
 
-As of December 18, 2026, Polymarket prices YES at 2.2%.
+As of December 19, 2026, Polymarket prices YES at 2.2%.
 
 ### Where can I trade on this prediction market?
 

@@ -4,7 +4,7 @@ description: "Will the Central Bank of Chile increase the monetary policy rate b
 marketQuestion: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the March meeting?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-19
 expiryDate: 2027-03-30
 tags: ["politics", "polymarket"]
 polymarketYes: 24.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-incr
 
 ### What are the current odds for "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the March meeting?"?
 
-As of December 18, 2026, Polymarket prices YES at 24.5%.
+As of December 19, 2026, Polymarket prices YES at 24.5%.
 
 ### Where can I trade on this prediction market?
 

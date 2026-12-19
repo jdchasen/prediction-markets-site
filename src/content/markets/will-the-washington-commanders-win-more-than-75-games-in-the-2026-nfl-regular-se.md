@@ -1,14 +1,14 @@
 ---
 title: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season?"
-description: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season? Odds: 48.0% YES on Polymarket. See live prices and trade this market."
+description: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season? Odds: 48.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season?"
 category: "sports"
-status: "settled"
-lastUpdated: 2026-12-18
+status: "active"
+lastUpdated: 2026-12-19
 expiryDate: 2027-01-16
 tags: ["polymarket", "sports"]
-polymarketYes: 48.0
-polymarketNo: 52.0
+polymarketYes: 48.5
+polymarketNo: 51.5
 polymarketVolume: 9875
 polymarketUrl: "https://polymarket.com/event/will-the-washington-commanders-win-more-than-7pt5-games-in-the-2026-nfl-regular-season"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-washington-commanders-win-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 48.0% | 52.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 48.5% | 51.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
+- [Will Justin Herbert win the 2026 NFL MVP?](/odds/will-justin-herbert-win-the-2026-nfl-mvp) — 0% YES
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 86% YES
 - [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
-- [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Washington Commanders win more than 7.5 games in the 2026 NFL Regular Season?"?
 
-As of December 18, 2026, Polymarket prices YES at 48.0%.
+As of December 19, 2026, Polymarket prices YES at 48.5%.
 
 ### Where can I trade on this prediction market?
 

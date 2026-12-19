@@ -4,7 +4,7 @@ description: "Will the Utah Jazz be the 2027 NBA Western Conference Champion? Od
 marketQuestion: "Will the Utah Jazz be the 2027 NBA Western Conference Champion?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-19
 expiryDate: 2027-07-01
 tags: ["polymarket", "sports"]
 polymarketYes: 0.1
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-utah-jazz-be-the-2027-nba-
 
 ### What are the current odds for "Will the Utah Jazz be the 2027 NBA Western Conference Champion?"?
 
-As of December 18, 2026, Polymarket prices YES at 0.1%.
+As of December 19, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

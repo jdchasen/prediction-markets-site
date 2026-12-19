@@ -1,14 +1,14 @@
 ---
 title: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?"
-description: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027? Odds: 23.0% YES on Polymarket. See live prices and trade this market."
+description: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027? Odds: 24.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-19
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
-polymarketYes: 23.0
-polymarketNo: 77.0
+polymarketYes: 24.5
+polymarketNo: 75.5
 polymarketVolume: 9913
 polymarketUrl: "https://polymarket.com/event/will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1540"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-next-claude-opus-model-5pt
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 23.0% | 77.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 24.5% | 75.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-next-claude-opus-model-5pt
 
 ### What are the current odds for "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?"?
 
-As of December 18, 2026, Polymarket prices YES at 23.0%.
+As of December 19, 2026, Polymarket prices YES at 24.5%.
 
 ### Where can I trade on this prediction market?
 

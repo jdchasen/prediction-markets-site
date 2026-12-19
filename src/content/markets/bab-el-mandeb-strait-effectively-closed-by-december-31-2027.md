@@ -3,8 +3,8 @@ title: "Bab el-Mandeb Strait effectively closed by December 31, 2027?"
 description: "Bab el-Mandeb Strait effectively closed by December 31, 2027? Odds: 20.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bab el-Mandeb Strait effectively closed by December 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-18
+status: "settled"
+lastUpdated: 2026-12-19
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 20.0

@@ -4,7 +4,7 @@ description: "Will Perplexity's valuation hit (HIGH) $30B by December 31? Odds: 
 marketQuestion: "Will Perplexity's valuation hit (HIGH) $30B by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 50.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-perplexitys-valuation-hit-high
 
 ### What are the current odds for "Will Perplexity's valuation hit (HIGH) $30B by December 31?"?
 
-As of December 18, 2026, Polymarket prices YES at 50.0%.
+As of December 19, 2026, Polymarket prices YES at 50.0%.
 
 ### Where can I trade on this prediction market?
 

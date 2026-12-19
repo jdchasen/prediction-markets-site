@@ -4,7 +4,7 @@ description: "Clavicular sentenced to prison by December 31, 2026? Odds: 2.4% YE
 marketQuestion: "Clavicular sentenced to prison by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-18
+lastUpdated: 2026-12-19
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.4
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/clavicular-sentenced-to-prison-114-
 
 ### What are the current odds for "Clavicular sentenced to prison by December 31, 2026?"?
 
-As of December 18, 2026, Polymarket prices YES at 2.4%.
+As of December 19, 2026, Polymarket prices YES at 2.4%.
 
 ### Where can I trade on this prediction market?
 
