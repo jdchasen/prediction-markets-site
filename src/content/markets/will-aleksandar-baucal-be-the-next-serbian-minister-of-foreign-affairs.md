@@ -1,14 +1,14 @@
 ---
 title: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
-description: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs? Odds: 20.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs? Odds: 21.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2027-04-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 20.0
-polymarketNo: 80.0
+polymarketYes: 21.5
+polymarketNo: 78.5
 polymarketVolume: 9988
 polymarketUrl: "https://polymarket.com/event/will-aleksandar-baucal-be-the-next-serbian-minister-of-foreign-affairs"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-aleksandar-baucal-be-the-next-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 20.0% | 80.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 21.5% | 78.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-aleksandar-baucal-be-the-next-
 
 ### What are the current odds for "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"?
 
-As of December 19, 2026, Polymarket prices YES at 20.0%.
+As of December 20, 2026, Polymarket prices YES at 21.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -4,7 +4,7 @@ description: "Will Seyi Makinde win the 2027 Nigerian Presidential Election? Odd
 marketQuestion: "Will Seyi Makinde win the 2027 Nigerian Presidential Election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2027-01-16
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.1
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-seyi-makinde-win-the-2027-nige
 
 ### What are the current odds for "Will Seyi Makinde win the 2027 Nigerian Presidential Election?"?
 
-As of December 19, 2026, Polymarket prices YES at 0.1%.
+As of December 20, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

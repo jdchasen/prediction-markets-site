@@ -3,8 +3,8 @@ title: "Will Rennes win the 2026-27 UEFA Europa League Championship?"
 description: "Will Rennes win the 2026-27 UEFA Europa League Championship? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Rennes win the 2026-27 UEFA Europa League Championship?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-19
+status: "settled"
+lastUpdated: 2026-12-20
 expiryDate: 2027-06-19
 tags: ["politics", "polymarket"]
 polymarketYes: 1.4

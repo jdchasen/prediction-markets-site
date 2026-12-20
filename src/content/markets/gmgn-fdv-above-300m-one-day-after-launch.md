@@ -4,7 +4,7 @@ description: "GMGN FDV above $300M one day after launch Odds: 23.0% YES on Polym
 marketQuestion: "GMGN FDV above $300M one day after launch"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 23.0
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/gmgn-fdv-above-300m-one-day-after-l
 
 ## Related Markets
 
+- [Will Bitcoin dip to $40,000 in December?](/odds/will-bitcoin-dip-to-40000-in-december) — 25% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "GMGN FDV above $300M one day after launch"?
 
-As of December 19, 2026, Polymarket prices YES at 23.0%.
+As of December 20, 2026, Polymarket prices YES at 23.0%.
 
 ### Where can I trade on this prediction market?
 

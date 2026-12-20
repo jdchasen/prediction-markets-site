@@ -4,12 +4,12 @@ description: "Will SC Freiburg win the 2026-27 UEFA Conference League Championsh
 marketQuestion: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2027-06-16
 tags: ["politics", "polymarket"]
 polymarketYes: 10.5
 polymarketNo: 89.5
-polymarketVolume: 9914
+polymarketVolume: 9944
 polymarketUrl: "https://polymarket.com/event/will-sc-freiburg-win-the-2026-27-uefa-conference-league"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-sc-freiburg-win-the-2026-27-ue
 
 ### What are the current odds for "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"?
 
-As of December 19, 2026, Polymarket prices YES at 10.5%.
+As of December 20, 2026, Polymarket prices YES at 10.5%.
 
 ### Where can I trade on this prediction market?
 

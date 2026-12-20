@@ -3,8 +3,8 @@ title: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026?"
 description: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026? Odds: 96.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will there be 2 US aircraft carriers in CENTCOM on December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-19
+status: "settled"
+lastUpdated: 2026-12-20
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 96.5

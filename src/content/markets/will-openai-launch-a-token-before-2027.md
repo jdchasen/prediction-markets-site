@@ -3,8 +3,8 @@ title: "Will OpenAI launch a token before 2027?"
 description: "Will OpenAI launch a token before 2027? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI launch a token before 2027?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-19
+status: "settled"
+lastUpdated: 2026-12-20
 expiryDate: 2027-01-01
 tags: ["ai", "crypto", "polymarket"]
 polymarketYes: 0.8

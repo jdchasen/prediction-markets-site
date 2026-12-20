@@ -4,7 +4,7 @@ description: "Will Russia capture Mala Tokmachka by December 31, 2026? Odds: 5.0
 marketQuestion: "Will Russia capture Mala Tokmachka by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 5.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-mala-tokmachka-
 
 ### What are the current odds for "Will Russia capture Mala Tokmachka by December 31, 2026?"?
 
-As of December 19, 2026, Polymarket prices YES at 5.0%.
+As of December 20, 2026, Polymarket prices YES at 5.0%.
 
 ### Where can I trade on this prediction market?
 

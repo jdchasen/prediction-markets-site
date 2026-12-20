@@ -4,12 +4,12 @@ description: "Will Hassan Rouhani be head of state in Iran end of 2026? Odds: 0.
 marketQuestion: "Will Hassan Rouhani be head of state in Iran end of 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 100.0
-polymarketVolume: 997281
+polymarketVolume: 995937
 polymarketUrl: "https://polymarket.com/event/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-hassan-rouhani-be-head-of-stat
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.1% | 100.0% | $997K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.1% | 100.0% | $996K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-hassan-rouhani-be-head-of-stat
 
 ### What are the current odds for "Will Hassan Rouhani be head of state in Iran end of 2026?"?
 
-As of December 19, 2026, Polymarket prices YES at 0.1%.
+As of December 20, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

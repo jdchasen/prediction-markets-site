@@ -1,14 +1,14 @@
 ---
 title: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"
-description: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election? Odds: 0.2% YES on Polymarket. See live prices and trad..."
+description: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election? Odds: 0.1% YES on Polymarket. See live prices and trad..."
 marketQuestion: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 0.2
-polymarketNo: 99.8
+polymarketYes: 0.1
+polymarketNo: 99.9
 polymarketVolume: 9889
 polymarketUrl: "https://polymarket.com/event/will-christine-lagarde-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-christine-lagarde-win-the-most
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.2% | 99.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.1% | 99.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-christine-lagarde-win-the-most
 
 ### What are the current odds for "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"?
 
-As of December 19, 2026, Polymarket prices YES at 0.2%.
+As of December 20, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 
