@@ -3,7 +3,7 @@ title: "Next US-Iran senior diplomatic meeting by March 31, 2027?"
 description: "Next US-Iran senior diplomatic meeting by March 31, 2027? Odds: 40.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Next US-Iran senior diplomatic meeting by March 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Pete Hegseth win the 2028 Republican presidential nomination?"
 description: "Will Pete Hegseth win the 2028 Republican presidential nomination? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Pete Hegseth win the 2028 Republican presidential nomination?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2028-11-08
 tags: ["ethereum", "politics", "polymarket"]

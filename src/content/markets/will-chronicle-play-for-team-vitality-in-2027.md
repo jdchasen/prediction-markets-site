@@ -3,7 +3,7 @@ title: "Will Chronicle play for Team Vitality in 2027?"
 description: "Will Chronicle play for Team Vitality in 2027? Odds: 99.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Chronicle play for Team Vitality in 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

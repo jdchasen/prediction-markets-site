@@ -9,7 +9,7 @@ expiryDate: 2028-11-08
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 0.9
 polymarketNo: 99.2
-polymarketVolume: 9975990
+polymarketVolume: 9977738
 polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-republican-presidential-nomination"
 ---
 
@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-donald-trump-jr-win-the-2028-r
 
 ## Related Markets
 
-- [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
+- [Will Dejan Šoškić be the next Prime Minister of Serbia?](/odds/will-dejan-oki-be-the-next-prime-minister-of-serbia) — 61% YES
 - [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
 
 ## Frequently Asked Questions

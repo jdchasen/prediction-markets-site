@@ -1,14 +1,14 @@
 ---
 title: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
-description: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027? Odds: 1.9% YES on Polymarket. See live prices and trade t..."
+description: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027? Odds: 1.8% YES on Polymarket. See live prices and trade t..."
 marketQuestion: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
 category: "finance"
 status: "active"
 lastUpdated: 2026-12-21
 expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]
-polymarketYes: 1.9
-polymarketNo: 98.1
+polymarketYes: 1.8
+polymarketNo: 98.2
 polymarketVolume: 9903
 polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31-2027-20260626185933226"
 ---
@@ -17,17 +17,17 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.9% | 98.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Gold (XAUUSD) hit (LOW) $3,200 in December?](/odds/will-gold-xauusd-hit-low-3200-in-december) — 2% YES
+- [Tesla and SpaceX merger officially announced by December 31?](/odds/tesla-and-spacex-merger-officially-announced-by-december-31) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"?
 
-As of December 21, 2026, Polymarket prices YES at 1.9%.
+As of December 21, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

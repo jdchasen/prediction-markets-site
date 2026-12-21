@@ -3,7 +3,7 @@ title: "Will Gold (XAUUSD) hit (LOW) $3,200 in December?"
 description: "Will Gold (XAUUSD) hit (LOW) $3,200 in December? Odds: 2.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Gold (XAUUSD) hit (LOW) $3,200 in December?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]

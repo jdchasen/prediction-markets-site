@@ -1,15 +1,15 @@
 ---
 title: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"
-description: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season? Odds: 55.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season? Odds: 93.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-21
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
-polymarketYes: 55.5
-polymarketNo: 44.5
-polymarketVolume: 9950
+polymarketYes: 93.0
+polymarketNo: 7.0
+polymarketVolume: 9995
 polymarketUrl: "https://polymarket.com/event/brock-bowers-899pt5-receiving-yards-2026-27"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/brock-bowers-899pt5-receiving-yards
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 55.5% | 44.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 93.0% | 7.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Justin Herbert win the 2026 NFL MVP?](/odds/will-justin-herbert-win-the-2026-nfl-mvp) — 0% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 22% YES
 - [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
-- [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of December 21, 2026, Polymarket prices YES at 55.5%.
+As of December 21, 2026, Polymarket prices YES at 93.0%.
 
 ### Where can I trade on this prediction market?
 

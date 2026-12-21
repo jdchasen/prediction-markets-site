@@ -3,7 +3,7 @@ title: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
 description: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs? Odds: 20.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2027-04-01
 tags: ["ai", "politics", "polymarket"]

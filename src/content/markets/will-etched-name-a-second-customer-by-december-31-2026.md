@@ -3,7 +3,7 @@ title: "Will Etched name a second customer by December 31, 2026?"
 description: "Will Etched name a second customer by December 31, 2026? Odds: 20.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Etched name a second customer by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

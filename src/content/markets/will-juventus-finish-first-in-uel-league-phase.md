@@ -9,7 +9,7 @@ expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
 polymarketYes: 28.5
 polymarketNo: 71.5
-polymarketVolume: 9881
+polymarketVolume: 9992
 polymarketUrl: "https://polymarket.com/event/will-juventus-finish-first-in-uel-league-phase"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-juventus-finish-first-in-uel-l
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
+- [Will Dejan Šoškić be the next Prime Minister of Serbia?](/odds/will-dejan-oki-be-the-next-prime-minister-of-serbia) — 61% YES
 
 ## Frequently Asked Questions
 

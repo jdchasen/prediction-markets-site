@@ -1,14 +1,14 @@
 ---
 title: "GMGN FDV above $300M one day after launch"
-description: "GMGN FDV above $300M one day after launch Odds: 24.5% YES on Polymarket. See live prices and trade this market."
+description: "GMGN FDV above $300M one day after launch Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "GMGN FDV above $300M one day after launch"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-21
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
-polymarketYes: 24.5
-polymarketNo: 75.5
+polymarketYes: 23.5
+polymarketNo: 76.5
 polymarketVolume: 9946
 polymarketUrl: "https://polymarket.com/event/gmgn-fdv-above-300m-one-day-after-launch"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/gmgn-fdv-above-300m-one-day-after-l
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 24.5% | 75.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 23.5% | 76.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/gmgn-fdv-above-300m-one-day-after-l
 
 ### What are the current odds for "GMGN FDV above $300M one day after launch"?
 
-As of December 21, 2026, Polymarket prices YES at 24.5%.
+As of December 21, 2026, Polymarket prices YES at 23.5%.
 
 ### Where can I trade on this prediction market?
 

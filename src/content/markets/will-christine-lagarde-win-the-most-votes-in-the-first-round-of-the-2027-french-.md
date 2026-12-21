@@ -3,7 +3,7 @@ title: "Will Christine Lagarde win the most votes in the first round of the 2027
 description: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election? Odds: 0.1% YES on Polymarket. See live prices and trad..."
 marketQuestion: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-21
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]
