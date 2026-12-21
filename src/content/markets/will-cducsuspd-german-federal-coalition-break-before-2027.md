@@ -4,7 +4,7 @@ description: "Will CDU/CSU–SPD German federal coalition break before 2027? Odd
 marketQuestion: "Will CDU/CSU–SPD German federal coalition break before 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 expiryDate: 2026-12-31
 tags: ["federal-reserve", "politics", "polymarket"]
 polymarketYes: 1.8
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-cducsuspd-german-federal-coali
 
 ### What are the current odds for "Will CDU/CSU–SPD German federal coalition break before 2027?"?
 
-As of December 20, 2026, Polymarket prices YES at 1.8%.
+As of December 21, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

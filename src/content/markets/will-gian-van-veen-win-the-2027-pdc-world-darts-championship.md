@@ -3,8 +3,8 @@ title: "Will Gian van Veen win the 2027 PDC World Darts Championship?"
 description: "Will Gian van Veen win the 2027 PDC World Darts Championship? Odds: 6.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Gian van Veen win the 2027 PDC World Darts Championship?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-20
+status: "settled"
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-04
 tags: ["politics", "polymarket"]
 polymarketYes: 6.5

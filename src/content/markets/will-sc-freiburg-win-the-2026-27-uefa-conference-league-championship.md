@@ -3,8 +3,8 @@ title: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"
 description: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-20
+status: "settled"
+lastUpdated: 2026-12-21
 expiryDate: 2027-06-16
 tags: ["politics", "polymarket"]
 polymarketYes: 10.5

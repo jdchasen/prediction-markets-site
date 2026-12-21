@@ -1,14 +1,14 @@
 ---
 title: "Will Russia capture Huliaipilske by December 31, 2026?"
-description: "Will Russia capture Huliaipilske by December 31, 2026? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Russia capture Huliaipilske by December 31, 2026? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia capture Huliaipilske by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 11.5
-polymarketNo: 88.5
+polymarketYes: 8.5
+polymarketNo: 91.5
 polymarketVolume: 9927
 polymarketUrl: "https://polymarket.com/event/will-russia-capture-huliaipilske-by-december-31-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-huliaipilske-by
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 11.5% | 88.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 8.5% | 91.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-huliaipilske-by
 
 ### What are the current odds for "Will Russia capture Huliaipilske by December 31, 2026?"?
 
-As of December 20, 2026, Polymarket prices YES at 11.5%.
+As of December 21, 2026, Polymarket prices YES at 8.5%.
 
 ### Where can I trade on this prediction market?
 

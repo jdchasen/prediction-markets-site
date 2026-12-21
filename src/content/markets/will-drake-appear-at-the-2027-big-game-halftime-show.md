@@ -4,7 +4,7 @@ description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 8.5% Y
 marketQuestion: "Will Drake appear at the 2027 Big Game halftime show?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 expiryDate: 2027-02-18
 tags: ["politics", "polymarket"]
 polymarketYes: 8.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-g
 
 ### What are the current odds for "Will Drake appear at the 2027 Big Game halftime show?"?
 
-As of December 20, 2026, Polymarket prices YES at 8.5%.
+As of December 21, 2026, Polymarket prices YES at 8.5%.
 
 ### Where can I trade on this prediction market?
 

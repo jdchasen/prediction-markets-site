@@ -1,14 +1,14 @@
 ---
 title: "Will Glenn Youngkin announce a presidential run before 2027?"
-description: "Will Glenn Youngkin announce a presidential run before 2027? Odds: 3.2% YES on Polymarket. See live prices and trade this market."
+description: "Will Glenn Youngkin announce a presidential run before 2027? Odds: 3.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Glenn Youngkin announce a presidential run before 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 3.2
-polymarketNo: 96.8
+polymarketYes: 3.1
+polymarketNo: 96.9
 polymarketVolume: 9924
 polymarketUrl: "https://polymarket.com/event/will-glenn-youngkin-announce-a-presidential-run-before-2027"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-glenn-youngkin-announce-a-pres
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.2% | 96.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.1% | 96.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-glenn-youngkin-announce-a-pres
 
 ### What are the current odds for "Will Glenn Youngkin announce a presidential run before 2027?"?
 
-As of December 20, 2026, Polymarket prices YES at 3.2%.
+As of December 21, 2026, Polymarket prices YES at 3.1%.
 
 ### Where can I trade on this prediction market?
 

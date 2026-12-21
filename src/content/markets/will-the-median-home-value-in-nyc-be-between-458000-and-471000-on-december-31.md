@@ -1,15 +1,15 @@
 ---
 title: "Will the median home value in NYC be between $458,000 and $471,000 on December 31?"
-description: "Will the median home value in NYC be between $458,000 and $471,000 on December 31? Odds: 5.7% YES on Polymarket. See live prices and trade this market."
+description: "Will the median home value in NYC be between $458,000 and $471,000 on December 31? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the median home value in NYC be between $458,000 and $471,000 on December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]
-polymarketYes: 5.7
-polymarketNo: 94.3
-polymarketVolume: 9880
+polymarketYes: 1.9
+polymarketNo: 98.0
+polymarketVolume: 9910
 polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-nyc-be-between-458000-and-471000-on-december-31-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-nyc-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 5.7% | 94.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.9% | 98.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-nyc-b
 
 ### What are the current odds for "Will the median home value in NYC be between $458,000 and $471,000 on December 31?"?
 
-As of December 20, 2026, Polymarket prices YES at 5.7%.
+As of December 21, 2026, Polymarket prices YES at 1.9%.
 
 ### Where can I trade on this prediction market?
 

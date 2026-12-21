@@ -3,8 +3,8 @@ title: "Will Bitcoin dip to $40,000 in December?"
 description: "Will Bitcoin dip to $40,000 in December? Odds: 25.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Bitcoin dip to $40,000 in December?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-20
+status: "settled"
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 25.0

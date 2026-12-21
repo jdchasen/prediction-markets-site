@@ -3,8 +3,8 @@ title: "Will the 7-day average ship traffic through the Bab el-Mandeb Strait rea
 description: "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 30+ by December 31? Odds: 96.7% YES on Polymarket. See live prices and trade this ..."
 marketQuestion: "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 30+ by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-20
+status: "settled"
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 96.7

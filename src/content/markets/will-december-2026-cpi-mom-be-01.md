@@ -1,15 +1,15 @@
 ---
 title: "Will December 2026 CPI MoM be 0.1%?"
-description: "Will December 2026 CPI MoM be 0.1%? Odds: 6.7% YES on Polymarket. See live prices and trade this market."
+description: "Will December 2026 CPI MoM be 0.1%? Odds: 5.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will December 2026 CPI MoM be 0.1%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 expiryDate: 2027-01-13
 tags: ["economics", "polymarket"]
-polymarketYes: 6.7
-polymarketNo: 93.3
-polymarketVolume: 9739
+polymarketYes: 5.9
+polymarketNo: 94.2
+polymarketVolume: 9745
 polymarketUrl: "https://polymarket.com/event/will-december-2026-cpi-mom-be-0pt1"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-december-2026-cpi-mom-be-0pt1"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 6.7% | 93.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 5.9% | 94.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
 - [Will Canada have the highest unemployment rate since 2016 this year?](/odds/will-canada-have-the-highest-unemployment-rate-since-2016-this-year) — 4% YES
-- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 15% YES
+- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 14% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will December 2026 CPI MoM be 0.1%?"?
 
-As of December 20, 2026, Polymarket prices YES at 6.7%.
+As of December 21, 2026, Polymarket prices YES at 5.9%.
 
 ### Where can I trade on this prediction market?
 
