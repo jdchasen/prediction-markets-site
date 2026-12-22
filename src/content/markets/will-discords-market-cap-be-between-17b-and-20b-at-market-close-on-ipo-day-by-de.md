@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 ## Related Markets
 
 - [Tesla and SpaceX merger officially announced by December 31?](/odds/tesla-and-spacex-merger-officially-announced-by-december-31) — 1% YES
-- [Will S&P 500 (SPX) hit $5,800 (LOW) in December?](/odds/will-sp-500-spx-hit-5800-low-in-december) — 1% YES
+- [Will Anthropic be the largest company by market cap end of January 2027?](/odds/will-anthropic-be-the-largest-company-by-market-cap-end-of-january-2027) — 1% YES
 
 ## Frequently Asked Questions
 

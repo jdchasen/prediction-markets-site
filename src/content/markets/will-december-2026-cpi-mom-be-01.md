@@ -3,7 +3,7 @@ title: "Will December 2026 CPI MoM be 0.1%?"
 description: "Will December 2026 CPI MoM be 0.1%? Odds: 6.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will December 2026 CPI MoM be 0.1%?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-22
 expiryDate: 2027-01-13
 tags: ["economics", "polymarket"]

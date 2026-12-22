@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-3
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
+- [Will Jumper's FDV be greater than $75M one day after launch?](/odds/will-jumpers-fdv-be-greater-than-75m-one-day-after-launch) — 71% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [GMGN FDV above $300M one day after launch](/odds/gmgn-fdv-above-300m-one-day-after-launch) — 24% YES
 
 ## Frequently Asked Questions
 

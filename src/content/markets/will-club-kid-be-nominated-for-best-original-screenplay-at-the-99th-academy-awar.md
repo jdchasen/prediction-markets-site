@@ -21,7 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-club-kid-be-nominated-for-best
 
 ## Related Markets
 
+- [Will Wild Horse Nine win Best Picture at the 99th Academy Awards?](/odds/will-wild-horse-nine-win-best-picture-at-the-99th-academy-awards) — 1% YES
 - [Will "Fjord" be nominated for Best Picture at the 99th Academy Awards?](/odds/will-fjord-be-nominated-for-best-picture-at-the-99th-academy-awards) — 18% YES
+- [Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?](/odds/will-la-bola-negra-win-best-picture-at-the-32nd-critics-choice-awards) — 1% YES
 
 ## Frequently Asked Questions
 

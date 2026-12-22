@@ -1,14 +1,14 @@
 ---
 title: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"
-description: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election? Odds: 0.1% YES on Polymarket. See live prices and trad..."
+description: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election? Odds: 0.2% YES on Polymarket. See live prices and trad..."
 marketQuestion: "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"
 category: "politics"
-status: "settled"
-lastUpdated: 2026-12-21
+status: "active"
+lastUpdated: 2026-12-22
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 0.1
-polymarketNo: 99.9
+polymarketYes: 0.2
+polymarketNo: 99.8
 polymarketVolume: 9889
 polymarketUrl: "https://polymarket.com/event/will-christine-lagarde-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-christine-lagarde-win-the-most
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.1% | 99.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.2% | 99.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Pete Hegseth win the 2028 Republican presidential nomination?](/odds/will-pete-hegseth-win-the-2028-republican-presidential-nomination) — 0% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
+- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Christine Lagarde win the most votes in the first round of the 2027 French presidential election?"?
 
-As of December 21, 2026, Polymarket prices YES at 0.1%.
+As of December 22, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 

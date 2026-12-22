@@ -1,14 +1,14 @@
 ---
 title: "Clavicular sentenced to prison by December 31, 2026?"
-description: "Clavicular sentenced to prison by December 31, 2026? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
+description: "Clavicular sentenced to prison by December 31, 2026? Odds: 3.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Clavicular sentenced to prison by December 31, 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-22
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 2.4
-polymarketNo: 97.7
+polymarketYes: 3.1
+polymarketNo: 96.9
 polymarketVolume: 99928
 polymarketUrl: "https://polymarket.com/event/clavicular-sentenced-to-prison-114-798-627"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/clavicular-sentenced-to-prison-114-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.4% | 97.7% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.1% | 96.9% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Clavicular sentenced to prison by December 31, 2026?"?
 
-As of December 22, 2026, Polymarket prices YES at 2.4%.
+As of December 22, 2026, Polymarket prices YES at 3.1%.
 
 ### Where can I trade on this prediction market?
 

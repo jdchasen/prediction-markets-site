@@ -3,7 +3,7 @@ title: "GMGN FDV above $300M one day after launch"
 description: "GMGN FDV above $300M one day after launch Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "GMGN FDV above $300M one day after launch"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-22
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will the Central Bank of Colombia increase the monetary policy interest 
 description: "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the January meeting? Odds: 27.5% YES on Polymarket. See live prices..."
 marketQuestion: "Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the January meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-22
 expiryDate: 2027-01-29
 tags: ["economics", "interest-rates", "polymarket"]

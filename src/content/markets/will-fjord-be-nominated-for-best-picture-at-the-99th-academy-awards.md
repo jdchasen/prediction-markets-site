@@ -9,7 +9,7 @@ expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
 polymarketYes: 18.0
 polymarketNo: 82.0
-polymarketVolume: 9904
+polymarketVolume: 9969
 polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-picture-at-the-99th-academy-awards"
 ---
 
@@ -21,6 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-pi
 
 ## Related Markets
 
+- [Will Wild Horse Nine win Best Picture at the 99th Academy Awards?](/odds/will-wild-horse-nine-win-best-picture-at-the-99th-academy-awards) — 1% YES
+- [Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?](/odds/will-la-bola-negra-win-best-picture-at-the-32nd-critics-choice-awards) — 1% YES
 - [Will "Club Kid" be nominated for Best Original Screenplay at the 99th Academy Awards?](/odds/will-club-kid-be-nominated-for-best-original-screenplay-at-the-99th-academy-awar) — 70% YES
 
 ## Frequently Asked Questions

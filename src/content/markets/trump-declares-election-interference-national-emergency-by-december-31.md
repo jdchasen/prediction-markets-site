@@ -1,15 +1,15 @@
 ---
 title: "Trump declares election interference national emergency by December 31?"
-description: "Trump declares election interference national emergency by December 31? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
+description: "Trump declares election interference national emergency by December 31? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Trump declares election interference national emergency by December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-22
 expiryDate: 2027-01-01
 tags: ["elections", "politics", "polymarket", "trump"]
-polymarketYes: 0.9
-polymarketNo: 99.1
-polymarketVolume: 993586
+polymarketYes: 1.6
+polymarketNo: 98.5
+polymarketVolume: 997576
 polymarketUrl: "https://polymarket.com/event/trump-declares-election-interference-national-emergency"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/trump-declares-election-interferenc
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.9% | 99.1% | $994K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.6% | 98.5% | $998K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/trump-declares-election-interferenc
 
 ### What are the current odds for "Trump declares election interference national emergency by December 31?"?
 
-As of December 22, 2026, Polymarket prices YES at 0.9%.
+As of December 22, 2026, Polymarket prices YES at 1.6%.
 
 ### Where can I trade on this prediction market?
 

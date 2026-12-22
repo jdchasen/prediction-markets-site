@@ -3,7 +3,7 @@ title: "Will Oracle (ORCL) get a credit rating downgrade before 2028?"
 description: "Will Oracle (ORCL) get a credit rating downgrade before 2028? Odds: 52.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Oracle (ORCL) get a credit rating downgrade before 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-22
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

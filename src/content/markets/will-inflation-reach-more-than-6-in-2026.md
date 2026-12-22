@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-inflation-reach-more-than-6-in
 
 ## Related Markets
 
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 28% YES
-- [Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the January meeting?](/odds/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-) — 28% YES
-- [Will December 2026 CPI MoM be 0.1%?](/odds/will-december-2026-cpi-mom-be-01) — 6% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 20% YES
+- [Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the April meeting?](/odds/will-the-bank-of-israel-make-no-change-to-the-bank-of-israel-interest-rate-at-th) — 70% YES
+- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
 
 ## Frequently Asked Questions
 

@@ -3,7 +3,7 @@ title: "Will Glenn Youngkin announce a presidential run before 2027?"
 description: "Will Glenn Youngkin announce a presidential run before 2027? Odds: 2.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Glenn Youngkin announce a presidential run before 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-22
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

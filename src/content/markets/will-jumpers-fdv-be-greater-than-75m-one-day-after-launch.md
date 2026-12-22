@@ -1,15 +1,15 @@
 ---
 title: "Will Jumper's FDV be greater than $75M one day after launch?"
-description: "Will Jumper's FDV be greater than $75M one day after launch? Odds: 71.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Jumper's FDV be greater than $75M one day after launch? Odds: 70.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jumper's FDV be greater than $75M one day after launch?"
 category: "crypto"
 status: "active"
 lastUpdated: 2026-12-22
 expiryDate: 2028-01-02
 tags: ["crypto", "polymarket"]
-polymarketYes: 71.0
-polymarketNo: 29.0
-polymarketVolume: 9912
+polymarketYes: 70.9
+polymarketNo: 29.1
+polymarketVolume: 9995
 polymarketUrl: "https://polymarket.com/event/jumper-fdv-above-75m-one-day-after-launch"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/jumper-fdv-above-75m-one-day-after-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 71.0% | 29.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 70.9% | 29.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [GMGN FDV above $300M one day after launch](/odds/gmgn-fdv-above-300m-one-day-after-launch) — 24% YES
+- [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Jumper's FDV be greater than $75M one day after launch?"?
 
-As of December 22, 2026, Polymarket prices YES at 71.0%.
+As of December 22, 2026, Polymarket prices YES at 70.9%.
 
 ### Where can I trade on this prediction market?
 

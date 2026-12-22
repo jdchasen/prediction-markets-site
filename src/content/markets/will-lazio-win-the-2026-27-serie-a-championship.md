@@ -3,7 +3,7 @@ title: "Will Lazio win the 2026-27 Serie A Championship?"
 description: "Will Lazio win the 2026-27 Serie A Championship? Odds: 21.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Lazio win the 2026-27 Serie A Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-22
 expiryDate: 2027-05-30
 tags: ["politics", "polymarket"]

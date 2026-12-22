@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 0.9
 polymarketNo: 99.2
-polymarketVolume: 995055
+polymarketVolume: 996667
 polymarketUrl: "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-december-31"
 ---
 
@@ -17,11 +17,11 @@ polymarketUrl: "https://polymarket.com/event/tesla-and-spacex-merger-officially-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.9% | 99.2% | $995K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.2% | $997K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will S&P 500 (SPX) hit $5,800 (LOW) in December?](/odds/will-sp-500-spx-hit-5800-low-in-december) — 1% YES
+- [Will Anthropic be the largest company by market cap end of January 2027?](/odds/will-anthropic-be-the-largest-company-by-market-cap-end-of-january-2027) — 1% YES
 - [Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?](/odds/will-discords-market-cap-be-between-17b-and-20b-at-market-close-on-ipo-day-by-de) — 2% YES
 
 ## Frequently Asked Questions

@@ -1,15 +1,15 @@
 ---
 title: "Will the Seattle Kraken make the 2026-27 NHL Playoffs?"
-description: "Will the Seattle Kraken make the 2026-27 NHL Playoffs? Odds: 22.0% YES on Polymarket. See live prices and trade this market."
+description: "Will the Seattle Kraken make the 2026-27 NHL Playoffs? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Seattle Kraken make the 2026-27 NHL Playoffs?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-22
 expiryDate: 2027-04-16
 tags: ["polymarket", "sports"]
-polymarketYes: 22.0
-polymarketNo: 78.0
-polymarketVolume: 9962
+polymarketYes: 23.5
+polymarketNo: 76.5
+polymarketVolume: 9986
 polymarketUrl: "https://polymarket.com/event/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-seattle-kraken-make-the-20
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 22.0% | 78.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 23.5% | 76.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-seattle-kraken-make-the-20
 
 ### What are the current odds for "Will the Seattle Kraken make the 2026-27 NHL Playoffs?"?
 
-As of December 22, 2026, Polymarket prices YES at 22.0%.
+As of December 22, 2026, Polymarket prices YES at 23.5%.
 
 ### Where can I trade on this prediction market?
 
