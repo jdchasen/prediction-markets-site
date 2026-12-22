@@ -4,7 +4,7 @@ description: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy A
 marketQuestion: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-21
+lastUpdated: 2026-12-22
 expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
 polymarketYes: 18.0
@@ -19,11 +19,15 @@ polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-pi
 |----------|-----|-----|--------|-------|
 | Polymarket | 18.0% | 82.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
+## Related Markets
+
+- [Will "Club Kid" be nominated for Best Original Screenplay at the 99th Academy Awards?](/odds/will-club-kid-be-nominated-for-best-original-screenplay-at-the-99th-academy-awar) — 70% YES
+
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will "Fjord" be nominated for Best Picture at the 99th Academy Awards?"?
 
-As of December 21, 2026, Polymarket prices YES at 18.0%.
+As of December 22, 2026, Polymarket prices YES at 18.0%.
 
 ### Where can I trade on this prediction market?
 

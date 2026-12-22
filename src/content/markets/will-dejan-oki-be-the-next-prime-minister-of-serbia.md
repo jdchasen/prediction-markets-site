@@ -3,8 +3,8 @@ title: "Will Dejan Šoškić be the next Prime Minister of Serbia?"
 description: "Will Dejan Šoškić be the next Prime Minister of Serbia? Odds: 61.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Dejan Šoškić be the next Prime Minister of Serbia?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-21
+status: "settled"
+lastUpdated: 2026-12-22
 expiryDate: 2028-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 61.3

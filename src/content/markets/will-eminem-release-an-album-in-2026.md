@@ -4,7 +4,7 @@ description: "Will Eminem release an album in 2026? Odds: 2.7% YES on Polymarket
 marketQuestion: "Will Eminem release an album in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-21
+lastUpdated: 2026-12-22
 expiryDate: 2027-01-02
 tags: ["politics", "polymarket"]
 polymarketYes: 2.7
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-eminem-release-an-album-in-202
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Dejan Šoškić be the next Prime Minister of Serbia?](/odds/will-dejan-oki-be-the-next-prime-minister-of-serbia) — 61% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Eminem release an album in 2026?"?
 
-As of December 21, 2026, Polymarket prices YES at 2.7%.
+As of December 22, 2026, Polymarket prices YES at 2.7%.
 
 ### Where can I trade on this prediction market?
 

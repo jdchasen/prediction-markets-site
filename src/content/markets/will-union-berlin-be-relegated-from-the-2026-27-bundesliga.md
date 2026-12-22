@@ -3,8 +3,8 @@ title: "Will Union Berlin be relegated from the 2026-27 Bundesliga?"
 description: "Will Union Berlin be relegated from the 2026-27 Bundesliga? Odds: 73.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Union Berlin be relegated from the 2026-27 Bundesliga?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-21
+status: "settled"
+lastUpdated: 2026-12-22
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 73.5

@@ -4,7 +4,7 @@ description: "Will Silver (XAGUSD) hit (HIGH) $54 in December? Odds: 1.4% YES on
 marketQuestion: "Will Silver (XAGUSD) hit (HIGH) $54 in December?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-21
+lastUpdated: 2026-12-22
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 1.4
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-xagusd-reach-54-in-december-20
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Dejan Šoškić be the next Prime Minister of Serbia?](/odds/will-dejan-oki-be-the-next-prime-minister-of-serbia) — 61% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Silver (XAGUSD) hit (HIGH) $54 in December?"?
 
-As of December 21, 2026, Polymarket prices YES at 1.4%.
+As of December 22, 2026, Polymarket prices YES at 1.4%.
 
 ### Where can I trade on this prediction market?
 

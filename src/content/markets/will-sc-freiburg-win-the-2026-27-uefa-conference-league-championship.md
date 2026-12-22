@@ -1,14 +1,14 @@
 ---
 title: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"
-description: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
+description: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship? Odds: 12.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-21
+lastUpdated: 2026-12-22
 expiryDate: 2027-06-16
 tags: ["politics", "polymarket"]
-polymarketYes: 10.5
-polymarketNo: 89.5
+polymarketYes: 12.5
+polymarketNo: 87.5
 polymarketVolume: 9944
 polymarketUrl: "https://polymarket.com/event/will-sc-freiburg-win-the-2026-27-uefa-conference-league"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-sc-freiburg-win-the-2026-27-ue
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 10.5% | 89.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 12.5% | 87.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Dejan Šoškić be the next Prime Minister of Serbia?](/odds/will-dejan-oki-be-the-next-prime-minister-of-serbia) — 61% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will SC Freiburg win the 2026-27 UEFA Conference League Championship?"?
 
-As of December 21, 2026, Polymarket prices YES at 10.5%.
+As of December 22, 2026, Polymarket prices YES at 12.5%.
 
 ### Where can I trade on this prediction market?
 

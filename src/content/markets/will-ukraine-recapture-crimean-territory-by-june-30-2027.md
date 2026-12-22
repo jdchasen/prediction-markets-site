@@ -3,8 +3,8 @@ title: "Will Ukraine recapture Crimean territory by June 30, 2027?"
 description: "Will Ukraine recapture Crimean territory by June 30, 2027? Odds: 7.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ukraine recapture Crimean territory by June 30, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-21
+status: "settled"
+lastUpdated: 2026-12-22
 expiryDate: 2027-07-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 7.5

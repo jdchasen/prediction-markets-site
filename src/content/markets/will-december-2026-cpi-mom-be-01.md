@@ -1,14 +1,14 @@
 ---
 title: "Will December 2026 CPI MoM be 0.1%?"
-description: "Will December 2026 CPI MoM be 0.1%? Odds: 7.1% YES on Polymarket. See live prices and trade this market."
+description: "Will December 2026 CPI MoM be 0.1%? Odds: 6.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will December 2026 CPI MoM be 0.1%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-21
+lastUpdated: 2026-12-22
 expiryDate: 2027-01-13
 tags: ["economics", "polymarket"]
-polymarketYes: 7.1
-polymarketNo: 92.9
+polymarketYes: 6.2
+polymarketNo: 93.8
 polymarketVolume: 9935
 polymarketUrl: "https://polymarket.com/event/will-december-2026-cpi-mom-be-0pt1"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-december-2026-cpi-mom-be-0pt1"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 7.1% | 92.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 6.2% | 93.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 26% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 28% YES
 - [Will inflation reach more than 6% in 2026?](/odds/will-inflation-reach-more-than-6-in-2026) — 0% YES
-- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
+- [Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the January meeting?](/odds/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-) — 28% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will December 2026 CPI MoM be 0.1%?"?
 
-As of December 21, 2026, Polymarket prices YES at 7.1%.
+As of December 22, 2026, Polymarket prices YES at 6.2%.
 
 ### Where can I trade on this prediction market?
 

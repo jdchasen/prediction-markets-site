@@ -1,14 +1,14 @@
 ---
 title: "100kt meteor strike in 2026?"
-description: "100kt meteor strike in 2026? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
+description: "100kt meteor strike in 2026? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "100kt meteor strike in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-21
+lastUpdated: 2026-12-22
 expiryDate: 2027-03-01
 tags: ["politics", "polymarket"]
-polymarketYes: 1.4
-polymarketNo: 98.7
+polymarketYes: 0.4
+polymarketNo: 99.6
 polymarketVolume: 9900
 polymarketUrl: "https://polymarket.com/event/100kt-meteor-strike-in-2026"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/100kt-meteor-strike-in-2026"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.4% | 98.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.4% | 99.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Dejan Šoškić be the next Prime Minister of Serbia?](/odds/will-dejan-oki-be-the-next-prime-minister-of-serbia) — 61% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "100kt meteor strike in 2026?"?
 
-As of December 21, 2026, Polymarket prices YES at 1.4%.
+As of December 22, 2026, Polymarket prices YES at 0.4%.
 
 ### Where can I trade on this prediction market?
 
