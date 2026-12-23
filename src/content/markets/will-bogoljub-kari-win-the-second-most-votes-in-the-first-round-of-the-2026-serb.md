@@ -3,7 +3,7 @@ title: "Will Bogoljub Karić win the second-most votes in the first round of the
 description: "Will Bogoljub Karić win the second-most votes in the first round of the 2026 Serbian presidential election? Odds: 13.0% YES on Polymarket. See live prices an..."
 marketQuestion: "Will Bogoljub Karić win the second-most votes in the first round of the 2026 Serbian presidential election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2026-12-27
 tags: ["elections", "politics", "polymarket"]

@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 ## Related Markets
 
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 19% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 20% YES
 - [Will inflation reach more than 6% in 2026?](/odds/will-inflation-reach-more-than-6-in-2026) — 0% YES
-- [Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the April meeting?](/odds/will-the-bank-of-israel-make-no-change-to-the-bank-of-israel-interest-rate-at-th) — 70% YES
+- [Will China GDP growth in Q4 2026 be between 4.0% and 4.3%?](/odds/will-china-gdp-growth-in-q4-2026-be-between-40-and-43) — 7% YES
 
 ## Frequently Asked Questions
 

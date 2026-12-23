@@ -3,7 +3,7 @@ title: "Will Wild Horse Nine win Best Picture at the 99th Academy Awards?"
 description: "Will Wild Horse Nine win Best Picture at the 99th Academy Awards? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Wild Horse Nine win Best Picture at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]

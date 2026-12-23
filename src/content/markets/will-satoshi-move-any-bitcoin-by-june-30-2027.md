@@ -3,7 +3,7 @@ title: "Will Satoshi move any Bitcoin by June 30, 2027?"
 description: "Will Satoshi move any Bitcoin by June 30, 2027? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Satoshi move any Bitcoin by June 30, 2027?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-07-01
 tags: ["bitcoin", "crypto", "polymarket"]

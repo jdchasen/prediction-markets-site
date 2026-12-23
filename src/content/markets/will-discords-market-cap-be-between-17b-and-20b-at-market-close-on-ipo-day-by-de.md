@@ -19,11 +19,6 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 |----------|-----|-----|--------|-------|
 | Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
-## Related Markets
-
-- [Tesla and SpaceX merger officially announced by December 31?](/odds/tesla-and-spacex-merger-officially-announced-by-december-31) — 1% YES
-- [Will Anthropic be the largest company by market cap end of January 2027?](/odds/will-anthropic-be-the-largest-company-by-market-cap-end-of-january-2027) — 1% YES
-
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"?

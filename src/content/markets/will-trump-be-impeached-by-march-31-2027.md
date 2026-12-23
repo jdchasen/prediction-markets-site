@@ -3,7 +3,7 @@ title: "Will Trump be impeached by March 31, 2027?"
 description: "Will Trump be impeached by March 31, 2027? Odds: 16.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump be impeached by March 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket", "trump"]

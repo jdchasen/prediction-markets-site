@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/brock-bowers-899pt5-receiving-yards
 
 ## Related Markets
 
-- [Will Justin Herbert win the 2026 NFL MVP?](/odds/will-justin-herbert-win-the-2026-nfl-mvp) — 0% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 24% YES
-- [Will Manchester United be in the Premier League relegation zone on December 31, 2026?](/odds/will-manchester-united-be-in-the-premier-league-relegation-zone-on-december-31-2) — 50% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
+- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
 
 ## Frequently Asked Questions
 

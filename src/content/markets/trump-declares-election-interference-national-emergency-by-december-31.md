@@ -3,7 +3,7 @@ title: "Trump declares election interference national emergency by December 31?"
 description: "Trump declares election interference national emergency by December 31? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Trump declares election interference national emergency by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["elections", "politics", "polymarket", "trump"]

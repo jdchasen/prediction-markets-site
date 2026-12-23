@@ -1,15 +1,15 @@
 ---
 title: "Nothing Ever Happens: 2026"
-description: "Nothing Ever Happens: 2026 Odds: 98.5% YES on Polymarket. See live prices and trade this market."
+description: "Nothing Ever Happens: 2026 Odds: 98.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Nothing Ever Happens: 2026"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 98.5
-polymarketNo: 1.6
-polymarketVolume: 992177
+polymarketYes: 98.4
+polymarketNo: 1.7
+polymarketVolume: 992191
 polymarketUrl: "https://polymarket.com/event/nothing-ever-happens-2026"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/nothing-ever-happens-2026"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 98.5% | 1.6% | $992K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 98.4% | 1.7% | $992K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 1% YES
+- [Will Chris Van Hollen win the 2028 US Presidential Election?](/odds/will-chris-van-hollen-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Nothing Ever Happens: 2026"?
 
-As of December 23, 2026, Polymarket prices YES at 98.5%.
+As of December 23, 2026, Polymarket prices YES at 98.4%.
 
 ### Where can I trade on this prediction market?
 

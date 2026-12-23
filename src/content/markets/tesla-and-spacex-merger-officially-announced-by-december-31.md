@@ -3,7 +3,7 @@ title: "Tesla and SpaceX merger officially announced by December 31?"
 description: "Tesla and SpaceX merger officially announced by December 31? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Tesla and SpaceX merger officially announced by December 31?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will the Bank of Israel make no change to the Bank of Israel Interest Ra
 description: "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the April meeting? Odds: 70.5% YES on Polymarket. See live prices and trade thi..."
 marketQuestion: "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the April meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-04-05
 tags: ["economics", "interest-rates", "polymarket"]

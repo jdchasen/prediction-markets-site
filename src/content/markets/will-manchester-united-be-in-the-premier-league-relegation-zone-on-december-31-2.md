@@ -3,7 +3,7 @@ title: "Will Manchester United be in the Premier League relegation zone on Decem
 description: "Will Manchester United be in the Premier League relegation zone on December 31, 2026? Odds: 50.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Manchester United be in the Premier League relegation zone on December 31, 2026?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["polymarket", "sports"]

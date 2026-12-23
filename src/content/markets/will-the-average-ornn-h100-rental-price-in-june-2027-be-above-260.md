@@ -9,7 +9,7 @@ expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 52.5
 polymarketNo: 47.5
-polymarketVolume: 99544
+polymarketVolume: 99549
 polymarketUrl: "https://polymarket.com/event/h100-average-rental-price-in-june-2027-above-2pt60"
 ---
 
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/h100-average-rental-price-in-june-2
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 1% YES
+- [Will Chris Van Hollen win the 2028 US Presidential Election?](/odds/will-chris-van-hollen-win-the-2028-us-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 

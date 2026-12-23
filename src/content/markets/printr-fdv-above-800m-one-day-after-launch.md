@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 ## Related Markets
 
-- [Will Satoshi move any Bitcoin by June 30, 2027?](/odds/will-satoshi-move-any-bitcoin-by-june-30-2027) — 18% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
-- [Will Ethereum dip to $1,100 in December?](/odds/will-ethereum-dip-to-1100-in-december) — 6% YES
+- [Will Fhenix launch a token by December 31, 2026?](/odds/will-fhenix-launch-a-token-by-december-31-2026) — 1% YES
+- [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 

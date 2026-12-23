@@ -3,7 +3,7 @@ title: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th 
 description: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards? Odds: 72.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Silver (XAGUSD) hit (HIGH) $54 in December?"
 description: "Will Silver (XAGUSD) hit (HIGH) $54 in December? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Silver (XAGUSD) hit (HIGH) $54 in December?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

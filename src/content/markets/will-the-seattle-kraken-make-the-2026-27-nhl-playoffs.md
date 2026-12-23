@@ -1,14 +1,14 @@
 ---
 title: "Will the Seattle Kraken make the 2026-27 NHL Playoffs?"
-description: "Will the Seattle Kraken make the 2026-27 NHL Playoffs? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the Seattle Kraken make the 2026-27 NHL Playoffs? Odds: 17.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Seattle Kraken make the 2026-27 NHL Playoffs?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-23
 expiryDate: 2027-04-16
 tags: ["polymarket", "sports"]
-polymarketYes: 23.5
-polymarketNo: 76.5
+polymarketYes: 17.5
+polymarketNo: 82.5
 polymarketVolume: 9986
 polymarketUrl: "https://polymarket.com/event/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-seattle-kraken-make-the-20
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 23.5% | 76.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 17.5% | 82.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Justin Herbert win the 2026 NFL MVP?](/odds/will-justin-herbert-win-the-2026-nfl-mvp) — 0% YES
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 93% YES
-- [Will Manchester United be in the Premier League relegation zone on December 31, 2026?](/odds/will-manchester-united-be-in-the-premier-league-relegation-zone-on-december-31-2) — 50% YES
+- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?](/odds/will-folarin-balogun-monaco-be-the-top-goalscorer-of-the-2026-27-ligue-1-season) — 5% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Seattle Kraken make the 2026-27 NHL Playoffs?"?
 
-As of December 23, 2026, Polymarket prices YES at 23.5%.
+As of December 23, 2026, Polymarket prices YES at 17.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,7 +3,7 @@ title: "Will Gemini Krypton debut at a score of at least 1520 by June 30, 2027?"
 description: "Will Gemini Krypton debut at a score of at least 1520 by June 30, 2027? Odds: 51.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Gemini Krypton debut at a score of at least 1520 by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

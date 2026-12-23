@@ -3,7 +3,7 @@ title: "U.S. anti-cartel operation outside of the U.S. by December 31, 2026?"
 description: "U.S. anti-cartel operation outside of the U.S. by December 31, 2026? Odds: 32.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "U.S. anti-cartel operation outside of the U.S. by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

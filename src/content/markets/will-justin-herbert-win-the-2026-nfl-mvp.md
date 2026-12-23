@@ -3,7 +3,7 @@ title: "Will Justin Herbert win the 2026 NFL MVP?"
 description: "Will Justin Herbert win the 2026 NFL MVP? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Justin Herbert win the 2026 NFL MVP?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-02-15
 tags: ["polymarket", "sports"]

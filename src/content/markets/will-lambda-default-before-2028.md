@@ -3,7 +3,7 @@ title: "Will Lambda default before 2028?"
 description: "Will Lambda default before 2028? Odds: 19.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Lambda default before 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]

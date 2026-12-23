@@ -3,7 +3,7 @@ title: "Will Anthropic be the largest company by market cap end of January 2027?
 description: "Will Anthropic be the largest company by market cap end of January 2027? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Anthropic be the largest company by market cap end of January 2027?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-23
 expiryDate: 2027-02-01
 tags: ["finance", "polymarket"]
