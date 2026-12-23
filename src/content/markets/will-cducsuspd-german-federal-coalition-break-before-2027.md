@@ -1,13 +1,13 @@
 ---
 title: "Will CDU/CSU–SPD German federal coalition break before 2027?"
-description: "Will CDU/CSU–SPD German federal coalition break before 2027? Odds: 1.0% YES on Polymarket. See live prices and trade this market."
+description: "Will CDU/CSU–SPD German federal coalition break before 2027? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will CDU/CSU–SPD German federal coalition break before 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2026-12-31
 tags: ["federal-reserve", "politics", "polymarket"]
-polymarketYes: 1.0
+polymarketYes: 1.1
 polymarketNo: 99.0
 polymarketVolume: 99187
 polymarketUrl: "https://polymarket.com/event/will-cducsuspd-german-federal-coalition-break-before-2027"
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-cducsuspd-german-federal-coali
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.0% | 99.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 99.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 2% YES
+- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will CDU/CSU–SPD German federal coalition break before 2027?"?
 
-As of December 22, 2026, Polymarket prices YES at 1.0%.
+As of December 23, 2026, Polymarket prices YES at 1.1%.
 
 ### Where can I trade on this prediction market?
 

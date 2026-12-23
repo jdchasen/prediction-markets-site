@@ -3,8 +3,8 @@ title: "Will Jumper's FDV be greater than $75M one day after launch?"
 description: "Will Jumper's FDV be greater than $75M one day after launch? Odds: 70.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jumper's FDV be greater than $75M one day after launch?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-22
+status: "settled"
+lastUpdated: 2026-12-23
 expiryDate: 2028-01-02
 tags: ["crypto", "polymarket"]
 polymarketYes: 70.9

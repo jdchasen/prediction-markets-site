@@ -4,7 +4,7 @@ description: "Will Justin Herbert win the 2026 NFL MVP? Odds: 0.1% YES on Polyma
 marketQuestion: "Will Justin Herbert win the 2026 NFL MVP?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-02-15
 tags: ["polymarket", "sports"]
 polymarketYes: 0.1
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-justin-herbert-win-the-2026-nf
 
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 93% YES
 - [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 24% YES
-- [Will Alex Karaban win the 2026-27 NBA Rookie of the Year?](/odds/will-alex-karaban-win-the-2026-27-nba-rookie-of-the-year) — 0% YES
+- [Will Manchester United be in the Premier League relegation zone on December 31, 2026?](/odds/will-manchester-united-be-in-the-premier-league-relegation-zone-on-december-31-2) — 50% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Justin Herbert win the 2026 NFL MVP?"?
 
-As of December 22, 2026, Polymarket prices YES at 0.1%.
+As of December 23, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

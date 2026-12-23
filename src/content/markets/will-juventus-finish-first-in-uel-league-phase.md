@@ -3,8 +3,8 @@ title: "Will Juventus finish first in UEL league phase?"
 description: "Will Juventus finish first in UEL league phase? Odds: 28.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Juventus finish first in UEL league phase?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-22
+status: "settled"
+lastUpdated: 2026-12-23
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
 polymarketYes: 28.5

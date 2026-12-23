@@ -1,15 +1,15 @@
 ---
 title: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards?"
-description: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards? Odds: 70.0% YES on Polymarket. See live prices and trade this market."
+description: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards? Odds: 72.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-03-15
 tags: ["entertainment", "polymarket"]
-polymarketYes: 70.0
-polymarketNo: 30.0
-polymarketVolume: 9927
+polymarketYes: 72.5
+polymarketNo: 27.5
+polymarketVolume: 9950
 polymarketUrl: "https://polymarket.com/event/will-club-kid-be-nominated-for-best-original-screenplay-at-the-99th-academy-awards-20261013180153422"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-club-kid-be-nominated-for-best
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 70.0% | 30.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 72.5% | 27.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-club-kid-be-nominated-for-best
 
 ### What are the current odds for "Will "Club Kid" be nominated for Best Original Screenplay at the 99th Academy Awards?"?
 
-As of December 22, 2026, Polymarket prices YES at 70.0%.
+As of December 23, 2026, Polymarket prices YES at 72.5%.
 
 ### Where can I trade on this prediction market?
 

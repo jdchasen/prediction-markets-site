@@ -4,7 +4,7 @@ description: "Will Anthropic be the largest company by market cap end of January
 marketQuestion: "Will Anthropic be the largest company by market cap end of January 2027?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-02-01
 tags: ["finance", "polymarket"]
 polymarketYes: 0.8
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/will-anthropic-be-the-largest-compa
 
 ### What are the current odds for "Will Anthropic be the largest company by market cap end of January 2027?"?
 
-As of December 22, 2026, Polymarket prices YES at 0.8%.
+As of December 23, 2026, Polymarket prices YES at 0.8%.
 
 ### Where can I trade on this prediction market?
 

@@ -4,7 +4,7 @@ description: "Will Wild Horse Nine win Best Picture at the 99th Academy Awards? 
 marketQuestion: "Will Wild Horse Nine win Best Picture at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]
 polymarketYes: 1.2
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-wild-horse-nine-win-best-pictu
 
 - [Will "Fjord" be nominated for Best Picture at the 99th Academy Awards?](/odds/will-fjord-be-nominated-for-best-picture-at-the-99th-academy-awards) — 18% YES
 - [Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?](/odds/will-la-bola-negra-win-best-picture-at-the-32nd-critics-choice-awards) — 1% YES
-- [Will "Club Kid" be nominated for Best Original Screenplay at the 99th Academy Awards?](/odds/will-club-kid-be-nominated-for-best-original-screenplay-at-the-99th-academy-awar) — 70% YES
+- [Will "Club Kid" be nominated for Best Original Screenplay at the 99th Academy Awards?](/odds/will-club-kid-be-nominated-for-best-original-screenplay-at-the-99th-academy-awar) — 72% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Wild Horse Nine win Best Picture at the 99th Academy Awards?"?
 
-As of December 22, 2026, Polymarket prices YES at 1.2%.
+As of December 23, 2026, Polymarket prices YES at 1.2%.
 
 ### Where can I trade on this prediction market?
 

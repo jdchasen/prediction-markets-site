@@ -3,8 +3,8 @@ title: "P vs NP solved by December 31, 2027?"
 description: "P vs NP solved by December 31, 2027? Odds: 43.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "P vs NP solved by December 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-22
+status: "settled"
+lastUpdated: 2026-12-23
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 43.5

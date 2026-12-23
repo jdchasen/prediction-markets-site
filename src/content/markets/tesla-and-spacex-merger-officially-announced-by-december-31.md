@@ -4,12 +4,12 @@ description: "Tesla and SpaceX merger officially announced by December 31? Odds:
 marketQuestion: "Tesla and SpaceX merger officially announced by December 31?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 0.9
 polymarketNo: 99.2
-polymarketVolume: 996667
+polymarketVolume: 998181
 polymarketUrl: "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-december-31"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/tesla-and-spacex-merger-officially-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.9% | 99.2% | $997K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.2% | $998K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/tesla-and-spacex-merger-officially-
 
 ### What are the current odds for "Tesla and SpaceX merger officially announced by December 31?"?
 
-As of December 22, 2026, Polymarket prices YES at 0.9%.
+As of December 23, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

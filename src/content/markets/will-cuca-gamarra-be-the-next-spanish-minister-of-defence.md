@@ -1,14 +1,14 @@
 ---
 title: "Will Cuca Gamarra be the next Spanish Minister of Defence?"
-description: "Will Cuca Gamarra be the next Spanish Minister of Defence? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Cuca Gamarra be the next Spanish Minister of Defence? Odds: 12.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Cuca Gamarra be the next Spanish Minister of Defence?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
-polymarketYes: 10.5
-polymarketNo: 89.5
+polymarketYes: 12.0
+polymarketNo: 88.0
 polymarketVolume: 9973
 polymarketUrl: "https://polymarket.com/event/will-cuca-gamarra-be-the-next-spanish-minister-of-defence"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-cuca-gamarra-be-the-next-spani
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 10.5% | 89.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 12.0% | 88.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 2% YES
+- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Cuca Gamarra be the next Spanish Minister of Defence?"?
 
-As of December 22, 2026, Polymarket prices YES at 10.5%.
+As of December 23, 2026, Polymarket prices YES at 12.0%.
 
 ### Where can I trade on this prediction market?
 

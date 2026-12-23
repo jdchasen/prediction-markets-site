@@ -1,14 +1,14 @@
 ---
 title: "Will Gianni Infantino be the next President of FIFA?"
-description: "Will Gianni Infantino be the next President of FIFA? Odds: 90.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Gianni Infantino be the next President of FIFA? Odds: 89.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Gianni Infantino be the next President of FIFA?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-03-19
 tags: ["politics", "polymarket"]
-polymarketYes: 90.0
-polymarketNo: 10.0
+polymarketYes: 89.0
+polymarketNo: 11.0
 polymarketVolume: 9903
 polymarketUrl: "https://polymarket.com/event/will-gianni-infantino-be-the-next-president-of-fifa-20261015100426413"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-gianni-infantino-be-the-next-p
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 90.0% | 10.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 89.0% | 11.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 2% YES
+- [Trump declares election interference national emergency by December 31?](/odds/trump-declares-election-interference-national-emergency-by-december-31) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Gianni Infantino be the next President of FIFA?"?
 
-As of December 22, 2026, Polymarket prices YES at 90.0%.
+As of December 23, 2026, Polymarket prices YES at 89.0%.
 
 ### Where can I trade on this prediction market?
 

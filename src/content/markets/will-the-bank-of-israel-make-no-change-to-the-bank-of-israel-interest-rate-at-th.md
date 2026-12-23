@@ -4,7 +4,7 @@ description: "Will the Bank of Israel make no change to the Bank of Israel Inter
 marketQuestion: "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the April meeting?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-23
 expiryDate: 2027-04-05
 tags: ["economics", "interest-rates", "polymarket"]
 polymarketYes: 70.5
@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-bank-of-israel-make-no-cha
 
 ## Related Markets
 
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 20% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 19% YES
 - [Will inflation reach more than 6% in 2026?](/odds/will-inflation-reach-more-than-6-in-2026) — 0% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-bank-of-israel-make-no-cha
 
 ### What are the current odds for "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the April meeting?"?
 
-As of December 22, 2026, Polymarket prices YES at 70.5%.
+As of December 23, 2026, Polymarket prices YES at 70.5%.
 
 ### Where can I trade on this prediction market?
 
