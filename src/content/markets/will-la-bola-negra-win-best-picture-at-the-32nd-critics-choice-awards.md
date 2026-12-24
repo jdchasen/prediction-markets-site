@@ -1,14 +1,14 @@
 ---
 title: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?"
-description: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
+description: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 expiryDate: 2027-01-04
 tags: ["entertainment", "polymarket"]
-polymarketYes: 1.1
-polymarketNo: 98.9
+polymarketYes: 0.9
+polymarketNo: 99.1
 polymarketVolume: 9991
 polymarketUrl: "https://polymarket.com/event/will-la-bola-negra-win-best-picture-at-the-32nd-critics-choice-awards"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-la-bola-negra-win-best-picture
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.1% | 98.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -27,7 +27,7 @@ polymarketUrl: "https://polymarket.com/event/will-la-bola-negra-win-best-picture
 
 ### What are the current odds for "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?"?
 
-As of December 23, 2026, Polymarket prices YES at 1.1%.
+As of December 24, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

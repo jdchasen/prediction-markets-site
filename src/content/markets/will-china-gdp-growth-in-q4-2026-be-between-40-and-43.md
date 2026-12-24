@@ -3,8 +3,8 @@ title: "Will China GDP growth in Q4 2026 be between 4.0% and 4.3%?"
 description: "Will China GDP growth in Q4 2026 be between 4.0% and 4.3%? Odds: 7.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will China GDP growth in Q4 2026 be between 4.0% and 4.3%?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-23
+status: "settled"
+lastUpdated: 2026-12-24
 expiryDate: 2027-02-01
 tags: ["economics", "polymarket"]
 polymarketYes: 7.2

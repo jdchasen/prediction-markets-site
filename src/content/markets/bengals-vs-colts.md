@@ -3,8 +3,8 @@ title: "Bengals vs. Colts"
 description: "Bengals vs. Colts Odds: 75.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bengals vs. Colts"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-23
+status: "settled"
+lastUpdated: 2026-12-24
 expiryDate: 2026-12-27
 tags: ["politics", "polymarket"]
 polymarketYes: 75.5

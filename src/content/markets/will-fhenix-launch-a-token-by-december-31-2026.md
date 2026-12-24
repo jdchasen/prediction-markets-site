@@ -3,8 +3,8 @@ title: "Will Fhenix launch a token by December 31, 2026?"
 description: "Will Fhenix launch a token by December 31, 2026? Odds: 0.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Fhenix launch a token by December 31, 2026?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-23
+status: "settled"
+lastUpdated: 2026-12-24
 expiryDate: 2027-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 0.7

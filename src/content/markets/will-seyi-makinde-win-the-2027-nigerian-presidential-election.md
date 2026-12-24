@@ -4,11 +4,11 @@ description: "Will Seyi Makinde win the 2027 Nigerian Presidential Election? Odd
 marketQuestion: "Will Seyi Makinde win the 2027 Nigerian Presidential Election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 expiryDate: 2027-01-16
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.1
-polymarketNo: 99.9
+polymarketNo: 100.0
 polymarketVolume: 9915
 polymarketUrl: "https://polymarket.com/event/will-seyi-makinde-win-the-2027-nigerian-presidential-election-20260602163030952"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-seyi-makinde-win-the-2027-nige
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.1% | 99.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.1% | 100.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Chris Van Hollen win the 2028 US Presidential Election?](/odds/will-chris-van-hollen-win-the-2028-us-presidential-election) — 0% YES
+- [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Seyi Makinde win the 2027 Nigerian Presidential Election?"?
 
-As of December 23, 2026, Polymarket prices YES at 0.1%.
+As of December 24, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards?"
-description: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
+description: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards? Odds: 17.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]
-polymarketYes: 18.0
-polymarketNo: 82.0
+polymarketYes: 17.5
+polymarketNo: 82.5
 polymarketVolume: 9969
 polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-picture-at-the-99th-academy-awards"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-pi
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 18.0% | 82.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 17.5% | 82.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -27,7 +27,7 @@ polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-pi
 
 ### What are the current odds for "Will "Fjord" be nominated for Best Picture at the 99th Academy Awards?"?
 
-As of December 23, 2026, Polymarket prices YES at 18.0%.
+As of December 24, 2026, Polymarket prices YES at 17.5%.
 
 ### Where can I trade on this prediction market?
 

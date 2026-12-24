@@ -1,15 +1,15 @@
 ---
 title: "Will Hyperliquid reach $100 by December 31, 2026?"
-description: "Will Hyperliquid reach $100 by December 31, 2026? Odds: 1.4% YES on Polymarket. See live prices and trade this market."
+description: "Will Hyperliquid reach $100 by December 31, 2026? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Hyperliquid reach $100 by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 1.4
-polymarketNo: 98.7
-polymarketVolume: 995261
+polymarketYes: 1.9
+polymarketNo: 98.1
+polymarketVolume: 996381
 polymarketUrl: "https://polymarket.com/event/will-hyperliquid-reach-100-by-december-31-2026"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-hyperliquid-reach-100-by-decem
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.4% | 98.7% | $995K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.9% | 98.1% | $996K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Chris Van Hollen win the 2028 US Presidential Election?](/odds/will-chris-van-hollen-win-the-2028-us-presidential-election) — 0% YES
+- [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Hyperliquid reach $100 by December 31, 2026?"?
 
-As of December 23, 2026, Polymarket prices YES at 1.4%.
+As of December 24, 2026, Polymarket prices YES at 1.9%.
 
 ### Where can I trade on this prediction market?
 

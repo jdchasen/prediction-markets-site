@@ -3,8 +3,8 @@ title: "Will SoundHound AI announce bankruptcy before 2027?"
 description: "Will SoundHound AI announce bankruptcy before 2027? Odds: 2.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will SoundHound AI announce bankruptcy before 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-23
+status: "settled"
+lastUpdated: 2026-12-24
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 2.7

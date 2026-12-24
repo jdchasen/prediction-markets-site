@@ -3,8 +3,8 @@ title: "Will Cuca Gamarra be the next Spanish Minister of Defence?"
 description: "Will Cuca Gamarra be the next Spanish Minister of Defence? Odds: 12.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Cuca Gamarra be the next Spanish Minister of Defence?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-23
+status: "settled"
+lastUpdated: 2026-12-24
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 12.5

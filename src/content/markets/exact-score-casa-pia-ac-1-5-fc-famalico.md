@@ -4,7 +4,7 @@ description: "Exact Score: Casa Pia AC 1 - 5 FC Famalicão? Odds: 22.9% YES on P
 marketQuestion: "Exact Score: Casa Pia AC 1 - 5 FC Famalicão?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 expiryDate: 2026-12-29
 tags: ["politics", "polymarket"]
 polymarketYes: 22.9
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/por-cas-fam-2026-12-29-exact-score-
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
-- [Will Chris Van Hollen win the 2028 US Presidential Election?](/odds/will-chris-van-hollen-win-the-2028-us-presidential-election) — 0% YES
+- [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Exact Score: Casa Pia AC 1 - 5 FC Famalicão?"?
 
-As of December 23, 2026, Polymarket prices YES at 22.9%.
+As of December 24, 2026, Polymarket prices YES at 22.9%.
 
 ### Where can I trade on this prediction market?
 

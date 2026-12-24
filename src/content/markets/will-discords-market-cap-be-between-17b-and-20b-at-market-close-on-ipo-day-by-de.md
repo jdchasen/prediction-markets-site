@@ -4,7 +4,7 @@ description: "Will Discord’s market cap be between $17B and $20B at market clo
 marketQuestion: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 1.8
@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 
 ### What are the current odds for "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"?
 
-As of December 23, 2026, Polymarket prices YES at 1.8%.
+As of December 24, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

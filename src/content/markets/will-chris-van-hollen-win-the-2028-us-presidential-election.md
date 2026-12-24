@@ -3,8 +3,8 @@ title: "Will Chris Van Hollen win the 2028 US Presidential Election?"
 description: "Will Chris Van Hollen win the 2028 US Presidential Election? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Chris Van Hollen win the 2028 US Presidential Election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-23
+status: "settled"
+lastUpdated: 2026-12-24
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.4
