@@ -9,7 +9,7 @@ expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 8.0
 polymarketNo: 92.0
-polymarketVolume: 99580
+polymarketVolume: 99589
 polymarketUrl: "https://polymarket.com/event/will-russia-capture-orikhiv-by-march-31-2027"
 ---
 
@@ -22,7 +22,7 @@ polymarketUrl: "https://polymarket.com/event/will-russia-capture-orikhiv-by-marc
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 3% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 - [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
 
 ## Frequently Asked Questions

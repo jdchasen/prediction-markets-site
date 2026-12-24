@@ -3,7 +3,7 @@ title: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?"
 description: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will La Bola Negra win Best Picture at the 32nd Critics Choice Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2027-01-04
 tags: ["entertainment", "polymarket"]

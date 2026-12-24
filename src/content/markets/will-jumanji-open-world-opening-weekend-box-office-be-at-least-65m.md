@@ -3,7 +3,7 @@ title: "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?
 description: "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m? Odds: 33.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2026-12-27
 tags: ["politics", "polymarket"]

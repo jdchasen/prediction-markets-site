@@ -3,7 +3,7 @@ title: "Will Gianni Infantino be the next President of FIFA?"
 description: "Will Gianni Infantino be the next President of FIFA? Odds: 86.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Gianni Infantino be the next President of FIFA?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2027-03-19
 tags: ["politics", "polymarket"]

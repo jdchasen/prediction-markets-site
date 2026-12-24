@@ -3,7 +3,7 @@ title: "Will Real Sociedad win the 2026-27 UEFA Europa League Championship?"
 description: "Will Real Sociedad win the 2026-27 UEFA Europa League Championship? Odds: 2.3% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Real Sociedad win the 2026-27 UEFA Europa League Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2027-06-19
 tags: ["politics", "polymarket"]

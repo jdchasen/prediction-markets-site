@@ -3,7 +3,7 @@ title: "Will Hyperliquid reach $100 by December 31, 2026?"
 description: "Will Hyperliquid reach $100 by December 31, 2026? Odds: 1.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Hyperliquid reach $100 by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

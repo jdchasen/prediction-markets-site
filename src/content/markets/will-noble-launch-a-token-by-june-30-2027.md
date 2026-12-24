@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-3
 
 ## Related Markets
 
-- [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
-- [Will Ethereum reach $2,200 in December?](/odds/will-ethereum-reach-2200-in-december) — 1% YES
+- [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Will StripChain launch a token by December 31, 2026?](/odds/will-stripchain-launch-a-token-by-december-31-2026) — 10% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 
 ## Frequently Asked Questions

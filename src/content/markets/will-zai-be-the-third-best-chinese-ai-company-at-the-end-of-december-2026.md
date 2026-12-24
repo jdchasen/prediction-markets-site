@@ -3,7 +3,7 @@ title: "Will Z.ai be the third-best Chinese AI company at the end of December 20
 description: "Will Z.ai be the third-best Chinese AI company at the end of December 2026? Odds: 62.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Z.ai be the third-best Chinese AI company at the end of December 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

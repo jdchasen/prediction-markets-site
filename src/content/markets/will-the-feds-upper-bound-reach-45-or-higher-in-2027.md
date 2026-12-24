@@ -3,7 +3,7 @@ title: "Will the Fed's upper bound reach 4.5% or higher in 2027?"
 description: "Will the Fed's upper bound reach 4.5% or higher in 2027? Odds: 90.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Fed's upper bound reach 4.5% or higher in 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2028-01-01
 tags: ["federal-reserve", "politics", "polymarket"]

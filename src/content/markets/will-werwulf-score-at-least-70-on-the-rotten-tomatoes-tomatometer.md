@@ -3,7 +3,7 @@ title: "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer?"
 description: "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer? Odds: 94.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2026-12-28
 tags: ["politics", "polymarket"]

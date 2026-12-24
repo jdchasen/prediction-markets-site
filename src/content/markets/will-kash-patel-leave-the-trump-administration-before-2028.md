@@ -3,7 +3,7 @@ title: "Will Kash Patel leave the Trump administration before 2028?"
 description: "Will Kash Patel leave the Trump administration before 2028? Odds: 39.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Kash Patel leave the Trump administration before 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-24
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket", "trump"]

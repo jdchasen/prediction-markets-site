@@ -1,15 +1,15 @@
 ---
 title: "Will Ethereum hit $3k by December 31, 2027?"
-description: "Will Ethereum hit $3k by December 31, 2027? Odds: 32.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Ethereum hit $3k by December 31, 2027? Odds: 31.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ethereum hit $3k by December 31, 2027?"
 category: "crypto"
-status: "settled"
-lastUpdated: 2026-12-21
+status: "active"
+lastUpdated: 2026-12-24
 expiryDate: 2028-01-01
 tags: ["crypto", "ethereum", "polymarket"]
-polymarketYes: 32.0
-polymarketNo: 68.0
-polymarketVolume: 9871
+polymarketYes: 31.5
+polymarketNo: 68.5
+polymarketVolume: 9879
 polymarketUrl: "https://polymarket.com/event/will-ethereum-hit-3k-by-december-31-2027"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-hit-3k-by-december-31
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 32.0% | 68.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 31.5% | 68.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 11% YES
+- [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Will StripChain launch a token by December 31, 2026?](/odds/will-stripchain-launch-a-token-by-december-31-2026) — 10% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
-- [GMGN FDV above $300M one day after launch](/odds/gmgn-fdv-above-300m-one-day-after-launch) — 24% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ethereum hit $3k by December 31, 2027?"?
 
-As of December 21, 2026, Polymarket prices YES at 32.0%.
+As of December 24, 2026, Polymarket prices YES at 31.5%.
 
 ### Where can I trade on this prediction market?
 
