@@ -1,14 +1,14 @@
 ---
 title: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?"
-description: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards? Odds: 59.2% YES on Polymarket. See live prices and trade this market."
+description: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards? Odds: 59.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-03
 tags: ["politics", "polymarket"]
-polymarketYes: 59.2
-polymarketNo: 40.8
+polymarketYes: 59.1
+polymarketNo: 40.9
 polymarketVolume: 9934
 polymarketUrl: "https://polymarket.com/event/will-meccha-chameleon-win-defies-description-steam-awards-20270102"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-meccha-chameleon-win-defies-de
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 59.2% | 40.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 59.1% | 40.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-meccha-chameleon-win-defies-de
 
 ### What are the current odds for "Will "MECCHA CHAMELEON" win Defies Description at the 2026 Steam Awards?"?
 
-As of December 24, 2026, Polymarket prices YES at 59.2%.
+As of December 25, 2026, Polymarket prices YES at 59.1%.
 
 ### Where can I trade on this prediction market?
 

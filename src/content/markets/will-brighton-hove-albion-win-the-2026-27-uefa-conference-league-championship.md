@@ -1,14 +1,14 @@
 ---
 title: "Will Brighton & Hove Albion win the 2026-27 UEFA Conference League Championship?"
-description: "Will Brighton & Hove Albion win the 2026-27 UEFA Conference League Championship? Odds: 33.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Brighton & Hove Albion win the 2026-27 UEFA Conference League Championship? Odds: 30.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Brighton & Hove Albion win the 2026-27 UEFA Conference League Championship?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-06-16
 tags: ["politics", "polymarket"]
-polymarketYes: 33.0
-polymarketNo: 67.0
+polymarketYes: 30.5
+polymarketNo: 69.5
 polymarketVolume: 9909
 polymarketUrl: "https://polymarket.com/event/will-brighton-hove-albion-win-the-2026-27-uefa-conference-league"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-brighton-hove-albion-win-the-2
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 33.0% | 67.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 30.5% | 69.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-brighton-hove-albion-win-the-2
 
 ### What are the current odds for "Will Brighton & Hove Albion win the 2026-27 UEFA Conference League Championship?"?
 
-As of December 24, 2026, Polymarket prices YES at 33.0%.
+As of December 25, 2026, Polymarket prices YES at 30.5%.
 
 ### Where can I trade on this prediction market?
 

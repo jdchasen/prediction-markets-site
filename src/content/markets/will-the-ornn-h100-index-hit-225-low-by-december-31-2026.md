@@ -1,14 +1,14 @@
 ---
 title: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?"
-description: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026? Odds: 9.7% YES on Polymarket. See live prices and trade this market."
+description: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026? Odds: 9.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 9.7
-polymarketNo: 90.3
+polymarketYes: 9.6
+polymarketNo: 90.4
 polymarketVolume: 9891
 polymarketUrl: "https://polymarket.com/event/will-the-ornn-h100-index-hit-2pt25-low-by-december-31-2026-20260709170850330"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-ornn-h100-index-hit-2pt25-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 9.7% | 90.3% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 9.6% | 90.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-ornn-h100-index-hit-2pt25-
 
 ### What are the current odds for "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?"?
 
-As of December 24, 2026, Polymarket prices YES at 9.7%.
+As of December 25, 2026, Polymarket prices YES at 9.6%.
 
 ### Where can I trade on this prediction market?
 

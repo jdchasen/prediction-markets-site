@@ -1,14 +1,14 @@
 ---
 title: "AI lab announces Collatz conjecture solution in 2026?"
-description: "AI lab announces Collatz conjecture solution in 2026? Odds: 2.8% YES on Polymarket. See live prices and trade this market."
+description: "AI lab announces Collatz conjecture solution in 2026? Odds: 2.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "AI lab announces Collatz conjecture solution in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 2.8
-polymarketNo: 97.2
+polymarketYes: 2.6
+polymarketNo: 97.4
 polymarketVolume: 99669
 polymarketUrl: "https://polymarket.com/event/will-ai-solve-the-collatz-conjecture-in-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-ai-solve-the-collatz-conjectur
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.8% | 97.2% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.6% | 97.4% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-ai-solve-the-collatz-conjectur
 
 ### What are the current odds for "AI lab announces Collatz conjecture solution in 2026?"?
 
-As of December 24, 2026, Polymarket prices YES at 2.8%.
+As of December 25, 2026, Polymarket prices YES at 2.6%.
 
 ### Where can I trade on this prediction market?
 

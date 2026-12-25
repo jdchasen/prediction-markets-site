@@ -4,12 +4,12 @@ description: "Will NVIDIA announce bankruptcy by December 31, 2028? Odds: 6.5% Y
 marketQuestion: "Will NVIDIA announce bankruptcy by December 31, 2028?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2029-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 6.5
 polymarketNo: 93.5
-polymarketVolume: 99564
+polymarketVolume: 99594
 polymarketUrl: "https://polymarket.com/event/will-nvidia-announce-bankruptcy-by-december-31-2028"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-nvidia-announce-bankruptcy-by-
 
 ### What are the current odds for "Will NVIDIA announce bankruptcy by December 31, 2028?"?
 
-As of December 24, 2026, Polymarket prices YES at 6.5%.
+As of December 25, 2026, Polymarket prices YES at 6.5%.
 
 ### Where can I trade on this prediction market?
 

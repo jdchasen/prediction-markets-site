@@ -4,12 +4,12 @@ description: "Will Carnell Tate win the 2026 NFL Offensive Rookie of the Year aw
 marketQuestion: "Will Carnell Tate win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-02-11
 tags: ["polymarket", "sports"]
 polymarketYes: 69.5
 polymarketNo: 30.5
-polymarketVolume: 9949
+polymarketVolume: 9954
 polymarketUrl: "https://polymarket.com/event/will-carnell-tate-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005217966"
 ---
 
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-carnell-tate-win-the-2026-nfl-
 
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 93% YES
 - [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
-- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 34% YES
+- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 36% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Carnell Tate win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?"?
 
-As of December 24, 2026, Polymarket prices YES at 69.5%.
+As of December 25, 2026, Polymarket prices YES at 69.5%.
 
 ### Where can I trade on this prediction market?
 

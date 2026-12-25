@@ -3,8 +3,8 @@ title: "Will there be no next Meta Muse Spark model release by December 31, 2026
 description: "Will there be no next Meta Muse Spark model release by December 31, 2026? Odds: 71.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will there be no next Meta Muse Spark model release by December 31, 2026?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-24
+status: "settled"
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 71.5

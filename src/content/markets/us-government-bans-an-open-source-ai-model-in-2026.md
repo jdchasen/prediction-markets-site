@@ -1,14 +1,14 @@
 ---
 title: "US government bans an open source AI model in 2026?"
-description: "US government bans an open source AI model in 2026? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
+description: "US government bans an open source AI model in 2026? Odds: 1.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "US government bans an open source AI model in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 1.5
-polymarketNo: 98.6
+polymarketYes: 1.2
+polymarketNo: 98.8
 polymarketVolume: 9892
 polymarketUrl: "https://polymarket.com/event/us-government-bans-an-open-source-ai-model-in-2026-20260703221501747"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/us-government-bans-an-open-source-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.5% | 98.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.2% | 98.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/us-government-bans-an-open-source-a
 
 ### What are the current odds for "US government bans an open source AI model in 2026?"?
 
-As of December 24, 2026, Polymarket prices YES at 1.5%.
+As of December 25, 2026, Polymarket prices YES at 1.2%.
 
 ### Where can I trade on this prediction market?
 

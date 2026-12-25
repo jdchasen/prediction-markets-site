@@ -4,12 +4,12 @@ description: "Will the average Ornn H200 rental price in December 2026 be above 
 marketQuestion: "Will the average Ornn H200 rental price in December 2026 be above $6.00?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.8
 polymarketNo: 99.2
-polymarketVolume: 998050
+polymarketVolume: 998128
 polymarketUrl: "https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt00"
 ---
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/h200-average-rental-price-in-decemb
 
 ### What are the current odds for "Will the average Ornn H200 rental price in December 2026 be above $6.00?"?
 
-As of December 24, 2026, Polymarket prices YES at 0.8%.
+As of December 25, 2026, Polymarket prices YES at 0.8%.
 
 ### Where can I trade on this prediction market?
 

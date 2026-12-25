@@ -3,8 +3,8 @@ title: "Will StripChain launch a token by December 31, 2026?"
 description: "Will StripChain launch a token by December 31, 2026? Odds: 10.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will StripChain launch a token by December 31, 2026?"
 category: "crypto"
-status: "active"
-lastUpdated: 2026-12-24
+status: "settled"
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["ai", "crypto", "polymarket"]
 polymarketYes: 10.5

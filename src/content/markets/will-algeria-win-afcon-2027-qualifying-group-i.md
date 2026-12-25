@@ -4,7 +4,7 @@ description: "Will Algeria win AFCON 2027 qualifying Group I? Odds: 65.5% YES on
 marketQuestion: "Will Algeria win AFCON 2027 qualifying Group I?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-03-31
 tags: ["politics", "polymarket"]
 polymarketYes: 65.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-algeria-win-afcon-2027-qualify
 
 ### What are the current odds for "Will Algeria win AFCON 2027 qualifying Group I?"?
 
-As of December 24, 2026, Polymarket prices YES at 65.5%.
+As of December 25, 2026, Polymarket prices YES at 65.5%.
 
 ### Where can I trade on this prediction market?
 

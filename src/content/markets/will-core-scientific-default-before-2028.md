@@ -4,7 +4,7 @@ description: "Will Core Scientific default before 2028? Odds: 14.5% YES on Polym
 marketQuestion: "Will Core Scientific default before 2028?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]
 polymarketYes: 14.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-core-scientific-default-before
 
 ### What are the current odds for "Will Core Scientific default before 2028?"?
 
-As of December 24, 2026, Polymarket prices YES at 14.5%.
+As of December 25, 2026, Polymarket prices YES at 14.5%.
 
 ### Where can I trade on this prediction market?
 

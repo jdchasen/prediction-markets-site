@@ -4,7 +4,7 @@ description: "Will Donald Trump visit Pakistan in 2026? Odds: 0.5% YES on Polyma
 marketQuestion: "Will Donald Trump visit Pakistan in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 0.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-donald-trump-visit-pakistan-in
 
 ### What are the current odds for "Will Donald Trump visit Pakistan in 2026?"?
 
-As of December 24, 2026, Polymarket prices YES at 0.5%.
+As of December 25, 2026, Polymarket prices YES at 0.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards?"
-description: "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards? Odds: 27.2% YES on Polymarket. See live prices and trade this market."
+description: "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards? Odds: 22.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-25
 expiryDate: 2027-01-03
 tags: ["politics", "polymarket"]
-polymarketYes: 27.2
-polymarketNo: 72.8
+polymarketYes: 22.4
+polymarketNo: 77.6
 polymarketVolume: 9935
 polymarketUrl: "https://polymarket.com/event/will-elden-ring-win-hall-of-fame-steam-awards-20270102"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-elden-ring-win-hall-of-fame-st
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 27.2% | 72.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 22.4% | 77.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-elden-ring-win-hall-of-fame-st
 
 ### What are the current odds for "Will "ELDEN RING" win Hall of Fame at the 2026 Steam Awards?"?
 
-As of December 24, 2026, Polymarket prices YES at 27.2%.
+As of December 25, 2026, Polymarket prices YES at 22.4%.
 
 ### Where can I trade on this prediction market?
 
