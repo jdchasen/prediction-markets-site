@@ -3,7 +3,7 @@ title: "Will Riyadh airport be closed by January 31, 2027?"
 description: "Will Riyadh airport be closed by January 31, 2027? Odds: 17.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Riyadh airport be closed by January 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-25
 expiryDate: 2027-02-01
 tags: ["ai", "politics", "polymarket"]

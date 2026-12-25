@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 93% YES
 - [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
-- [Will Carnell Tate win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?](/odds/will-carnell-tate-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-20) — 70% YES
+- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 37% YES
 
 ## Frequently Asked Questions
 

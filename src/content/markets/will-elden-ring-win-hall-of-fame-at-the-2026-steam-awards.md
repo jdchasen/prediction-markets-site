@@ -8,8 +8,8 @@ lastUpdated: 2026-12-25
 expiryDate: 2027-01-03
 tags: ["politics", "polymarket"]
 polymarketYes: 22.4
-polymarketNo: 77.6
-polymarketVolume: 9935
+polymarketNo: 77.5
+polymarketVolume: 9946
 polymarketUrl: "https://polymarket.com/event/will-elden-ring-win-hall-of-fame-steam-awards-20270102"
 ---
 
@@ -17,12 +17,12 @@ polymarketUrl: "https://polymarket.com/event/will-elden-ring-win-hall-of-fame-st
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 22.4% | 77.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 22.4% | 77.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
+- [Will John McEntee win the 2028 US Presidential Election?](/odds/will-john-mcentee-win-the-2028-us-presidential-election) — 4% YES
 - [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
 
 ## Frequently Asked Questions

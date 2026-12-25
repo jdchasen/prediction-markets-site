@@ -3,7 +3,7 @@ title: "Will no Fed rate cuts happen in 2027?"
 description: "Will no Fed rate cuts happen in 2027? Odds: 47.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will no Fed rate cuts happen in 2027?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-25
 expiryDate: 2028-01-01
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]

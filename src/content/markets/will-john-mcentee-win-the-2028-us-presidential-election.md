@@ -1,15 +1,15 @@
 ---
 title: "Will John McEntee win the 2028 US Presidential Election?"
-description: "Will John McEntee win the 2028 US Presidential Election? Odds: 4.2% YES on Polymarket. See live prices and trade this market."
+description: "Will John McEntee win the 2028 US Presidential Election? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will John McEntee win the 2028 US Presidential Election?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-25
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 4.2
-polymarketNo: 95.8
-polymarketVolume: 993982
+polymarketYes: 4.0
+polymarketNo: 96.0
+polymarketVolume: 999911
 polymarketUrl: "https://polymarket.com/event/will-john-mcentee-win-the-2028-us-presidential-election"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-john-mcentee-win-the-2028-us-p
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 4.2% | 95.8% | $994K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 4.0% | 96.0% | $1000K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 - [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will John McEntee win the 2028 US Presidential Election?"?
 
-As of December 25, 2026, Polymarket prices YES at 4.2%.
+As of December 25, 2026, Polymarket prices YES at 4.0%.
 
 ### Where can I trade on this prediction market?
 

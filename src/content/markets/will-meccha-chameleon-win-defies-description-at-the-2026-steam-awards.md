@@ -3,7 +3,7 @@ title: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Award
 description: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards? Odds: 59.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-25
 expiryDate: 2027-01-03
 tags: ["politics", "polymarket"]
