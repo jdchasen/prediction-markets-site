@@ -3,7 +3,7 @@ title: "Will Mohammad-Bagher Ghalibaf be head of state in Iran end of 2026?"
 description: "Will Mohammad-Bagher Ghalibaf be head of state in Iran end of 2026? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mohammad-Bagher Ghalibaf be head of state in Iran end of 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

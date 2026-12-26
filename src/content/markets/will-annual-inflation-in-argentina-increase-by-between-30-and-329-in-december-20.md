@@ -3,7 +3,7 @@ title: "Will annual inflation in Argentina increase by between 30% and 32.9% in 
 description: "Will annual inflation in Argentina increase by between 30% and 32.9% in December 2026? Odds: 85.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will annual inflation in Argentina increase by between 30% and 32.9% in December 2026?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2027-01-14
 tags: ["economics", "polymarket", "sports"]

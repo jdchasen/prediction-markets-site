@@ -3,7 +3,7 @@ title: "Will ByteDance have the best Chinese AI model at the end of December 202
 description: "Will ByteDance have the best Chinese AI model at the end of December 2026? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will ByteDance have the best Chinese AI model at the end of December 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

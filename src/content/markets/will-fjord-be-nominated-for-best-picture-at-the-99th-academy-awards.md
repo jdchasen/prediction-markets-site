@@ -21,8 +21,8 @@ polymarketUrl: "https://polymarket.com/event/will-fjord-be-nominated-for-best-pi
 
 ## Related Markets
 
-- [Will "I Play Rocky" win Best Picture at the 99th Academy Awards?](/odds/will-i-play-rocky-win-best-picture-at-the-99th-academy-awards) — 0% YES
-- [Will "Werwulf" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards?](/odds/will-werwulf-be-nominated-for-best-makeup-and-hairstyling-at-the-99th-academy-aw) — 57% YES
+- [Will Project Hail Mary win Best Picture at the 99th Academy Awards?](/odds/will-project-hail-mary-win-best-picture-at-the-99th-academy-awards) — 1% YES
+- [Will "Werwulf" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards?](/odds/will-werwulf-be-nominated-for-best-makeup-and-hairstyling-at-the-99th-academy-aw) — 56% YES
 
 ## Frequently Asked Questions
 

@@ -1,14 +1,14 @@
 ---
 title: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League?"
-description: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League? Odds: 52.0% YES on Polymarket. See live prices and trade this market."
+description: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League? Odds: 51.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-26
 expiryDate: 2027-09-01
 tags: ["polymarket", "sports"]
-polymarketYes: 52.0
-polymarketNo: 48.0
+polymarketYes: 51.5
+polymarketNo: 48.5
 polymarketVolume: 9943
 polymarketUrl: "https://polymarket.com/event/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-rb-leipzig-qualify-for-the-202
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 52.0% | 48.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 51.5% | 48.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 93% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
-- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 35% YES
+- [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 92% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 16% YES
+- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 38% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will RB Leipzig qualify for the 2027-28 UEFA Champions League?"?
 
-As of December 26, 2026, Polymarket prices YES at 52.0%.
+As of December 26, 2026, Polymarket prices YES at 51.5%.
 
 ### Where can I trade on this prediction market?
 

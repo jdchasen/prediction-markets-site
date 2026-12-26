@@ -3,7 +3,7 @@ title: "Will \"I Play Rocky\" win Best Picture at the 99th Academy Awards?"
 description: "Will \"I Play Rocky\" win Best Picture at the 99th Academy Awards? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"I Play Rocky\" win Best Picture at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2027-03-14
 tags: ["entertainment", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will Perplexity be acquired before 2028?"
 description: "Will Perplexity be acquired before 2028? Odds: 17.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Perplexity be acquired before 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

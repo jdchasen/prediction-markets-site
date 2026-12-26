@@ -3,7 +3,7 @@ title: "Will TSMC guide 2027 capex above $89B?"
 description: "Will TSMC guide 2027 capex above $89B? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will TSMC guide 2027 capex above $89B?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "AI lab announces Collatz conjecture solution in 2026?"
 description: "AI lab announces Collatz conjecture solution in 2026? Odds: 2.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "AI lab announces Collatz conjecture solution in 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-26
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
