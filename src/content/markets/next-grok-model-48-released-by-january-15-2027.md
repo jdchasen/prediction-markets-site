@@ -3,8 +3,8 @@ title: "Next Grok Model (4.8+) released by January 15, 2027?"
 description: "Next Grok Model (4.8+) released by January 15, 2027? Odds: 86.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Next Grok Model (4.8+) released by January 15, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-25
+status: "settled"
+lastUpdated: 2026-12-26
 expiryDate: 2027-01-16
 tags: ["politics", "polymarket"]
 polymarketYes: 86.2

@@ -1,14 +1,14 @@
 ---
 title: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?"
-description: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026? Odds: 8.1% YES on Polymarket. See live prices and trade this market."
+description: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026? Odds: 8.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 8.1
-polymarketNo: 92.0
+polymarketYes: 8.2
+polymarketNo: 91.8
 polymarketVolume: 9941
 polymarketUrl: "https://polymarket.com/event/will-the-ornn-h100-index-hit-2pt25-low-by-december-31-2026-20260709170850330"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-ornn-h100-index-hit-2pt25-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 8.1% | 92.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 8.2% | 91.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
-- [Will John McEntee win the 2028 US Presidential Election?](/odds/will-john-mcentee-win-the-2028-us-presidential-election) — 4% YES
 - [Will the average Ornn H200 rental price in December 2026 be above $6.00?](/odds/will-the-average-ornn-h200-rental-price-in-december-2026-be-above-600) — 1% YES
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?"?
 
-As of December 25, 2026, Polymarket prices YES at 8.1%.
+As of December 26, 2026, Polymarket prices YES at 8.2%.
 
 ### Where can I trade on this prediction market?
 

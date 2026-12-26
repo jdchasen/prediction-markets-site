@@ -3,8 +3,8 @@ title: "Military action against Saudi Oil Pipeline (East-West) by December 31?"
 description: "Military action against Saudi Oil Pipeline (East-West) by December 31? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Military action against Saudi Oil Pipeline (East-West) by December 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-25
+status: "settled"
+lastUpdated: 2026-12-26
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 8.5

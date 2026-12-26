@@ -4,7 +4,7 @@ description: "Will inflation reach more than 6% in 2026? Odds: 0.2% YES on Polym
 marketQuestion: "Will inflation reach more than 6% in 2026?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 expiryDate: 2027-01-01
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 0.2
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-inflation-reach-more-than-6-in
 
 - [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 18% YES
 - [Will Mexico’s 2026 Annual Inflation be between 2.50% and 2.99%?](/odds/will-mexicos-2026-annual-inflation-be-between-250-and-299) — 0% YES
-- [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
+- [Will annual inflation in Argentina increase by between 30% and 32.9% in December 2026?](/odds/will-annual-inflation-in-argentina-increase-by-between-30-and-329-in-december-20) — 85% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will inflation reach more than 6% in 2026?"?
 
-As of December 25, 2026, Polymarket prices YES at 0.2%.
+As of December 26, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 

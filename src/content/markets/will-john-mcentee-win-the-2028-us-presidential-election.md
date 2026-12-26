@@ -3,8 +3,8 @@ title: "Will John McEntee win the 2028 US Presidential Election?"
 description: "Will John McEntee win the 2028 US Presidential Election? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will John McEntee win the 2028 US Presidential Election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-25
+status: "settled"
+lastUpdated: 2026-12-26
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 4.0

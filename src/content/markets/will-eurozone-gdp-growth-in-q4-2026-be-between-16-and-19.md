@@ -1,14 +1,14 @@
 ---
 title: "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?"
-description: "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%? Odds: 13.2% YES on Polymarket. See live prices and trade this market."
+description: "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%? Odds: 11.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-25
+lastUpdated: 2026-12-26
 expiryDate: 2027-01-31
 tags: ["economics", "polymarket"]
-polymarketYes: 13.2
-polymarketNo: 86.9
+polymarketYes: 11.9
+polymarketNo: 88.1
 polymarketVolume: 9806
 polymarketUrl: "https://polymarket.com/event/will-eurozone-gdp-growth-in-q4-2026-be-between-1pt6-and-1pt9"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-eurozone-gdp-growth-in-q4-2026
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 13.2% | 86.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 11.9% | 88.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-eurozone-gdp-growth-in-q4-2026
 
 ### What are the current odds for "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?"?
 
-As of December 25, 2026, Polymarket prices YES at 13.2%.
+As of December 26, 2026, Polymarket prices YES at 11.9%.
 
 ### Where can I trade on this prediction market?
 

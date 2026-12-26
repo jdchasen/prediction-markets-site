@@ -3,8 +3,8 @@ title: "Will Málaga be relegated from the 2026-27 LaLiga?"
 description: "Will Málaga be relegated from the 2026-27 LaLiga? Odds: 92.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Málaga be relegated from the 2026-27 LaLiga?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-25
+status: "settled"
+lastUpdated: 2026-12-26
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 92.0
