@@ -1,14 +1,14 @@
 ---
 title: "US government bans an open source AI model in 2026?"
-description: "US government bans an open source AI model in 2026? Odds: 1.0% YES on Polymarket. See live prices and trade this market."
+description: "US government bans an open source AI model in 2026? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "US government bans an open source AI model in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 1.0
-polymarketNo: 99.0
+polymarketYes: 0.9
+polymarketNo: 99.1
 polymarketVolume: 9923
 polymarketUrl: "https://polymarket.com/event/us-government-bans-an-open-source-ai-model-in-2026-20260703221501747"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/us-government-bans-an-open-source-a
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.0% | 99.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 48% YES
+- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 50% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "US government bans an open source AI model in 2026?"?
 
-As of December 26, 2026, Polymarket prices YES at 1.0%.
+As of December 27, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

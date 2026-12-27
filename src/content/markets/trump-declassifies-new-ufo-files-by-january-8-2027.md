@@ -3,8 +3,8 @@ title: "Trump declassifies new UFO files by January 8, 2027?"
 description: "Trump declassifies new UFO files by January 8, 2027? Odds: 52.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Trump declassifies new UFO files by January 8, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-26
+status: "settled"
+lastUpdated: 2026-12-27
 expiryDate: 2027-01-09
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 52.0

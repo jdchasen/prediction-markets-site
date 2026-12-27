@@ -3,8 +3,8 @@ title: "Exact Score: Casa Pia AC 1 - 5 FC Famalicão?"
 description: "Exact Score: Casa Pia AC 1 - 5 FC Famalicão? Odds: 19.7% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Exact Score: Casa Pia AC 1 - 5 FC Famalicão?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-26
+status: "settled"
+lastUpdated: 2026-12-27
 expiryDate: 2026-12-29
 tags: ["politics", "polymarket"]
 polymarketYes: 19.7

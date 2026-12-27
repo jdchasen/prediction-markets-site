@@ -3,8 +3,8 @@ title: "Will Ellie Cohanim be the next nominee for US Ambassador to the UN?"
 description: "Will Ellie Cohanim be the next nominee for US Ambassador to the UN? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ellie Cohanim be the next nominee for US Ambassador to the UN?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-26
+status: "settled"
+lastUpdated: 2026-12-27
 expiryDate: 2029-01-20
 tags: ["politics", "polymarket"]
 polymarketYes: 15.5

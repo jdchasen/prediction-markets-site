@@ -4,7 +4,7 @@ description: "Will Mexico’s 2026 Annual Inflation be between 2.50% and 2.99%? 
 marketQuestion: "Will Mexico’s 2026 Annual Inflation be between 2.50% and 2.99%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2027-01-09
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 0.1
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-mexicos-2026-annual-inflation-
 
 ### What are the current odds for "Will Mexico’s 2026 Annual Inflation be between 2.50% and 2.99%?"?
 
-As of December 26, 2026, Polymarket prices YES at 0.1%.
+As of December 27, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

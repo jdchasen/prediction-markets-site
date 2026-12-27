@@ -4,7 +4,7 @@ description: "Will Parker Washington have 1,000+ receiving yards in the 2026-27 
 marketQuestion: "Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
 polymarketYes: 37.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/parker-washington-1000-receiving-ya
 ## Related Markets
 
 - [Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?](/odds/will-brock-bowers-have-8995-receiving-yards-in-the-2026-27-nfl-regular-season) — 92% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 16% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
 - [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 52% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?"?
 
-As of December 26, 2026, Polymarket prices YES at 37.5%.
+As of December 27, 2026, Polymarket prices YES at 37.5%.
 
 ### Where can I trade on this prediction market?
 

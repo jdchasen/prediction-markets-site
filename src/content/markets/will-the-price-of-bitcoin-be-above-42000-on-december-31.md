@@ -4,7 +4,7 @@ description: "Will the price of Bitcoin be above $42,000 on December 31? Odds: 9
 marketQuestion: "Will the price of Bitcoin be above $42,000 on December 31?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2026-12-31
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 97.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/bitcoin-above-42k-on-december-31-20
 
 ### What are the current odds for "Will the price of Bitcoin be above $42,000 on December 31?"?
 
-As of December 26, 2026, Polymarket prices YES at 97.0%.
+As of December 27, 2026, Polymarket prices YES at 97.0%.
 
 ### Where can I trade on this prediction market?
 

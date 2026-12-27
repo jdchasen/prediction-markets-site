@@ -1,15 +1,15 @@
 ---
 title: "Will the average Ornn H100 rental price in January 2027 be above $2.70?"
-description: "Will the average Ornn H100 rental price in January 2027 be above $2.70? Odds: 47.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the average Ornn H100 rental price in January 2027 be above $2.70? Odds: 49.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn H100 rental price in January 2027 be above $2.70?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
-polymarketYes: 47.5
-polymarketNo: 52.5
-polymarketVolume: 997143
+polymarketYes: 49.5
+polymarketNo: 50.5
+polymarketVolume: 998134
 polymarketUrl: "https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-2pt70"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/h100-average-rental-price-in-januar
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 47.5% | 52.5% | $997K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 49.5% | 50.5% | $998K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/h100-average-rental-price-in-januar
 
 ### What are the current odds for "Will the average Ornn H100 rental price in January 2027 be above $2.70?"?
 
-As of December 26, 2026, Polymarket prices YES at 47.5%.
+As of December 27, 2026, Polymarket prices YES at 49.5%.
 
 ### Where can I trade on this prediction market?
 

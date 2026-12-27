@@ -4,7 +4,7 @@ description: "Will Trump launch a coin by December 31? Odds: 0.2% YES on Polymar
 marketQuestion: "Will Trump launch a coin by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 0.2
@@ -23,13 +23,13 @@ polymarketUrl: "https://polymarket.com/event/will-trump-launch-a-coin-by-january
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 48% YES
+- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 50% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Trump launch a coin by December 31?"?
 
-As of December 26, 2026, Polymarket prices YES at 0.2%.
+As of December 27, 2026, Polymarket prices YES at 0.2%.
 
 ### Where can I trade on this prediction market?
 

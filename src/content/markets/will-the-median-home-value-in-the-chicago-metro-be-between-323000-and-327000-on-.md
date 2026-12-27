@@ -1,14 +1,14 @@
 ---
 title: "Will the median home value in the Chicago Metro be between $323,000 and $327,000 on December 31?"
-description: "Will the median home value in the Chicago Metro be between $323,000 and $327,000 on December 31? Odds: 0.5% YES on Polymarket. See live prices and trade this..."
+description: "Will the median home value in the Chicago Metro be between $323,000 and $327,000 on December 31? Odds: 0.6% YES on Polymarket. See live prices and trade this..."
 marketQuestion: "Will the median home value in the Chicago Metro be between $323,000 and $327,000 on December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-26
+lastUpdated: 2026-12-27
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]
-polymarketYes: 0.5
-polymarketNo: 99.5
+polymarketYes: 0.6
+polymarketNo: 99.4
 polymarketVolume: 9976
 polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-the-chicago-metro-be-between-323000-and-327000-on-december-31-2026"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-the-c
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.5% | 99.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.6% | 99.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 48% YES
+- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 50% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the median home value in the Chicago Metro be between $323,000 and $327,000 on December 31?"?
 
-As of December 26, 2026, Polymarket prices YES at 0.5%.
+As of December 27, 2026, Polymarket prices YES at 0.6%.
 
 ### Where can I trade on this prediction market?
 
