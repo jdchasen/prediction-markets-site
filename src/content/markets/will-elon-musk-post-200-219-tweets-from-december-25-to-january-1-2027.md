@@ -3,7 +3,7 @@ title: "Will Elon Musk post 200-219 tweets from December 25 to January 1, 2027?"
 description: "Will Elon Musk post 200-219 tweets from December 25 to January 1, 2027? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Elon Musk post 200-219 tweets from December 25 to January 1, 2027?"
 category: "tech"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-01-01
 tags: ["polymarket", "tech"]

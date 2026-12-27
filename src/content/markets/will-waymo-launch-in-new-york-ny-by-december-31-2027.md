@@ -3,7 +3,7 @@ title: "Will Waymo launch in New York, NY by December 31, 2027?"
 description: "Will Waymo launch in New York, NY by December 31, 2027? Odds: 17.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Waymo launch in New York, NY by December 31, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

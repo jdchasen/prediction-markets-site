@@ -8,7 +8,7 @@ lastUpdated: 2026-12-27
 expiryDate: 2026-12-31
 tags: ["finance", "polymarket", "stocks"]
 polymarketYes: 1.1
-polymarketNo: 98.9
+polymarketNo: 99.0
 polymarketVolume: 9951
 polymarketUrl: "https://polymarket.com/event/spx-close-6500-7000-dec-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/spx-close-6500-7000-dec-2026"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.1% | 98.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.1% | 99.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 

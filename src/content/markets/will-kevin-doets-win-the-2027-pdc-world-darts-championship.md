@@ -3,7 +3,7 @@ title: "Will Kevin Doets win the 2027 PDC World Darts Championship?"
 description: "Will Kevin Doets win the 2027 PDC World Darts Championship? Odds: 2.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Kevin Doets win the 2027 PDC World Darts Championship?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-01-04
 tags: ["politics", "polymarket"]

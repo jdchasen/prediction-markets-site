@@ -3,7 +3,7 @@ title: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards?
 description: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards? Odds: 17.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-01-21
 tags: ["entertainment", "polymarket"]

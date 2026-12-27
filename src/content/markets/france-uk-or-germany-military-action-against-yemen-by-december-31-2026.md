@@ -1,14 +1,14 @@
 ---
 title: "France, UK, or Germany military action against Yemen by December 31, 2026?"
-description: "France, UK, or Germany military action against Yemen by December 31, 2026? Odds: 0.5% YES on Polymarket. See live prices and trade this market."
+description: "France, UK, or Germany military action against Yemen by December 31, 2026? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "France, UK, or Germany military action against Yemen by December 31, 2026?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-27
 expiryDate: 2026-12-31
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 0.5
-polymarketNo: 99.5
+polymarketYes: 0.9
+polymarketNo: 99.2
 polymarketVolume: 9945
 polymarketUrl: "https://polymarket.com/event/france-uk-or-germany-military-action-against-yemen-by-december-31-2026-20260914"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/france-uk-or-germany-military-actio
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.5% | 99.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.9% | 99.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 50% YES
+- [Nothing Ever Happens: 2026](/odds/nothing-ever-happens-2026) — 99% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "France, UK, or Germany military action against Yemen by December 31, 2026?"?
 
-As of December 27, 2026, Polymarket prices YES at 0.5%.
+As of December 27, 2026, Polymarket prices YES at 0.9%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,7 +3,7 @@ title: "Will the median home value in the US be between $415,000 and $419,000 on
 description: "Will the median home value in the US be between $415,000 and $419,000 on December 31? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the median home value in the US be between $415,000 and $419,000 on December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]

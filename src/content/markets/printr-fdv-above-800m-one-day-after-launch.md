@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 ## Related Markets
 
+- [Will Bitcoin dip to $42,500 in December?](/odds/will-bitcoin-dip-to-42500-in-december) — 4% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Will Ethereum dip to $600 by December 31, 2026?](/odds/will-ethereum-dip-to-600-by-december-31-2026) — 0% YES
-- [Will the price of Bitcoin be above $42,000 on December 31?](/odds/will-the-price-of-bitcoin-be-above-42000-on-december-31) — 97% YES
 
 ## Frequently Asked Questions
 

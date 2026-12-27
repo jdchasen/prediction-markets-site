@@ -3,7 +3,7 @@ title: "Will Russia enter Sloviansk by June 30, 2027?"
 description: "Will Russia enter Sloviansk by June 30, 2027? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Russia enter Sloviansk by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

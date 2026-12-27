@@ -1,14 +1,14 @@
 ---
 title: "Collatz Conjecture solved by end of 2027?"
-description: "Collatz Conjecture solved by end of 2027? Odds: 62.5% YES on Polymarket. See live prices and trade this market."
+description: "Collatz Conjecture solved by end of 2027? Odds: 55.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Collatz Conjecture solved by end of 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-27
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 62.5
-polymarketNo: 37.5
+polymarketYes: 55.5
+polymarketNo: 44.5
 polymarketVolume: 9885
 polymarketUrl: "https://polymarket.com/event/collatz-conjecture-solved-by-end-of-2027"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/collatz-conjecture-solved-by-end-of
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 62.5% | 37.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 55.5% | 44.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.70?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-270) — 50% YES
+- [Nothing Ever Happens: 2026](/odds/nothing-ever-happens-2026) — 99% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Collatz Conjecture solved by end of 2027?"?
 
-As of December 27, 2026, Polymarket prices YES at 62.5%.
+As of December 27, 2026, Polymarket prices YES at 55.5%.
 
 ### Where can I trade on this prediction market?
 

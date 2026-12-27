@@ -3,7 +3,7 @@ title: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial el
 description: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election? Odds: 84.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-02-07
 tags: ["elections", "politics", "polymarket"]

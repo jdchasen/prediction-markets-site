@@ -3,7 +3,7 @@ title: "Will Arman Tsarukyan become UFC champion in 2026?"
 description: "Will Arman Tsarukyan become UFC champion in 2026? Odds: 1.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Arman Tsarukyan become UFC champion in 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

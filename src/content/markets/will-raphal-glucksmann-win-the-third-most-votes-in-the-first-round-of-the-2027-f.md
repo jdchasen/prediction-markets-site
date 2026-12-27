@@ -3,7 +3,7 @@ title: "Will Raphaël Glucksmann win the third-most votes in the first round of 
 description: "Will Raphaël Glucksmann win the third-most votes in the first round of the 2027 French presidential election? Odds: 9.5% YES on Polymarket. See live prices a..."
 marketQuestion: "Will Raphaël Glucksmann win the third-most votes in the first round of the 2027 French presidential election?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-27
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]
