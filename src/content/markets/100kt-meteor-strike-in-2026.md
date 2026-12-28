@@ -3,7 +3,7 @@ title: "100kt meteor strike in 2026?"
 description: "100kt meteor strike in 2026? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "100kt meteor strike in 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-28
 expiryDate: 2027-03-01
 tags: ["politics", "polymarket"]

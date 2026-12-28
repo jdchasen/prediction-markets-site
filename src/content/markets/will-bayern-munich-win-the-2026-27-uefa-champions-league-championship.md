@@ -9,7 +9,7 @@ expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
 polymarketYes: 8.5
 polymarketNo: 91.5
-polymarketVolume: 992271
+polymarketVolume: 992340
 polymarketUrl: "https://polymarket.com/event/will-bayern-munich-win-the-2026-27-uefa-champions-league-championship-20260701202025565"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-bayern-munich-win-the-2026-27-
 ## Related Markets
 
 - [Will Victor Wembanyama win the 2026-27 NBA MVP?](/odds/will-victor-wembanyama-win-the-2026-27-nba-mvp) — 67% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 20% YES
-- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 43% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
+- [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 52% YES
 
 ## Frequently Asked Questions
 

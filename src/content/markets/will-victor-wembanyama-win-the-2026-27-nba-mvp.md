@@ -9,7 +9,7 @@ expiryDate: 2027-07-01
 tags: ["polymarket", "sports"]
 polymarketYes: 67.0
 polymarketNo: 33.0
-polymarketVolume: 99163
+polymarketVolume: 99515
 polymarketUrl: "https://polymarket.com/event/will-victor-wembanyama-win-the-2026-27-nba-mvp"
 ---
 
@@ -17,13 +17,13 @@ polymarketUrl: "https://polymarket.com/event/will-victor-wembanyama-win-the-2026
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 67.0% | 33.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 67.0% | 33.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Bayern Munich win the 2026-27 UEFA Champions League Championship?](/odds/will-bayern-munich-win-the-2026-27-uefa-champions-league-championship) — 8% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 20% YES
-- [Will Parker Washington have 1,000+ receiving yards in the 2026-27 NFL regular season?](/odds/will-parker-washington-have-1000-receiving-yards-in-the-2026-27-nfl-regular-seas) — 43% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
+- [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 52% YES
 
 ## Frequently Asked Questions
 

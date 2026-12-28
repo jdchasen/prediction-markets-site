@@ -3,7 +3,7 @@ title: "Bitcoin BIP-360 activated by December 31, 2027?"
 description: "Bitcoin BIP-360 activated by December 31, 2027? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Bitcoin BIP-360 activated by December 31, 2027?"
 category: "crypto"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-28
 expiryDate: 2028-01-01
 tags: ["bitcoin", "crypto", "polymarket"]

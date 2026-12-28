@@ -3,7 +3,7 @@ title: "Will CeeDee Lamb finish the 2026-27 NFL regular season with the most rec
 description: "Will CeeDee Lamb finish the 2026-27 NFL regular season with the most receptions? Odds: 35.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will CeeDee Lamb finish the 2026-27 NFL regular season with the most receptions?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-28
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]

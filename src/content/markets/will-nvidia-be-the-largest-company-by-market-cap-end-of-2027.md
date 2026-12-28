@@ -3,7 +3,7 @@ title: "Will NVIDIA be the largest company by market cap end of 2027?"
 description: "Will NVIDIA be the largest company by market cap end of 2027? Odds: 22.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will NVIDIA be the largest company by market cap end of 2027?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-28
 expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]

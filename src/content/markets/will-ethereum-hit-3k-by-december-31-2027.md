@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-hit-3k-by-december-31
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Will Ethereum dip to $600 by December 31, 2026?](/odds/will-ethereum-dip-to-600-by-december-31-2026) — 0% YES
-- [Bitcoin BIP-360 activated by December 31, 2027?](/odds/bitcoin-bip-360-activated-by-december-31-2027) — 16% YES
+- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 
 ## Frequently Asked Questions
 

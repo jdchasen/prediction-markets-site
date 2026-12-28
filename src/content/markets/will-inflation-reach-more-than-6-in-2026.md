@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 0.2
 polymarketNo: 99.8
-polymarketVolume: 97170
+polymarketVolume: 97180
 polymarketUrl: "https://polymarket.com/event/will-inflation-reach-more-than-6-in-2026-978-634"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-inflation-reach-more-than-6-in
 
 ## Related Markets
 
-- [Will the 5-year Treasury yield hit 5.25% before 2027?](/odds/will-the-5-year-treasury-yield-hit-525-before-2027) — 2% YES
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 15% YES
-- [Will Mexico’s 2026 Annual Inflation be between 2.50% and 2.99%?](/odds/will-mexicos-2026-annual-inflation-be-between-250-and-299) — 0% YES
+- [Will the 5-year Treasury yield hit 5.25% before 2027?](/odds/will-the-5-year-treasury-yield-hit-525-before-2027) — 1% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 16% YES
+- [Will there be no change in Fed interest rates after the April 2027 meeting?](/odds/will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting) — 58% YES
 
 ## Frequently Asked Questions
 

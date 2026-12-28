@@ -1,0 +1,42 @@
+---
+title: "Will the US capture another world leader in 2026?"
+description: "Will the US capture another world leader in 2026? Odds: 3.2% YES on Polymarket. See live prices and trade this market."
+marketQuestion: "Will the US capture another world leader in 2026?"
+category: "politics"
+status: "active"
+lastUpdated: 2026-12-28
+expiryDate: 2027-01-01
+tags: ["politics", "polymarket"]
+polymarketYes: 3.2
+polymarketNo: 96.8
+polymarketVolume: 98789
+polymarketUrl: "https://polymarket.com/event/will-the-us-capture-another-world-leader-in-2026"
+---
+
+## Current Odds
+
+| Platform | Yes | No | Volume | Trade |
+|----------|-----|-----|--------|-------|
+| Polymarket | 3.2% | 96.8% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+
+## Related Markets
+
+- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Facundo Manes win the 2027 Argentina presidential election?](/odds/will-facundo-manes-win-the-2027-argentina-presidential-election) — 0% YES
+
+## Frequently Asked Questions
+
+### What are the current odds for "Will the US capture another world leader in 2026?"?
+
+As of December 28, 2026, Polymarket prices YES at 3.2%.
+
+### Where can I trade on this prediction market?
+
+You can trade this market on [Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) (crypto-based).
+
+## Learn More
+
+- [2026 World Cup Winner Odds: Spain and France Lead](/blog/2026-world-cup-winner-odds-spain-and-france-lead)
+- [2026 World Cup Odds: Spain & Brazil Lead Betting](/blog/2026-world-cup-odds-spain-brazil-lead-betting)
+

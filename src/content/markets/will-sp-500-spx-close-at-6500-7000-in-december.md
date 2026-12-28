@@ -3,7 +3,7 @@ title: "Will S&P 500 (SPX) close at $6,500-$7,000 in December?"
 description: "Will S&P 500 (SPX) close at $6,500-$7,000 in December? Odds: 1.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will S&P 500 (SPX) close at $6,500-$7,000 in December?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-28
 expiryDate: 2026-12-31
 tags: ["finance", "polymarket", "stocks"]

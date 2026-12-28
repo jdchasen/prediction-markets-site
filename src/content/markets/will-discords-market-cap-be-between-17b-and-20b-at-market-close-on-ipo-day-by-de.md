@@ -1,14 +1,14 @@
 ---
 title: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
-description: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027? Odds: 1.9% YES on Polymarket. See live prices and trade t..."
+description: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027? Odds: 1.8% YES on Polymarket. See live prices and trade t..."
 marketQuestion: "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"
 category: "finance"
 status: "active"
 lastUpdated: 2026-12-28
 expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]
-polymarketYes: 1.9
-polymarketNo: 98.1
+polymarketYes: 1.8
+polymarketNo: 98.2
 polymarketVolume: 9903
 polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31-2027-20260626185933226"
 ---
@@ -17,18 +17,13 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.9% | 98.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
-
-## Related Markets
-
-- [Will S&P 500 (SPX) close at $6,500-$7,000 in December?](/odds/will-sp-500-spx-close-at-6500-7000-in-december) — 1% YES
-- [Will NVIDIA be the largest company by market cap end of 2027?](/odds/will-nvidia-be-the-largest-company-by-market-cap-end-of-2027) — 22% YES
+| Polymarket | 1.8% | 98.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"?
 
-As of December 28, 2026, Polymarket prices YES at 1.9%.
+As of December 28, 2026, Polymarket prices YES at 1.8%.
 
 ### Where can I trade on this prediction market?
 

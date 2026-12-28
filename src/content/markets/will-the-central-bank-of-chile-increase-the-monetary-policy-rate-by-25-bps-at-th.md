@@ -1,14 +1,14 @@
 ---
 title: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
-description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 20.4% YES on Polymarket. See live prices and trade thi..."
+description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 20.5% YES on Polymarket. See live prices and trade thi..."
 marketQuestion: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-28
 expiryDate: 2027-04-27
 tags: ["politics", "polymarket"]
-polymarketYes: 20.4
-polymarketNo: 79.6
+polymarketYes: 20.5
+polymarketNo: 79.5
 polymarketVolume: 9932
 polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-april-2027-meeting"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-incr
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 20.4% | 79.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 20.5% | 79.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Donald Trump Jr. win the 2028 Republican presidential nomination?](/odds/will-donald-trump-jr-win-the-2028-republican-presidential-nomination) — 1% YES
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Nothing Ever Happens: 2026](/odds/nothing-ever-happens-2026) — 99% YES
+- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Facundo Manes win the 2027 Argentina presidential election?](/odds/will-facundo-manes-win-the-2027-argentina-presidential-election) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"?
 
-As of December 28, 2026, Polymarket prices YES at 20.4%.
+As of December 28, 2026, Polymarket prices YES at 20.5%.
 
 ### Where can I trade on this prediction market?
 

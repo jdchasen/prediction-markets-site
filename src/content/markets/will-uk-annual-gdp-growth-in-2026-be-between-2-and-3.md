@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 ## Related Markets
 
-- [Will the 5-year Treasury yield hit 5.25% before 2027?](/odds/will-the-5-year-treasury-yield-hit-525-before-2027) — 2% YES
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 15% YES
-- [Will inflation reach more than 6% in 2026?](/odds/will-inflation-reach-more-than-6-in-2026) — 0% YES
+- [Will the 5-year Treasury yield hit 5.25% before 2027?](/odds/will-the-5-year-treasury-yield-hit-525-before-2027) — 1% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 16% YES
+- [Will there be no change in Fed interest rates after the April 2027 meeting?](/odds/will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting) — 58% YES
 
 ## Frequently Asked Questions
 

@@ -9,7 +9,7 @@ expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 0.1
 polymarketNo: 99.9
-polymarketVolume: 99399
+polymarketVolume: 99439
 polymarketUrl: "https://polymarket.com/event/will-ethereum-dip-to-600-by-december-31-2026-from-june-8"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-dip-to-600-by-decembe
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Bitcoin BIP-360 activated by December 31, 2027?](/odds/bitcoin-bip-360-activated-by-december-31-2027) — 16% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
+- [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 
