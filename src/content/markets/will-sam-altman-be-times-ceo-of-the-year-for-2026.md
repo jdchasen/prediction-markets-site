@@ -4,7 +4,7 @@ description: "Will Sam Altman be TIME's CEO of the Year for 2026? Odds: 0.8% YES
 marketQuestion: "Will Sam Altman be TIME's CEO of the Year for 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.8
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-sam-altman-be-times-ceo-of-the
 
 ### What are the current odds for "Will Sam Altman be TIME's CEO of the Year for 2026?"?
 
-As of December 27, 2026, Polymarket prices YES at 0.8%.
+As of December 28, 2026, Polymarket prices YES at 0.8%.
 
 ### Where can I trade on this prediction market?
 

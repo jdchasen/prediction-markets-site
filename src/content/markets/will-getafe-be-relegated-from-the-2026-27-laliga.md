@@ -1,14 +1,14 @@
 ---
 title: "Will Getafe be relegated from the 2026-27 LaLiga?"
-description: "Will Getafe be relegated from the 2026-27 LaLiga? Odds: 31.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Getafe be relegated from the 2026-27 LaLiga? Odds: 30.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Getafe be relegated from the 2026-27 LaLiga?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
-polymarketYes: 31.0
-polymarketNo: 69.0
+polymarketYes: 30.0
+polymarketNo: 70.0
 polymarketVolume: 9963
 polymarketUrl: "https://polymarket.com/event/will-getafe-be-relegated-from-laliga-2026-27"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-getafe-be-relegated-from-lalig
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 31.0% | 69.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 30.0% | 70.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-getafe-be-relegated-from-lalig
 
 ### What are the current odds for "Will Getafe be relegated from the 2026-27 LaLiga?"?
 
-As of December 27, 2026, Polymarket prices YES at 31.0%.
+As of December 28, 2026, Polymarket prices YES at 30.0%.
 
 ### Where can I trade on this prediction market?
 

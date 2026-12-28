@@ -1,15 +1,15 @@
 ---
 title: "Will Pete Buttigieg run but lose the 2028 Democratic nomination?"
-description: "Will Pete Buttigieg run but lose the 2028 Democratic nomination? Odds: 79.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Pete Buttigieg run but lose the 2028 Democratic nomination? Odds: 78.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Pete Buttigieg run but lose the 2028 Democratic nomination?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
-polymarketYes: 79.5
-polymarketNo: 20.5
-polymarketVolume: 9937
+polymarketYes: 78.0
+polymarketNo: 22.0
+polymarketVolume: 9945
 polymarketUrl: "https://polymarket.com/event/will-pete-buttigieg-run-but-lose-the-2028-democratic-nomination"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-pete-buttigieg-run-but-lose-th
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 79.5% | 20.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 78.0% | 22.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-pete-buttigieg-run-but-lose-th
 
 ### What are the current odds for "Will Pete Buttigieg run but lose the 2028 Democratic nomination?"?
 
-As of December 27, 2026, Polymarket prices YES at 79.5%.
+As of December 28, 2026, Polymarket prices YES at 78.0%.
 
 ### Where can I trade on this prediction market?
 

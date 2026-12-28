@@ -1,14 +1,14 @@
 ---
 title: "100kt meteor strike in 2026?"
-description: "100kt meteor strike in 2026? Odds: 2.4% YES on Polymarket. See live prices and trade this market."
+description: "100kt meteor strike in 2026? Odds: 1.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "100kt meteor strike in 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-03-01
 tags: ["politics", "polymarket"]
-polymarketYes: 2.4
-polymarketNo: 97.7
+polymarketYes: 1.6
+polymarketNo: 98.4
 polymarketVolume: 9990
 polymarketUrl: "https://polymarket.com/event/100kt-meteor-strike-in-2026"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/100kt-meteor-strike-in-2026"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 2.4% | 97.7% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 1.6% | 98.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/100kt-meteor-strike-in-2026"
 
 ### What are the current odds for "100kt meteor strike in 2026?"?
 
-As of December 27, 2026, Polymarket prices YES at 2.4%.
+As of December 28, 2026, Polymarket prices YES at 1.6%.
 
 ### Where can I trade on this prediction market?
 

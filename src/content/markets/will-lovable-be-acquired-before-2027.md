@@ -4,7 +4,7 @@ description: "Will Lovable be acquired before 2027? Odds: 2.4% YES on Polymarket
 marketQuestion: "Will Lovable be acquired before 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 2.4
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-lovable-be-acquired-before-202
 
 ### What are the current odds for "Will Lovable be acquired before 2027?"?
 
-As of December 27, 2026, Polymarket prices YES at 2.4%.
+As of December 28, 2026, Polymarket prices YES at 2.4%.
 
 ### Where can I trade on this prediction market?
 

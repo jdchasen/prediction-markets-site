@@ -4,7 +4,7 @@ description: "Collatz Conjecture solved by end of 2027? Odds: 55.5% YES on Polym
 marketQuestion: "Collatz Conjecture solved by end of 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 55.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/collatz-conjecture-solved-by-end-of
 
 ### What are the current odds for "Collatz Conjecture solved by end of 2027?"?
 
-As of December 27, 2026, Polymarket prices YES at 55.5%.
+As of December 28, 2026, Polymarket prices YES at 55.5%.
 
 ### Where can I trade on this prediction market?
 

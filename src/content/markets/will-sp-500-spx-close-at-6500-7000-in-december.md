@@ -4,7 +4,7 @@ description: "Will S&P 500 (SPX) close at $6,500-$7,000 in December? Odds: 1.1% 
 marketQuestion: "Will S&P 500 (SPX) close at $6,500-$7,000 in December?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2026-12-31
 tags: ["finance", "polymarket", "stocks"]
 polymarketYes: 1.1
@@ -21,13 +21,14 @@ polymarketUrl: "https://polymarket.com/event/spx-close-6500-7000-dec-2026"
 
 ## Related Markets
 
+- [Will NVIDIA be the largest company by market cap end of 2027?](/odds/will-nvidia-be-the-largest-company-by-market-cap-end-of-2027) — 22% YES
 - [Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?](/odds/will-discords-market-cap-be-between-17b-and-20b-at-market-close-on-ipo-day-by-de) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will S&P 500 (SPX) close at $6,500-$7,000 in December?"?
 
-As of December 27, 2026, Polymarket prices YES at 1.1%.
+As of December 28, 2026, Polymarket prices YES at 1.1%.
 
 ### Where can I trade on this prediction market?
 

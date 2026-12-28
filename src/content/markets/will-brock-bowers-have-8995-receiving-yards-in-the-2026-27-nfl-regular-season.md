@@ -3,8 +3,8 @@ title: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular
 description: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season? Odds: 92.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Brock Bowers have 899.5+ receiving yards in the 2026-27 NFL regular season?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-27
+status: "settled"
+lastUpdated: 2026-12-28
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
 polymarketYes: 92.5

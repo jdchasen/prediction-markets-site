@@ -3,8 +3,8 @@ title: "Will Trump veto another bill by February 1, 2027?"
 description: "Will Trump veto another bill by February 1, 2027? Odds: 42.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump veto another bill by February 1, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-27
+status: "settled"
+lastUpdated: 2026-12-28
 expiryDate: 2027-02-02
 tags: ["politics", "polymarket", "trump"]
 polymarketYes: 42.0

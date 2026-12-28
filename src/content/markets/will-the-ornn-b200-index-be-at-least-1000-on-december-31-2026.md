@@ -1,15 +1,15 @@
 ---
 title: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026?"
-description: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026? Odds: 1.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026? Odds: 3.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 1.5
-polymarketNo: 98.6
-polymarketVolume: 9918
+polymarketYes: 3.2
+polymarketNo: 96.8
+polymarketVolume: 9929
 polymarketUrl: "https://polymarket.com/event/will-the-ornn-b200-index-be-at-least-10pt00-on-december-31-2026"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-ornn-b200-index-be-at-leas
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.5% | 98.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.2% | 96.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-ornn-b200-index-be-at-leas
 
 ### What are the current odds for "Will the Ornn B200 Index be at least $10.00 on December 31, 2026?"?
 
-As of December 27, 2026, Polymarket prices YES at 1.5%.
+As of December 28, 2026, Polymarket prices YES at 3.2%.
 
 ### Where can I trade on this prediction market?
 

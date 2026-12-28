@@ -3,8 +3,8 @@ title: "Will Tucker Carlson announce a presidential run before 2028?"
 description: "Will Tucker Carlson announce a presidential run before 2028? Odds: 16.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Tucker Carlson announce a presidential run before 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-27
+status: "settled"
+lastUpdated: 2026-12-28
 expiryDate: 2026-12-31
 tags: ["politics", "polymarket"]
 polymarketYes: 16.5

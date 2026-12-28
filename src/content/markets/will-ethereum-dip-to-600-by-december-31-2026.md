@@ -4,7 +4,7 @@ description: "Will Ethereum dip to $600 by December 31, 2026? Odds: 0.1% YES on 
 marketQuestion: "Will Ethereum dip to $600 by December 31, 2026?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 0.1
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-dip-to-600-by-decembe
 
 ## Related Markets
 
-- [Will Bitcoin dip to $42,500 in December?](/odds/will-bitcoin-dip-to-42500-in-december) — 4% YES
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
+- [Bitcoin BIP-360 activated by December 31, 2027?](/odds/bitcoin-bip-360-activated-by-december-31-2027) — 16% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ethereum dip to $600 by December 31, 2026?"?
 
-As of December 27, 2026, Polymarket prices YES at 0.1%.
+As of December 28, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

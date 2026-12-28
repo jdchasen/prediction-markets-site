@@ -1,15 +1,15 @@
 ---
 title: "Will December 2026 Core CPI MoM be 0.1%?"
-description: "Will December 2026 Core CPI MoM be 0.1%? Odds: 27.5% YES on Polymarket. See live prices and trade this market."
+description: "Will December 2026 Core CPI MoM be 0.1%? Odds: 28.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will December 2026 Core CPI MoM be 0.1%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-01-13
 tags: ["economics", "polymarket"]
-polymarketYes: 27.5
-polymarketNo: 72.5
-polymarketVolume: 9763
+polymarketYes: 28.5
+polymarketNo: 71.5
+polymarketVolume: 9764
 polymarketUrl: "https://polymarket.com/event/will-december-2026-core-cpi-mom-be-0pt1"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-december-2026-core-cpi-mom-be-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 27.5% | 72.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 28.5% | 71.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will the 5-year Treasury yield hit 5.25% before 2027?](/odds/will-the-5-year-treasury-yield-hit-525-before-2027) — 2% YES
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 18% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 15% YES
 - [Will inflation reach more than 6% in 2026?](/odds/will-inflation-reach-more-than-6-in-2026) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will December 2026 Core CPI MoM be 0.1%?"?
 
-As of December 27, 2026, Polymarket prices YES at 27.5%.
+As of December 28, 2026, Polymarket prices YES at 28.5%.
 
 ### Where can I trade on this prediction market?
 

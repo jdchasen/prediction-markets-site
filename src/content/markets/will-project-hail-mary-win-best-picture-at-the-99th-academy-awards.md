@@ -4,7 +4,7 @@ description: "Will Project Hail Mary win Best Picture at the 99th Academy Awards
 marketQuestion: "Will Project Hail Mary win Best Picture at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-03-14
 tags: ["ai", "entertainment", "polymarket"]
 polymarketYes: 0.7
@@ -27,7 +27,7 @@ polymarketUrl: "https://polymarket.com/event/will-project-hail-mary-win-best-pic
 
 ### What are the current odds for "Will Project Hail Mary win Best Picture at the 99th Academy Awards?"?
 
-As of December 27, 2026, Polymarket prices YES at 0.7%.
+As of December 28, 2026, Polymarket prices YES at 0.7%.
 
 ### Where can I trade on this prediction market?
 

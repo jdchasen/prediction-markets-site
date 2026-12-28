@@ -4,7 +4,7 @@ description: "Next general-purpose Gemini model released by January 31, 2027? Od
 marketQuestion: "Next general-purpose Gemini model released by January 31, 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 90.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/next-general-purpose-gemini-model-r
 
 ### What are the current odds for "Next general-purpose Gemini model released by January 31, 2027?"?
 
-As of December 27, 2026, Polymarket prices YES at 90.0%.
+As of December 28, 2026, Polymarket prices YES at 90.0%.
 
 ### Where can I trade on this prediction market?
 

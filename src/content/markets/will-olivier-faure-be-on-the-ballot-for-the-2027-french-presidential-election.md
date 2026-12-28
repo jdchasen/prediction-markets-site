@@ -4,7 +4,7 @@ description: "Will Olivier Faure be on the ballot for the 2027 French presidenti
 marketQuestion: "Will Olivier Faure be on the ballot for the 2027 French presidential election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-27
+lastUpdated: 2026-12-28
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 2.2
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-olivier-faure-be-on-the-ballot
 
 ### What are the current odds for "Will Olivier Faure be on the ballot for the 2027 French presidential election?"?
 
-As of December 27, 2026, Polymarket prices YES at 2.2%.
+As of December 28, 2026, Polymarket prices YES at 2.2%.
 
 ### Where can I trade on this prediction market?
 
