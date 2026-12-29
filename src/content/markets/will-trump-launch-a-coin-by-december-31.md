@@ -3,7 +3,7 @@ title: "Will Trump launch a coin by December 31?"
 description: "Will Trump launch a coin by December 31? Odds: 0.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Trump launch a coin by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket", "trump"]

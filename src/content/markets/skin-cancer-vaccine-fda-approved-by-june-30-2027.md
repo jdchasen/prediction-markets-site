@@ -1,14 +1,14 @@
 ---
 title: "Skin cancer vaccine FDA approved by June 30, 2027?"
-description: "Skin cancer vaccine FDA approved by June 30, 2027? Odds: 44.5% YES on Polymarket. See live prices and trade this market."
+description: "Skin cancer vaccine FDA approved by June 30, 2027? Odds: 44.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Skin cancer vaccine FDA approved by June 30, 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-29
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
-polymarketYes: 44.5
-polymarketNo: 55.5
+polymarketYes: 44.0
+polymarketNo: 56.0
 polymarketVolume: 99660
 polymarketUrl: "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by-june-30-2027"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 44.5% | 55.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 44.0% | 56.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will the average Ornn B200 rental price in January 2027 be above $7.00?](/odds/will-the-average-ornn-b200-rental-price-in-january-2027-be-above-700) — 87% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Skin cancer vaccine FDA approved by June 30, 2027?"?
 
-As of December 29, 2026, Polymarket prices YES at 44.5%.
+As of December 29, 2026, Polymarket prices YES at 44.0%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,7 +3,7 @@ title: "Will the total domestic gross for \"Avengers: Doomsday\" be between $850
 description: "Will the total domestic gross for \"Avengers: Doomsday\" be between $850M and $900M by December 31? Odds: 0.1% YES on Polymarket. See live prices and trade thi..."
 marketQuestion: "Will the total domestic gross for \"Avengers: Doomsday\" be between $850M and $900M by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

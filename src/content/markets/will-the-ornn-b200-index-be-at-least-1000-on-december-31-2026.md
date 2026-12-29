@@ -3,7 +3,7 @@ title: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026?"
 description: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026? Odds: 3.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Ornn B200 Index be at least $10.00 on December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

@@ -1,15 +1,15 @@
 ---
 title: "Will Baidu be removed from Chinese Military Companies list by June 30, 2027?"
-description: "Will Baidu be removed from Chinese Military Companies list by June 30, 2027? Odds: 12.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Baidu be removed from Chinese Military Companies list by June 30, 2027? Odds: 16.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Baidu be removed from Chinese Military Companies list by June 30, 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-29
 expiryDate: 2027-07-01
 tags: ["ai", "politics", "polymarket"]
-polymarketYes: 12.0
-polymarketNo: 88.0
-polymarketVolume: 99055
+polymarketYes: 16.5
+polymarketNo: 83.5
+polymarketVolume: 99521
 polymarketUrl: "https://polymarket.com/event/will-baidu-be-removed-from-chinese-military-companies-list-by-june-30-2027-20260706223230558"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-baidu-be-removed-from-chinese-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 12.0% | 88.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 16.5% | 83.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Skin cancer vaccine FDA approved by June 30, 2027?](/odds/skin-cancer-vaccine-fda-approved-by-june-30-2027) — 44% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Baidu be removed from Chinese Military Companies list by June 30, 2027?"?
 
-As of December 29, 2026, Polymarket prices YES at 12.0%.
+As of December 29, 2026, Polymarket prices YES at 16.5%.
 
 ### Where can I trade on this prediction market?
 

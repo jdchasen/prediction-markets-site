@@ -9,7 +9,7 @@ expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
 polymarketYes: 8.5
 polymarketNo: 91.5
-polymarketVolume: 993434
+polymarketVolume: 993725
 polymarketUrl: "https://polymarket.com/event/will-bayern-munich-win-the-2026-27-uefa-champions-league-championship-20260701202025565"
 ---
 
@@ -17,12 +17,12 @@ polymarketUrl: "https://polymarket.com/event/will-bayern-munich-win-the-2026-27-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 8.5% | 91.5% | $993K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 8.5% | 91.5% | $994K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Victor Wembanyama win the 2026-27 NBA MVP?](/odds/will-victor-wembanyama-win-the-2026-27-nba-mvp) — 68% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 16% YES
 - [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 52% YES
 
 ## Frequently Asked Questions

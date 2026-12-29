@@ -3,7 +3,7 @@ title: "Will JOLTS Job Openings be at least 8.0M in November?"
 description: "Will JOLTS Job Openings be at least 8.0M in November? Odds: 22.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will JOLTS Job Openings be at least 8.0M in November?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]

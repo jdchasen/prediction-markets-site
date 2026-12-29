@@ -3,7 +3,7 @@ title: "Will the Democrats win the Connecticut Senate race in 2028?"
 description: "Will the Democrats win the Connecticut Senate race in 2028? Odds: 85.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Democrats win the Connecticut Senate race in 2028?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]

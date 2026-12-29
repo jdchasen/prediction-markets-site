@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 18.5
 polymarketNo: 81.5
-polymarketVolume: 99684
+polymarketVolume: 99686
 polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028"
 ---
 
@@ -21,9 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Skin cancer vaccine FDA approved by June 30, 2027?](/odds/skin-cancer-vaccine-fda-approved-by-june-30-2027) — 44% YES
+- [Will the average Ornn B200 rental price in January 2027 be above $7.00?](/odds/will-the-average-ornn-b200-rental-price-in-january-2027-be-above-700) — 87% YES
 
 ## Frequently Asked Questions
 

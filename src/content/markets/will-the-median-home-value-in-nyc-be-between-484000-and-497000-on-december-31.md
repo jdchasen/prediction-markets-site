@@ -3,7 +3,7 @@ title: "Will the median home value in NYC be between $484,000 and $497,000 on De
 description: "Will the median home value in NYC be between $484,000 and $497,000 on December 31? Odds: 0.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the median home value in NYC be between $484,000 and $497,000 on December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]

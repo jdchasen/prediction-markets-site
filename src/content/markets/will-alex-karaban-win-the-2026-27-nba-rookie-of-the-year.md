@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 
 - [Will Bayern Munich win the 2026-27 UEFA Champions League Championship?](/odds/will-bayern-munich-win-the-2026-27-uefa-champions-league-championship) — 8% YES
 - [Will Victor Wembanyama win the 2026-27 NBA MVP?](/odds/will-victor-wembanyama-win-the-2026-27-nba-mvp) — 68% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 16% YES
 
 ## Frequently Asked Questions
 

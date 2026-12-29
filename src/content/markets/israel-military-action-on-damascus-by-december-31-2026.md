@@ -3,7 +3,7 @@ title: "Israel military action on Damascus by December 31, 2026?"
 description: "Israel military action on Damascus by December 31, 2026? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Israel military action on Damascus by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

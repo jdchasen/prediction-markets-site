@@ -3,7 +3,7 @@ title: "Will Anthropic be the #2 AI lab at the end of January 2027?"
 description: "Will Anthropic be the #2 AI lab at the end of January 2027? Odds: 25.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Anthropic be the #2 AI lab at the end of January 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-02-01
 tags: ["ai", "politics", "polymarket"]

@@ -1,15 +1,15 @@
 ---
 title: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
-description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 77.0% YES on Polymarket. See live prices and trade this market."
+description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 78.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-29
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
-polymarketYes: 77.0
-polymarketNo: 23.0
-polymarketVolume: 99079
+polymarketYes: 78.5
+polymarketNo: 21.5
+polymarketVolume: 99422
 polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-el-nino-be-at-least-2pt25-but-below-2pt5"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-e
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 77.0% | 23.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 78.5% | 21.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Skin cancer vaccine FDA approved by June 30, 2027?](/odds/skin-cancer-vaccine-fda-approved-by-june-30-2027) — 44% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"?
 
-As of December 29, 2026, Polymarket prices YES at 77.0%.
+As of December 29, 2026, Polymarket prices YES at 78.5%.
 
 ### Where can I trade on this prediction market?
 

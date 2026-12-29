@@ -3,7 +3,7 @@ title: "Will OpenAI have the best Math AI model at the end of December 2026?"
 description: "Will OpenAI have the best Math AI model at the end of December 2026? Odds: 91.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI have the best Math AI model at the end of December 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["ai", "politics", "polymarket"]

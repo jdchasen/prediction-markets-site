@@ -1,15 +1,15 @@
 ---
 title: "Will the average Ornn B200 rental price in January 2027 be above $7.00?"
-description: "Will the average Ornn B200 rental price in January 2027 be above $7.00? Odds: 86.2% YES on Polymarket. See live prices and trade this market."
+description: "Will the average Ornn B200 rental price in January 2027 be above $7.00? Odds: 86.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn B200 rental price in January 2027 be above $7.00?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-29
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
-polymarketYes: 86.2
-polymarketNo: 13.8
-polymarketVolume: 99517
+polymarketYes: 86.8
+polymarketNo: 13.2
+polymarketVolume: 99636
 polymarketUrl: "https://polymarket.com/event/b200-average-rental-price-in-january-2027-above-7pt00"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/b200-average-rental-price-in-januar
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 86.2% | 13.8% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 86.8% | 13.2% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
-- [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Skin cancer vaccine FDA approved by June 30, 2027?](/odds/skin-cancer-vaccine-fda-approved-by-june-30-2027) — 44% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the average Ornn B200 rental price in January 2027 be above $7.00?"?
 
-As of December 29, 2026, Polymarket prices YES at 86.2%.
+As of December 29, 2026, Polymarket prices YES at 86.8%.
 
 ### Where can I trade on this prediction market?
 

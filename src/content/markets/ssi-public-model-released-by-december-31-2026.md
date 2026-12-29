@@ -3,7 +3,7 @@ title: "SSI public model released by December 31, 2026?"
 description: "SSI public model released by December 31, 2026? Odds: 5.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "SSI public model released by December 31, 2026?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]

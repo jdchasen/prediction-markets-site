@@ -3,7 +3,7 @@ title: "Will the median home value in the Chicago Metro be between $308,000 and 
 description: "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31? Odds: 0.7% YES on Polymarket. See live prices and trade this..."
 marketQuestion: "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]

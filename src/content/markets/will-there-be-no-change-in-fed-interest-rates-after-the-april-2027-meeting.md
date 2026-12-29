@@ -3,7 +3,7 @@ title: "Will there be no change in Fed interest rates after the April 2027 meeti
 description: "Will there be no change in Fed interest rates after the April 2027 meeting? Odds: 58.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will there be no change in Fed interest rates after the April 2027 meeting?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-29
 expiryDate: 2027-04-28
 tags: ["economics", "federal-reserve", "interest-rates", "polymarket"]
