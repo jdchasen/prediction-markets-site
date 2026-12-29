@@ -1,14 +1,14 @@
 ---
 title: "Will a coin launched in 2026 end the year in the top 50?"
-description: "Will a coin launched in 2026 end the year in the top 50? Odds: 14.0% YES on Polymarket. See live prices and trade this market."
+description: "Will a coin launched in 2026 end the year in the top 50? Odds: 14.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will a coin launched in 2026 end the year in the top 50?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-28
+lastUpdated: 2026-12-29
 expiryDate: 2027-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 14.0
-polymarketNo: 86.0
+polymarketYes: 14.5
+polymarketNo: 85.5
 polymarketVolume: 9971
 polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-in-the-top-50"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-a-coin-launched-in-2026-end-th
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 14.0% | 86.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 14.5% | 85.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 - [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
-- [Will Facundo Manes win the 2027 Argentina presidential election?](/odds/will-facundo-manes-win-the-2027-argentina-presidential-election) — 0% YES
+- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will a coin launched in 2026 end the year in the top 50?"?
 
-As of December 28, 2026, Polymarket prices YES at 14.0%.
+As of December 29, 2026, Polymarket prices YES at 14.5%.
 
 ### Where can I trade on this prediction market?
 

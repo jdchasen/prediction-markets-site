@@ -3,8 +3,8 @@ title: "Will the total domestic gross for \"Dune: Part Three\" be between $225M 
 description: "Will the total domestic gross for \"Dune: Part Three\" be between $225M and $250M by January 31? Odds: 40.3% YES on Polymarket. See live prices and trade this ..."
 marketQuestion: "Will the total domestic gross for \"Dune: Part Three\" be between $225M and $250M by January 31?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 40.3

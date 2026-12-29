@@ -1,14 +1,14 @@
 ---
 title: "Will Victor Wembanyama win the 2026-27 NBA MVP?"
-description: "Will Victor Wembanyama win the 2026-27 NBA MVP? Odds: 67.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Victor Wembanyama win the 2026-27 NBA MVP? Odds: 67.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Victor Wembanyama win the 2026-27 NBA MVP?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-28
+lastUpdated: 2026-12-29
 expiryDate: 2027-07-01
 tags: ["polymarket", "sports"]
-polymarketYes: 67.0
-polymarketNo: 33.0
+polymarketYes: 67.5
+polymarketNo: 32.5
 polymarketVolume: 99515
 polymarketUrl: "https://polymarket.com/event/will-victor-wembanyama-win-the-2026-27-nba-mvp"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-victor-wembanyama-win-the-2026
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 67.0% | 33.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 67.5% | 32.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-victor-wembanyama-win-the-2026
 
 ### What are the current odds for "Will Victor Wembanyama win the 2026-27 NBA MVP?"?
 
-As of December 28, 2026, Polymarket prices YES at 67.0%.
+As of December 29, 2026, Polymarket prices YES at 67.5%.
 
 ### Where can I trade on this prediction market?
 

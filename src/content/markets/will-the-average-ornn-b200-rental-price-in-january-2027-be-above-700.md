@@ -4,12 +4,12 @@ description: "Will the average Ornn B200 rental price in January 2027 be above $
 marketQuestion: "Will the average Ornn B200 rental price in January 2027 be above $7.00?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-28
+lastUpdated: 2026-12-29
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 86.2
-polymarketNo: 13.9
-polymarketVolume: 99514
+polymarketNo: 13.8
+polymarketVolume: 99517
 polymarketUrl: "https://polymarket.com/event/b200-average-rental-price-in-january-2027-above-7pt00"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/b200-average-rental-price-in-januar
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 86.2% | 13.9% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 86.2% | 13.8% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 - [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
-- [Will Facundo Manes win the 2027 Argentina presidential election?](/odds/will-facundo-manes-win-the-2027-argentina-presidential-election) — 0% YES
+- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the average Ornn B200 rental price in January 2027 be above $7.00?"?
 
-As of December 28, 2026, Polymarket prices YES at 86.2%.
+As of December 29, 2026, Polymarket prices YES at 86.2%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,8 +3,8 @@ title: "Will Facundo Manes win the 2027 Argentina presidential election?"
 description: "Will Facundo Manes win the 2027 Argentina presidential election? Odds: 0.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Facundo Manes win the 2027 Argentina presidential election?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2027-10-25
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 0.2

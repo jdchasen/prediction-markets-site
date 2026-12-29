@@ -3,8 +3,8 @@ title: "Will Rafael Fiziev fight Renato Moicano next?"
 description: "Will Rafael Fiziev fight Renato Moicano next? Odds: 0.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Rafael Fiziev fight Renato Moicano next?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2027-06-28
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1

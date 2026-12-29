@@ -3,8 +3,8 @@ title: "Will UK annual inflation be between 3.2% and 3.4% in December?"
 description: "Will UK annual inflation be between 3.2% and 3.4% in December? Odds: 52.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will UK annual inflation be between 3.2% and 3.4% in December?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2027-01-20
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 52.5

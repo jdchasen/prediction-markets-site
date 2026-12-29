@@ -3,8 +3,8 @@ title: "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?"
 description: "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote? Odds: 29.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2027-01-06
 tags: ["politics", "polymarket"]
 polymarketYes: 29.5

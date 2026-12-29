@@ -3,8 +3,8 @@ title: "Will the 5-year Treasury yield hit 5.25% before 2027?"
 description: "Will the 5-year Treasury yield hit 5.25% before 2027? Odds: 0.9% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the 5-year Treasury yield hit 5.25% before 2027?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2026-12-31
 tags: ["economics", "polymarket"]
 polymarketYes: 0.9

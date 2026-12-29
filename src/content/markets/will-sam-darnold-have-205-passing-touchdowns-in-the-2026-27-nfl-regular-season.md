@@ -3,8 +3,8 @@ title: "Will Sam Darnold have 20.5+ passing touchdowns in the 2026-27 NFL regula
 description: "Will Sam Darnold have 20.5+ passing touchdowns in the 2026-27 NFL regular season? Odds: 92.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sam Darnold have 20.5+ passing touchdowns in the 2026-27 NFL regular season?"
 category: "sports"
-status: "active"
-lastUpdated: 2026-12-28
+status: "settled"
+lastUpdated: 2026-12-29
 expiryDate: 2027-01-27
 tags: ["polymarket", "sports"]
 polymarketYes: 92.0

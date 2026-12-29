@@ -1,14 +1,14 @@
 ---
 title: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
-description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 76.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 77.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-28
+lastUpdated: 2026-12-29
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
-polymarketYes: 76.5
-polymarketNo: 23.5
+polymarketYes: 77.0
+polymarketNo: 23.0
 polymarketVolume: 99079
 polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-el-nino-be-at-least-2pt25-but-below-2pt5"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-e
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 76.5% | 23.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 77.0% | 23.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Lovable be acquired before 2027?](/odds/will-lovable-be-acquired-before-2027) — 2% YES
 - [Will Hassan Rouhani be head of state in Iran end of 2026?](/odds/will-hassan-rouhani-be-head-of-state-in-iran-end-of-2026) — 0% YES
-- [Will Facundo Manes win the 2027 Argentina presidential election?](/odds/will-facundo-manes-win-the-2027-argentina-presidential-election) — 0% YES
+- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"?
 
-As of December 28, 2026, Polymarket prices YES at 76.5%.
+As of December 29, 2026, Polymarket prices YES at 77.0%.
 
 ### Where can I trade on this prediction market?
 
