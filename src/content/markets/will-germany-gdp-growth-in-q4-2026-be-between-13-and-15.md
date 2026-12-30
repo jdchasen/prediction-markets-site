@@ -3,7 +3,7 @@ title: "Will Germany GDP growth in Q4 2026 be between 1.3% and 1.5%?"
 description: "Will Germany GDP growth in Q4 2026 be between 1.3% and 1.5%? Odds: 6.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Germany GDP growth in Q4 2026 be between 1.3% and 1.5%?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-30
 expiryDate: 2027-01-31
 tags: ["economics", "polymarket"]

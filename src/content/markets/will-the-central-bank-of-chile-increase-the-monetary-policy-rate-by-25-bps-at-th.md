@@ -1,14 +1,14 @@
 ---
 title: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
-description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 22.5% YES on Polymarket. See live prices and trade thi..."
+description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 20.9% YES on Polymarket. See live prices and trade thi..."
 marketQuestion: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-30
 expiryDate: 2027-04-27
 tags: ["politics", "polymarket"]
-polymarketYes: 22.5
-polymarketNo: 77.5
+polymarketYes: 20.9
+polymarketNo: 79.1
 polymarketVolume: 9982
 polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-april-2027-meeting"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-incr
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 22.5% | 77.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 20.9% | 79.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
-- [Skin cancer vaccine FDA approved by June 30, 2027?](/odds/skin-cancer-vaccine-fda-approved-by-june-30-2027) — 44% YES
+- [Will the average Ornn H100 rental price in January 2027 be above $2.80?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-280) — 34% YES
+- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 78% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"?
 
-As of December 30, 2026, Polymarket prices YES at 22.5%.
+As of December 30, 2026, Polymarket prices YES at 20.9%.
 
 ### Where can I trade on this prediction market?
 

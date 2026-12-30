@@ -1,14 +1,14 @@
 ---
 title: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League?"
-description: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League? Odds: 52.5% YES on Polymarket. See live prices and trade this market."
+description: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League? Odds: 53.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will RB Leipzig qualify for the 2027-28 UEFA Champions League?"
 category: "sports"
 status: "active"
 lastUpdated: 2026-12-30
 expiryDate: 2027-09-01
 tags: ["polymarket", "sports"]
-polymarketYes: 52.5
-polymarketNo: 47.5
+polymarketYes: 53.0
+polymarketNo: 47.0
 polymarketVolume: 9943
 polymarketUrl: "https://polymarket.com/event/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-rb-leipzig-qualify-for-the-202
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 52.5% | 47.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 53.0% | 47.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Sporting CP win the 2026-27 UEFA Champions League Championship?](/odds/will-sporting-cp-win-the-2026-27-uefa-champions-league-championship) — 0% YES
-- [Will Bayern Munich win the 2026-27 UEFA Champions League Championship?](/odds/will-bayern-munich-win-the-2026-27-uefa-champions-league-championship) — 8% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 17% YES
+- [Will Brighton finish in the top 2 of the 2026-27 English Premier League season?](/odds/will-brighton-finish-in-the-top-2-of-the-2026-27-english-premier-league-season) — 30% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will RB Leipzig qualify for the 2027-28 UEFA Champions League?"?
 
-As of December 30, 2026, Polymarket prices YES at 52.5%.
+As of December 30, 2026, Polymarket prices YES at 53.0%.
 
 ### Where can I trade on this prediction market?
 

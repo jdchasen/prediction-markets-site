@@ -3,7 +3,7 @@ title: "Will Bayern Munich win the 2026-27 UEFA Champions League Championship?"
 description: "Will Bayern Munich win the 2026-27 UEFA Champions League Championship? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Bayern Munich win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-30
 expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]

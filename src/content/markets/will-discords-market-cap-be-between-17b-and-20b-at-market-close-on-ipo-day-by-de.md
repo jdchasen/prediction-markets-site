@@ -19,6 +19,10 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 |----------|-----|-----|--------|-------|
 | Polymarket | 1.9% | 98.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
+## Related Markets
+
+- [Will OpenAI IPO by March 31 2027?](/odds/will-openai-ipo-by-march-31-2027) — 16% YES
+
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?"?

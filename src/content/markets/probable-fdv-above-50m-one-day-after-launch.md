@@ -23,7 +23,6 @@ polymarketUrl: "https://polymarket.com/event/probable-fdv-above-50m-one-day-afte
 
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 - [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
-- [Will Ethereum hit $3k by December 31, 2027?](/odds/will-ethereum-hit-3k-by-december-31-2027) — 32% YES
 
 ## Frequently Asked Questions
 

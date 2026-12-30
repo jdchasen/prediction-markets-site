@@ -1,14 +1,14 @@
 ---
 title: "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31?"
-description: "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31? Odds: 0.8% YES on Polymarket. See live prices and trade this..."
+description: "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31? Odds: 0.6% YES on Polymarket. See live prices and trade this..."
 marketQuestion: "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-30
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]
-polymarketYes: 0.8
-polymarketNo: 99.2
+polymarketYes: 0.6
+polymarketNo: 99.4
 polymarketVolume: 9890
 polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-the-chicago-metro-be-between-308000-and-313000-on-december-31-2026"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-median-home-value-in-the-c
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.8% | 99.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.6% | 99.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
-- [Skin cancer vaccine FDA approved by June 30, 2027?](/odds/skin-cancer-vaccine-fda-approved-by-june-30-2027) — 44% YES
+- [Will the average Ornn H100 rental price in January 2027 be above $2.80?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-280) — 34% YES
+- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 78% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the median home value in the Chicago Metro be between $308,000 and $313,000 on December 31?"?
 
-As of December 30, 2026, Polymarket prices YES at 0.8%.
+As of December 30, 2026, Polymarket prices YES at 0.6%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Skin cancer vaccine FDA approved by June 30, 2027?"
-description: "Skin cancer vaccine FDA approved by June 30, 2027? Odds: 44.0% YES on Polymarket. See live prices and trade this market."
+description: "Skin cancer vaccine FDA approved by June 30, 2027? Odds: 44.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Skin cancer vaccine FDA approved by June 30, 2027?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-30
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
-polymarketYes: 44.0
-polymarketNo: 56.0
+polymarketYes: 44.5
+polymarketNo: 55.5
 polymarketVolume: 99660
 polymarketUrl: "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by-june-30-2027"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 44.0% | 56.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 44.5% | 55.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
-- [Will the average Ornn B200 rental price in January 2027 be above $7.00?](/odds/will-the-average-ornn-b200-rental-price-in-january-2027-be-above-700) — 87% YES
+- [Will the average Ornn H100 rental price in January 2027 be above $2.80?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-280) — 34% YES
+- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 78% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Skin cancer vaccine FDA approved by June 30, 2027?"?
 
-As of December 30, 2026, Polymarket prices YES at 44.0%.
+As of December 30, 2026, Polymarket prices YES at 44.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -3,7 +3,7 @@ title: "Will the UK’s 2026 inflation be between 3.5% and 3.9%?"
 description: "Will the UK’s 2026 inflation be between 3.5% and 3.9%? Odds: 15.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the UK’s 2026 inflation be between 3.5% and 3.9%?"
 category: "economics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-30
 expiryDate: 2027-01-21
 tags: ["economics", "polymarket", "sports"]
