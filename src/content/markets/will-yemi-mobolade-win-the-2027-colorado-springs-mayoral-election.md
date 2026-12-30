@@ -4,7 +4,7 @@ description: "Will Yemi Mobolade win the 2027 Colorado Springs mayoral election?
 marketQuestion: "Will Yemi Mobolade win the 2027 Colorado Springs mayoral election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2027-04-07
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 62.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-yemi-mobolade-win-the-2027-col
 
 ### What are the current odds for "Will Yemi Mobolade win the 2027 Colorado Springs mayoral election?"?
 
-As of December 29, 2026, Polymarket prices YES at 62.0%.
+As of December 30, 2026, Polymarket prices YES at 62.0%.
 
 ### Where can I trade on this prediction market?
 

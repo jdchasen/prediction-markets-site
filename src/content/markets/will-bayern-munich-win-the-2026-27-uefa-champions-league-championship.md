@@ -4,12 +4,12 @@ description: "Will Bayern Munich win the 2026-27 UEFA Champions League Champions
 marketQuestion: "Will Bayern Munich win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
 polymarketYes: 8.5
 polymarketNo: 91.5
-polymarketVolume: 993725
+polymarketVolume: 993757
 polymarketUrl: "https://polymarket.com/event/will-bayern-munich-win-the-2026-27-uefa-champions-league-championship-20260701202025565"
 ---
 
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-bayern-munich-win-the-2026-27-
 
 ## Related Markets
 
-- [Will Victor Wembanyama win the 2026-27 NBA MVP?](/odds/will-victor-wembanyama-win-the-2026-27-nba-mvp) — 68% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 16% YES
+- [Will Sporting CP win the 2026-27 UEFA Champions League Championship?](/odds/will-sporting-cp-win-the-2026-27-uefa-champions-league-championship) — 0% YES
+- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 18% YES
 - [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 52% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Bayern Munich win the 2026-27 UEFA Champions League Championship?"?
 
-As of December 29, 2026, Polymarket prices YES at 8.5%.
+As of December 30, 2026, Polymarket prices YES at 8.5%.
 
 ### Where can I trade on this prediction market?
 

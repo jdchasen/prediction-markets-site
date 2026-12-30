@@ -4,7 +4,7 @@ description: "Will UK annual GDP growth in 2026 be between 2% and 3%? Odds: 0.1%
 marketQuestion: "Will UK annual GDP growth in 2026 be between 2% and 3%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2027-02-12
 tags: ["economics", "polymarket"]
 polymarketYes: 0.1
@@ -21,7 +21,7 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 ## Related Markets
 
-- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 16% YES
+- [Will the UK’s 2026 inflation be between 3.5% and 3.9%?](/odds/will-the-uks-2026-inflation-be-between-35-and-39) — 15% YES
 - [Will inflation reach more than 6% in 2026?](/odds/will-inflation-reach-more-than-6-in-2026) — 0% YES
 - [Will Mexico’s 2026 Annual Inflation be between 2.50% and 2.99%?](/odds/will-mexicos-2026-annual-inflation-be-between-250-and-299) — 0% YES
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-uk-annual-gdp-growth-in-2026-b
 
 ### What are the current odds for "Will UK annual GDP growth in 2026 be between 2% and 3%?"?
 
-As of December 29, 2026, Polymarket prices YES at 0.1%.
+As of December 30, 2026, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

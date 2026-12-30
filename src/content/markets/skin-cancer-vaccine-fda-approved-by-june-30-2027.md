@@ -4,7 +4,7 @@ description: "Skin cancer vaccine FDA approved by June 30, 2027? Odds: 44.0% YES
 marketQuestion: "Skin cancer vaccine FDA approved by June 30, 2027?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 44.0
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/skin-cancer-vaccine-fda-approved-by
 
 ### What are the current odds for "Skin cancer vaccine FDA approved by June 30, 2027?"?
 
-As of December 29, 2026, Polymarket prices YES at 44.0%.
+As of December 30, 2026, Polymarket prices YES at 44.0%.
 
 ### Where can I trade on this prediction market?
 

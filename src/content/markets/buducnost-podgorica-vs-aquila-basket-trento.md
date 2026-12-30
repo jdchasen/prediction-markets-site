@@ -3,8 +3,8 @@ title: "Buducnost Podgorica vs. Aquila Basket Trento"
 description: "Buducnost Podgorica vs. Aquila Basket Trento Odds: 54.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Buducnost Podgorica vs. Aquila Basket Trento"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-29
+status: "settled"
+lastUpdated: 2026-12-30
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]
 polymarketYes: 54.5

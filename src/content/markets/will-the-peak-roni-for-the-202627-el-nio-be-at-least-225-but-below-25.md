@@ -1,15 +1,15 @@
 ---
 title: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
-description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 78.5% YES on Polymarket. See live prices and trade this market."
+description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 79.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
-polymarketYes: 78.5
-polymarketNo: 21.5
-polymarketVolume: 99422
+polymarketYes: 79.0
+polymarketNo: 21.0
+polymarketVolume: 99473
 polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-el-nino-be-at-least-2pt25-but-below-2pt5"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-e
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 78.5% | 21.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 79.0% | 21.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-e
 
 ### What are the current odds for "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"?
 
-As of December 29, 2026, Polymarket prices YES at 78.5%.
+As of December 30, 2026, Polymarket prices YES at 79.0%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Will the UK’s 2026 inflation be between 3.5% and 3.9%?"
-description: "Will the UK’s 2026 inflation be between 3.5% and 3.9%? Odds: 15.9% YES on Polymarket. See live prices and trade this market."
+description: "Will the UK’s 2026 inflation be between 3.5% and 3.9%? Odds: 15.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the UK’s 2026 inflation be between 3.5% and 3.9%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2027-01-21
 tags: ["economics", "polymarket", "sports"]
-polymarketYes: 15.9
-polymarketNo: 84.1
+polymarketYes: 15.0
+polymarketNo: 85.0
 polymarketVolume: 98954
 polymarketUrl: "https://polymarket.com/event/will-the-uks-2026-inflation-be-between-3pt5-and-3pt9"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-uks-2026-inflation-be-betw
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 15.9% | 84.1% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 15.0% | 85.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-uks-2026-inflation-be-betw
 
 ### What are the current odds for "Will the UK’s 2026 inflation be between 3.5% and 3.9%?"?
 
-As of December 29, 2026, Polymarket prices YES at 15.9%.
+As of December 30, 2026, Polymarket prices YES at 15.0%.
 
 ### Where can I trade on this prediction market?
 

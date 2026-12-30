@@ -1,14 +1,14 @@
 ---
 title: "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?"
-description: "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028? Odds: 18.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028? Odds: 18.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
-polymarketYes: 18.5
-polymarketNo: 81.5
+polymarketYes: 18.0
+polymarketNo: 82.0
 polymarketVolume: 99686
 polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028"
 ---
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 18.5% | 81.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 18.0% | 82.0% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-
 
 ### What are the current odds for "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?"?
 
-As of December 29, 2026, Polymarket prices YES at 18.5%.
+As of December 30, 2026, Polymarket prices YES at 18.0%.
 
 ### Where can I trade on this prediction market?
 

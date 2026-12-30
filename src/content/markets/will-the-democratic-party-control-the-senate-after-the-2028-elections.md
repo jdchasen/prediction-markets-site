@@ -4,7 +4,7 @@ description: "Will the Democratic Party control the Senate after the 2028 electi
 marketQuestion: "Will the Democratic Party control the Senate after the 2028 elections?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-29
+lastUpdated: 2026-12-30
 expiryDate: 2028-11-08
 tags: ["elections", "politics", "polymarket"]
 polymarketYes: 89.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-democratic-party-control-t
 
 ### What are the current odds for "Will the Democratic Party control the Senate after the 2028 elections?"?
 
-As of December 29, 2026, Polymarket prices YES at 89.5%.
+As of December 30, 2026, Polymarket prices YES at 89.5%.
 
 ### Where can I trade on this prediction market?
 

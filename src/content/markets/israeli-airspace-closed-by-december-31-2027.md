@@ -3,8 +3,8 @@ title: "Israeli airspace closed by December 31, 2027?"
 description: "Israeli airspace closed by December 31, 2027? Odds: 49.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Israeli airspace closed by December 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-29
+status: "settled"
+lastUpdated: 2026-12-30
 expiryDate: 2028-01-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 49.5

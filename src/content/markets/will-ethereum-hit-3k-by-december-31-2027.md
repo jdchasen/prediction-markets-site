@@ -3,8 +3,8 @@ title: "Will Ethereum hit $3k by December 31, 2027?"
 description: "Will Ethereum hit $3k by December 31, 2027? Odds: 31.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ethereum hit $3k by December 31, 2027?"
 category: "crypto"
-status: "settled"
-lastUpdated: 2026-12-29
+status: "active"
+lastUpdated: 2026-12-30
 expiryDate: 2028-01-01
 tags: ["crypto", "ethereum", "polymarket"]
 polymarketYes: 31.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-ethereum-hit-3k-by-december-31
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Will Ethereum dip to $600 by December 31, 2026?](/odds/will-ethereum-dip-to-600-by-december-31-2026) — 0% YES
 - [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
+- [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ethereum hit $3k by December 31, 2027?"?
 
-As of December 29, 2026, Polymarket prices YES at 31.5%.
+As of December 30, 2026, Polymarket prices YES at 31.5%.
 
 ### Where can I trade on this prediction market?
 
