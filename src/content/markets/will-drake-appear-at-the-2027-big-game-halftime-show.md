@@ -1,14 +1,14 @@
 ---
 title: "Will Drake appear at the 2027 Big Game halftime show?"
-description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 3.9% YES on Polymarket. See live prices and trade this market."
+description: "Will Drake appear at the 2027 Big Game halftime show? Odds: 3.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Drake appear at the 2027 Big Game halftime show?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-31
 expiryDate: 2027-02-18
 tags: ["politics", "polymarket"]
-polymarketYes: 3.9
-polymarketNo: 96.2
+polymarketYes: 3.5
+polymarketNo: 96.5
 polymarketVolume: 9973
 polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-game-halftime-show"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-drake-appear-at-the-2027-big-g
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 3.9% | 96.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 3.5% | 96.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 1% YES
-- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 78% YES
-- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
+- [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
+- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 79% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Drake appear at the 2027 Big Game halftime show?"?
 
-As of December 31, 2026, Polymarket prices YES at 3.9%.
+As of December 31, 2026, Polymarket prices YES at 3.5%.
 
 ### Where can I trade on this prediction market?
 

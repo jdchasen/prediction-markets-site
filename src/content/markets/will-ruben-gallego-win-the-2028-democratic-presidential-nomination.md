@@ -1,15 +1,15 @@
 ---
 title: "Will Ruben Gallego win the 2028 Democratic presidential nomination?"
-description: "Will Ruben Gallego win the 2028 Democratic presidential nomination? Odds: 0.6% YES on Polymarket. See live prices and trade this market."
+description: "Will Ruben Gallego win the 2028 Democratic presidential nomination? Odds: 0.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Ruben Gallego win the 2028 Democratic presidential nomination?"
 category: "politics"
 status: "active"
 lastUpdated: 2026-12-31
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
-polymarketYes: 0.6
-polymarketNo: 99.4
-polymarketVolume: 9921189
+polymarketYes: 0.5
+polymarketNo: 99.5
+polymarketVolume: 9921363
 polymarketUrl: "https://polymarket.com/event/will-ruben-gallego-win-the-2028-democratic-presidential-nomination"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-ruben-gallego-win-the-2028-dem
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.6% | 99.4% | $9.9M | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.5% | 99.5% | $9.9M | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 78% YES
+- [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
+- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 79% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
-- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ruben Gallego win the 2028 Democratic presidential nomination?"?
 
-As of December 31, 2026, Polymarket prices YES at 0.6%.
+As of December 31, 2026, Polymarket prices YES at 0.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -9,7 +9,7 @@ expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
 polymarketYes: 4.0
 polymarketNo: 96.0
-polymarketVolume: 988913
+polymarketVolume: 988960
 polymarketUrl: "https://polymarket.com/event/will-liverpool-win-the-2026-27-uefa-champions-league-championship-20260701202025555"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-liverpool-win-the-2026-27-uefa
 ## Related Markets
 
 - [Will Sporting CP win the 2026-27 UEFA Champions League Championship?](/odds/will-sporting-cp-win-the-2026-27-uefa-champions-league-championship) — 0% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 19% YES
 - [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 53% YES
+- [Will Brighton finish in the top 2 of the 2026-27 English Premier League season?](/odds/will-brighton-finish-in-the-top-2-of-the-2026-27-english-premier-league-season) — 29% YES
 
 ## Frequently Asked Questions
 

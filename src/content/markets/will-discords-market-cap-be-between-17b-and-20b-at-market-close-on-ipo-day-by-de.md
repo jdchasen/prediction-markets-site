@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 1.9
 polymarketNo: 98.1
-polymarketVolume: 9903
+polymarketVolume: 9983
 polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31-2027-20260626185933226"
 ---
 

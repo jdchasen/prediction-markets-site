@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-brighton-finish-in-the-top-2-o
 
 - [Will Sporting CP win the 2026-27 UEFA Champions League Championship?](/odds/will-sporting-cp-win-the-2026-27-uefa-champions-league-championship) — 0% YES
 - [Will Liverpool win the 2026-27 UEFA Champions League Championship?](/odds/will-liverpool-win-the-2026-27-uefa-champions-league-championship) — 4% YES
-- [Will the Seattle Kraken make the 2026-27 NHL Playoffs?](/odds/will-the-seattle-kraken-make-the-2026-27-nhl-playoffs) — 19% YES
+- [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 53% YES
 
 ## Frequently Asked Questions
 

@@ -3,7 +3,7 @@ title: "Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?"
 description: "Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards? Odds: 3.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-31
 expiryDate: 2027-07-01
 tags: ["entertainment", "polymarket"]

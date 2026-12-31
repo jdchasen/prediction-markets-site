@@ -3,7 +3,7 @@ title: "Will Pete Buttigieg run but lose the 2028 Democratic nomination?"
 description: "Will Pete Buttigieg run but lose the 2028 Democratic nomination? Odds: 80.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Pete Buttigieg run but lose the 2028 Democratic nomination?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-31
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]

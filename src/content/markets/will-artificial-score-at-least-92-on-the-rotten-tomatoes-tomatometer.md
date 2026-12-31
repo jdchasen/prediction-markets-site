@@ -3,7 +3,7 @@ title: "Will \"Artificial\" score at least 92 on the Rotten Tomatoes Tomatometer
 description: "Will \"Artificial\" score at least 92 on the Rotten Tomatoes Tomatometer? Odds: 12.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Artificial\" score at least 92 on the Rotten Tomatoes Tomatometer?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2026-12-31
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]
