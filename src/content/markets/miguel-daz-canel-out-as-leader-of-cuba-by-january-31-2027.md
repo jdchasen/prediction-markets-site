@@ -3,8 +3,8 @@ title: "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027?"
 description: "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027? Odds: 11.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-30
+status: "settled"
+lastUpdated: 2026-12-31
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 11.5

@@ -3,8 +3,8 @@ title: "Will the average Ornn H100 rental price in January 2027 be above $2.80?"
 description: "Will the average Ornn H100 rental price in January 2027 be above $2.80? Odds: 33.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn H100 rental price in January 2027 be above $2.80?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-30
+status: "settled"
+lastUpdated: 2026-12-31
 expiryDate: 2027-02-01
 tags: ["politics", "polymarket"]
 polymarketYes: 33.5

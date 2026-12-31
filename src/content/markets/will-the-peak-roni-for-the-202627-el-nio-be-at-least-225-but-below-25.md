@@ -4,7 +4,7 @@ description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but
 marketQuestion: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-30
+lastUpdated: 2026-12-31
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 78.0
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-the-peak-roni-for-the-202627-e
 
 ## Related Markets
 
-- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.80?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-280) — 34% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 1% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"?
 
-As of December 30, 2026, Polymarket prices YES at 78.0%.
+As of December 31, 2026, Polymarket prices YES at 78.0%.
 
 ### Where can I trade on this prediction market?
 

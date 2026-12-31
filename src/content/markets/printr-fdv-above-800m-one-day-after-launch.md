@@ -4,7 +4,7 @@ description: "Printr FDV above $800M one day after launch? Odds: 7.2% YES on Pol
 marketQuestion: "Printr FDV above $800M one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2026-12-30
+lastUpdated: 2026-12-31
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 7.2
@@ -28,7 +28,7 @@ polymarketUrl: "https://polymarket.com/event/printr-fdv-above-800m-one-day-after
 
 ### What are the current odds for "Printr FDV above $800M one day after launch?"?
 
-As of December 30, 2026, Polymarket prices YES at 7.2%.
+As of December 31, 2026, Polymarket prices YES at 7.2%.
 
 ### Where can I trade on this prediction market?
 

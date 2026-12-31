@@ -1,15 +1,15 @@
 ---
 title: "Will OpenAI IPO by March 31 2027?"
-description: "Will OpenAI IPO by March 31 2027? Odds: 16.0% YES on Polymarket. See live prices and trade this market."
+description: "Will OpenAI IPO by March 31 2027? Odds: 15.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI IPO by March 31 2027?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-30
+lastUpdated: 2026-12-31
 expiryDate: 2027-04-01
 tags: ["ai", "finance", "polymarket"]
-polymarketYes: 16.0
-polymarketNo: 84.0
-polymarketVolume: 99105
+polymarketYes: 15.0
+polymarketNo: 85.0
+polymarketVolume: 99113
 polymarketUrl: "https://polymarket.com/event/will-openai-ipo-by-march-31-2027"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-openai-ipo-by-march-31-2027"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 16.0% | 84.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 15.0% | 85.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -27,7 +27,7 @@ polymarketUrl: "https://polymarket.com/event/will-openai-ipo-by-march-31-2027"
 
 ### What are the current odds for "Will OpenAI IPO by March 31 2027?"?
 
-As of December 30, 2026, Polymarket prices YES at 16.0%.
+As of December 31, 2026, Polymarket prices YES at 15.0%.
 
 ### Where can I trade on this prediction market?
 

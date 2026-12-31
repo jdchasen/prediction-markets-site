@@ -1,14 +1,14 @@
 ---
 title: "Will Aston Villa finish top 8 in UCL league phase?"
-description: "Will Aston Villa finish top 8 in UCL league phase? Odds: 34.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Aston Villa finish top 8 in UCL league phase? Odds: 34.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Aston Villa finish top 8 in UCL league phase?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-30
+lastUpdated: 2026-12-31
 expiryDate: 2027-02-28
 tags: ["politics", "polymarket"]
-polymarketYes: 34.5
-polymarketNo: 65.5
+polymarketYes: 34.0
+polymarketNo: 66.0
 polymarketVolume: 9931
 polymarketUrl: "https://polymarket.com/event/will-aston-villa-finish-top-8-in-ucl-league-phase"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-aston-villa-finish-top-8-in-uc
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 34.5% | 65.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 34.0% | 66.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will the average Ornn H100 rental price in January 2027 be above $2.80?](/odds/will-the-average-ornn-h100-rental-price-in-january-2027-be-above-280) — 34% YES
+- [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 1% YES
 - [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 78% YES
+- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Aston Villa finish top 8 in UCL league phase?"?
 
-As of December 30, 2026, Polymarket prices YES at 34.5%.
+As of December 31, 2026, Polymarket prices YES at 34.0%.
 
 ### Where can I trade on this prediction market?
 
