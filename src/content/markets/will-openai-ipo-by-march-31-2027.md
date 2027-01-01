@@ -1,15 +1,15 @@
 ---
 title: "Will OpenAI IPO by March 31 2027?"
-description: "Will OpenAI IPO by March 31 2027? Odds: 15.0% YES on Polymarket. See live prices and trade this market."
+description: "Will OpenAI IPO by March 31 2027? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI IPO by March 31 2027?"
 category: "finance"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-04-01
 tags: ["ai", "finance", "polymarket"]
-polymarketYes: 15.0
-polymarketNo: 85.0
-polymarketVolume: 99113
+polymarketYes: 15.5
+polymarketNo: 84.5
+polymarketVolume: 99354
 polymarketUrl: "https://polymarket.com/event/will-openai-ipo-by-march-31-2027"
 ---
 
@@ -17,17 +17,18 @@ polymarketUrl: "https://polymarket.com/event/will-openai-ipo-by-march-31-2027"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 15.0% | 85.0% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 15.5% | 84.5% | $99K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Discord’s market cap be between $17B and $20B at market close on IPO day by December 31, 2027?](/odds/will-discords-market-cap-be-between-17b-and-20b-at-market-close-on-ipo-day-by-de) — 2% YES
+- [Will Alphabet be the largest company by market cap end of 2027?](/odds/will-alphabet-be-the-largest-company-by-market-cap-end-of-2027) — 20% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will OpenAI IPO by March 31 2027?"?
 
-As of December 31, 2026, Polymarket prices YES at 15.0%.
+As of January 01, 2027, Polymarket prices YES at 15.5%.
 
 ### Where can I trade on this prediction market?
 

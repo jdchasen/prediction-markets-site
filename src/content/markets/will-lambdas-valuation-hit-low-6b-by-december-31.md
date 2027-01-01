@@ -1,14 +1,14 @@
 ---
 title: "Will Lambda's valuation hit (LOW) $6B by December 31?"
-description: "Will Lambda's valuation hit (LOW) $6B by December 31? Odds: 0.7% YES on Polymarket. See live prices and trade this market."
+description: "Will Lambda's valuation hit (LOW) $6B by December 31? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Lambda's valuation hit (LOW) $6B by December 31?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]
-polymarketYes: 0.7
-polymarketNo: 99.4
+polymarketYes: 0.8
+polymarketNo: 99.2
 polymarketVolume: 9983
 polymarketUrl: "https://polymarket.com/event/will-lambdas-valuation-hit-low-6b-by-december-31"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-lambdas-valuation-hit-low-6b-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 0.7% | 99.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 0.8% | 99.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 79% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Lambda's valuation hit (LOW) $6B by December 31?"?
 
-As of December 31, 2026, Polymarket prices YES at 0.7%.
+As of January 01, 2027, Polymarket prices YES at 0.8%.
 
 ### Where can I trade on this prediction market?
 

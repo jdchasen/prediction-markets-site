@@ -1,15 +1,15 @@
 ---
 title: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?"
-description: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%? Odds: 37.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%? Odds: 35.4% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 37.0
-polymarketNo: 62.9
-polymarketVolume: 9907
+polymarketYes: 35.4
+polymarketNo: 64.6
+polymarketVolume: 9912
 polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-be-between-2pt5-and-3pt0"
 ---
 
@@ -17,19 +17,18 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 37.0% | 62.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 35.4% | 64.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
 - [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 13% YES
-- [Will China's monthly inflation increase by 0.0% in December?](/odds/will-chinas-monthly-inflation-increase-by-00-in-december) — 28% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?"?
 
-As of December 31, 2026, Polymarket prices YES at 37.0%.
+As of January 01, 2027, Polymarket prices YES at 35.4%.
 
 ### Where can I trade on this prediction market?
 

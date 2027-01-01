@@ -3,8 +3,8 @@ title: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below
 description: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5? Odds: 79.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-31
+status: "settled"
+lastUpdated: 2027-01-01
 expiryDate: 2027-04-01
 tags: ["politics", "polymarket"]
 polymarketYes: 79.0

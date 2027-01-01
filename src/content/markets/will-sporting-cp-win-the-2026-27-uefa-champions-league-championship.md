@@ -4,7 +4,7 @@ description: "Will Sporting CP win the 2026-27 UEFA Champions League Championshi
 marketQuestion: "Will Sporting CP win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
 polymarketYes: 0.4
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-sporting-cp-win-the-2026-27-ue
 ## Related Markets
 
 - [Will Liverpool win the 2026-27 UEFA Champions League Championship?](/odds/will-liverpool-win-the-2026-27-uefa-champions-league-championship) — 4% YES
-- [Will RB Leipzig qualify for the 2027-28 UEFA Champions League?](/odds/will-rb-leipzig-qualify-for-the-2027-28-uefa-champions-league) — 53% YES
-- [Will Brighton finish in the top 2 of the 2026-27 English Premier League season?](/odds/will-brighton-finish-in-the-top-2-of-the-2026-27-english-premier-league-season) — 29% YES
+- [Will San Francisco 49ers win the 2027 NFL NFC Championship?](/odds/will-san-francisco-49ers-win-the-2027-nfl-nfc-championship) — 46% YES
+- [Will the New England Patriots win more than 9.5 games in the 2026 NFL Regular Season?](/odds/will-the-new-england-patriots-win-more-than-95-games-in-the-2026-nfl-regular-sea) — 40% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Sporting CP win the 2026-27 UEFA Champions League Championship?"?
 
-As of December 31, 2026, Polymarket prices YES at 0.4%.
+As of January 01, 2027, Polymarket prices YES at 0.4%.
 
 ### Where can I trade on this prediction market?
 

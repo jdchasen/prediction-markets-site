@@ -1,14 +1,14 @@
 ---
 title: "Will Olivier Faure be on the ballot for the 2027 French presidential election?"
-description: "Will Olivier Faure be on the ballot for the 2027 French presidential election? Odds: 1.7% YES on Polymarket. See live prices and trade this market."
+description: "Will Olivier Faure be on the ballot for the 2027 French presidential election? Odds: 2.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Olivier Faure be on the ballot for the 2027 French presidential election?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-04-18
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 1.7
-polymarketNo: 98.4
+polymarketYes: 2.1
+polymarketNo: 97.9
 polymarketVolume: 9943
 polymarketUrl: "https://polymarket.com/event/will-olivier-faure-be-on-the-ballot-for-the-2027-french-presidential-election"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-olivier-faure-be-on-the-ballot
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 1.7% | 98.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 2.1% | 97.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 79% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Olivier Faure be on the ballot for the 2027 French presidential election?"?
 
-As of December 31, 2026, Polymarket prices YES at 1.7%.
+As of January 01, 2027, Polymarket prices YES at 2.1%.
 
 ### Where can I trade on this prediction market?
 

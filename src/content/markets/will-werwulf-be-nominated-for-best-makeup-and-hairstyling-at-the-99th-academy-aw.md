@@ -4,7 +4,7 @@ description: "Will \"Werwulf\" be nominated for Best Makeup and Hairstyling at t
 marketQuestion: "Will \"Werwulf\" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-03-15
 tags: ["ai", "entertainment", "polymarket"]
 polymarketYes: 55.0
@@ -19,11 +19,15 @@ polymarketUrl: "https://polymarket.com/event/will-werwulf-be-nominated-for-best-
 |----------|-----|-----|--------|-------|
 | Polymarket | 55.0% | 45.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
+## Related Markets
+
+- [Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?](/odds/will-sam-rockwell-win-best-supporting-actor-at-the-99th-academy-awards) — 3% YES
+
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will "Werwulf" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards?"?
 
-As of December 31, 2026, Polymarket prices YES at 55.0%.
+As of January 01, 2027, Polymarket prices YES at 55.0%.
 
 ### Where can I trade on this prediction market?
 

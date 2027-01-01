@@ -3,8 +3,8 @@ title: "US obtains Iranian enriched uranium by March 31, 2027?"
 description: "US obtains Iranian enriched uranium by March 31, 2027? Odds: 10.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "US obtains Iranian enriched uranium by March 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-31
+status: "settled"
+lastUpdated: 2027-01-01
 expiryDate: 2027-04-01
 tags: ["ai", "politics", "polymarket"]
 polymarketYes: 10.2

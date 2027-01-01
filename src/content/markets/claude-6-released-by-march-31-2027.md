@@ -3,8 +3,8 @@ title: "Claude 6 released by March 31, 2027?"
 description: "Claude 6 released by March 31, 2027? Odds: 22.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Claude 6 released by March 31, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-31
+status: "settled"
+lastUpdated: 2027-01-01
 expiryDate: 2027-03-31
 tags: ["politics", "polymarket"]
 polymarketYes: 22.0

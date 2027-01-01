@@ -3,8 +3,8 @@ title: "Will the Swiss National Bank decrease the SNB policy rate by 50+ bps at 
 description: "Will the Swiss National Bank decrease the SNB policy rate by 50+ bps at the June meeting? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the Swiss National Bank decrease the SNB policy rate by 50+ bps at the June meeting?"
 category: "politics"
-status: "active"
-lastUpdated: 2026-12-31
+status: "settled"
+lastUpdated: 2027-01-01
 expiryDate: 2027-06-24
 tags: ["politics", "polymarket"]
 polymarketYes: 0.8

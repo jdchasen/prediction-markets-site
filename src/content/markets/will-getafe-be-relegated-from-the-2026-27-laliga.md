@@ -1,14 +1,14 @@
 ---
 title: "Will Getafe be relegated from the 2026-27 LaLiga?"
-description: "Will Getafe be relegated from the 2026-27 LaLiga? Odds: 30.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Getafe be relegated from the 2026-27 LaLiga? Odds: 30.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Getafe be relegated from the 2026-27 LaLiga?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]
-polymarketYes: 30.0
-polymarketNo: 70.0
+polymarketYes: 30.5
+polymarketNo: 69.5
 polymarketVolume: 9964
 polymarketUrl: "https://polymarket.com/event/will-getafe-be-relegated-from-laliga-2026-27"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-getafe-be-relegated-from-lalig
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 30.0% | 70.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 30.5% | 69.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 79% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Getafe be relegated from the 2026-27 LaLiga?"?
 
-As of December 31, 2026, Polymarket prices YES at 30.0%.
+As of January 01, 2027, Polymarket prices YES at 30.5%.
 
 ### Where can I trade on this prediction market?
 

@@ -1,14 +1,14 @@
 ---
 title: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
-description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 23.8% YES on Polymarket. See live prices and trade thi..."
+description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 24.1% YES on Polymarket. See live prices and trade thi..."
 marketQuestion: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
 category: "politics"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-04-27
 tags: ["politics", "polymarket"]
-polymarketYes: 23.8
-polymarketNo: 76.2
+polymarketYes: 24.1
+polymarketNo: 75.9
 polymarketVolume: 9982
 polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-april-2027-meeting"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-incr
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 23.8% | 76.2% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 24.1% | 75.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
 - [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?](/odds/will-the-peak-roni-for-the-202627-el-nio-be-at-least-225-but-below-25) — 79% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"?
 
-As of December 31, 2026, Polymarket prices YES at 23.8%.
+As of January 01, 2027, Polymarket prices YES at 24.1%.
 
 ### Where can I trade on this prediction market?
 

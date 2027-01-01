@@ -3,8 +3,8 @@ title: "Will China's monthly inflation increase by 0.0% in December?"
 description: "Will China's monthly inflation increase by 0.0% in December? Odds: 27.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will China's monthly inflation increase by 0.0% in December?"
 category: "economics"
-status: "active"
-lastUpdated: 2026-12-31
+status: "settled"
+lastUpdated: 2027-01-01
 expiryDate: 2027-01-08
 tags: ["economics", "polymarket", "sports"]
 polymarketYes: 27.5

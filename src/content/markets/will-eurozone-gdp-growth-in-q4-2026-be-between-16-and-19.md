@@ -4,7 +4,7 @@ description: "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%? Odds
 marketQuestion: "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?"
 category: "economics"
 status: "active"
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 expiryDate: 2027-01-31
 tags: ["economics", "polymarket"]
 polymarketYes: 12.8
@@ -22,14 +22,13 @@ polymarketUrl: "https://polymarket.com/event/will-eurozone-gdp-growth-in-q4-2026
 ## Related Markets
 
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
-- [Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-25-and-30) — 37% YES
-- [Will China's monthly inflation increase by 0.0% in December?](/odds/will-chinas-monthly-inflation-increase-by-00-in-december) — 28% YES
+- [Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?](/odds/will-mexico-gdp-growth-in-q4-2026-be-between-25-and-30) — 35% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?"?
 
-As of December 31, 2026, Polymarket prices YES at 12.8%.
+As of January 01, 2027, Polymarket prices YES at 12.8%.
 
 ### Where can I trade on this prediction market?
 
