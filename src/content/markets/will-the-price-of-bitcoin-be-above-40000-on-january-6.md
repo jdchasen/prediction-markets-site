@@ -1,14 +1,14 @@
 ---
 title: "Will the price of Bitcoin be above $40,000 on January 6?"
-description: "Will the price of Bitcoin be above $40,000 on January 6? Odds: 98.4% YES on Polymarket. See live prices and trade this market."
+description: "Will the price of Bitcoin be above $40,000 on January 6? Odds: 98.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the price of Bitcoin be above $40,000 on January 6?"
 category: "crypto"
 status: "active"
 lastUpdated: 2027-01-01
 expiryDate: 2027-01-06
 tags: ["bitcoin", "crypto", "polymarket"]
-polymarketYes: 98.4
-polymarketNo: 1.6
+polymarketYes: 98.2
+polymarketNo: 1.8
 polymarketVolume: 9898
 polymarketUrl: "https://polymarket.com/event/bitcoin-above-40k-on-january-6-2027"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/bitcoin-above-40k-on-january-6-2027
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 98.4% | 1.6% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 98.2% | 1.8% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 - [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
+- [Unit FDV above $3B one day after launch?](/odds/unit-fdv-above-3b-one-day-after-launch) — 10% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the price of Bitcoin be above $40,000 on January 6?"?
 
-As of January 01, 2027, Polymarket prices YES at 98.4%.
+As of January 01, 2027, Polymarket prices YES at 98.2%.
 
 ### Where can I trade on this prediction market?
 

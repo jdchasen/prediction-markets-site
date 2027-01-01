@@ -1,15 +1,15 @@
 ---
 title: "Will Oracle default before 2028?"
-description: "Will Oracle default before 2028? Odds: 9.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Oracle default before 2028? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Oracle default before 2028?"
 category: "politics"
 status: "active"
 lastUpdated: 2027-01-01
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]
-polymarketYes: 9.5
-polymarketNo: 90.5
-polymarketVolume: 99731
+polymarketYes: 8.5
+polymarketNo: 91.5
+polymarketVolume: 99942
 polymarketUrl: "https://polymarket.com/event/will-oracle-default-before-2028-2"
 ---
 
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-oracle-default-before-2028-2"
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 9.5% | 90.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 8.5% | 91.5% | $100K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Oracle default before 2028?"?
 
-As of January 01, 2027, Polymarket prices YES at 9.5%.
+As of January 01, 2027, Polymarket prices YES at 8.5%.
 
 ### Where can I trade on this prediction market?
 

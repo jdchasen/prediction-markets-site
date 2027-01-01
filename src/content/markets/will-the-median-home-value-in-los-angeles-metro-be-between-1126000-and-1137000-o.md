@@ -3,7 +3,7 @@ title: "Will the median home value in Los Angeles Metro be between $1,126,000 an
 description: "Will the median home value in Los Angeles Metro be between $1,126,000 and $1,137,000 on December 31? Odds: 0.1% YES on Polymarket. See live prices and trade ..."
 marketQuestion: "Will the median home value in Los Angeles Metro be between $1,126,000 and $1,137,000 on December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2027-01-11
 tags: ["politics", "polymarket"]

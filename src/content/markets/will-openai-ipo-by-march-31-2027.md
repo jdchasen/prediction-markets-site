@@ -3,7 +3,7 @@ title: "Will OpenAI IPO by March 31 2027?"
 description: "Will OpenAI IPO by March 31 2027? Odds: 15.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will OpenAI IPO by March 31 2027?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2027-04-01
 tags: ["ai", "finance", "polymarket"]

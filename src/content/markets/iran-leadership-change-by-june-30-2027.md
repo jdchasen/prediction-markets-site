@@ -3,7 +3,7 @@ title: "Iran leadership change by June 30, 2027?"
 description: "Iran leadership change by June 30, 2027? Odds: 26.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Iran leadership change by June 30, 2027?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2027-07-01
 tags: ["politics", "polymarket"]

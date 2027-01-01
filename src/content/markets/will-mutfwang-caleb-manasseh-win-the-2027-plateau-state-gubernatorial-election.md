@@ -1,14 +1,14 @@
 ---
 title: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election?"
-description: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election? Odds: 84.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election? Odds: 84.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election?"
 category: "politics"
 status: "active"
 lastUpdated: 2027-01-01
 expiryDate: 2027-02-07
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 84.5
-polymarketNo: 15.5
+polymarketYes: 84.0
+polymarketNo: 16.0
 polymarketVolume: 9877
 polymarketUrl: "https://polymarket.com/event/will-mutfwang-caleb-manasseh-win-the-2027-plateau-state-gubernatorial-election"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-mutfwang-caleb-manasseh-win-th
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 84.5% | 15.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 84.0% | 16.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
+- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mutfwang Caleb Manasseh win the 2027 Plateau State gubernatorial election?"?
 
-As of January 01, 2027, Polymarket prices YES at 84.5%.
+As of January 01, 2027, Polymarket prices YES at 84.0%.
 
 ### Where can I trade on this prediction market?
 

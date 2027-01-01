@@ -21,7 +21,9 @@ polymarketUrl: "https://polymarket.com/event/will-werwulf-be-nominated-for-best-
 
 ## Related Markets
 
-- [Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?](/odds/will-sam-rockwell-win-best-supporting-actor-at-the-99th-academy-awards) — 3% YES
+- [Will The Odyssey get the most Oscar nominations at the 99th Academy Awards?](/odds/will-the-odyssey-get-the-most-oscar-nominations-at-the-99th-academy-awards) — 97% YES
+- [Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?](/odds/will-sam-rockwell-win-best-supporting-actor-at-the-99th-academy-awards) — 6% YES
+- [Will "Minions & Monsters" be nominated for Best Animated Feature Film at the 99th Academy Awards?](/odds/will-minions-monsters-be-nominated-for-best-animated-feature-film-at-the-99th-ac) — 3% YES
 
 ## Frequently Asked Questions
 

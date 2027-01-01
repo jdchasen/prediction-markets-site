@@ -3,7 +3,7 @@ title: "Will Lambda's valuation hit (LOW) $6B by December 31?"
 description: "Will Lambda's valuation hit (LOW) $6B by December 31? Odds: 0.8% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Lambda's valuation hit (LOW) $6B by December 31?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2027-01-05
 tags: ["politics", "polymarket"]

@@ -3,7 +3,7 @@ title: "Will San Francisco 49ers win the 2027 NFL NFC Championship?"
 description: "Will San Francisco 49ers win the 2027 NFL NFC Championship? Odds: 46.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will San Francisco 49ers win the 2027 NFL NFC Championship?"
 category: "sports"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2027-01-25
 tags: ["polymarket", "sports"]

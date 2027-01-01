@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 18.5
 polymarketNo: 81.5
-polymarketVolume: 99722
+polymarketVolume: 99774
 polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028"
 ---
 
@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-safe-superintelligence-ssi-be-
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 

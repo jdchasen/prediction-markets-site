@@ -1,14 +1,14 @@
 ---
 title: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
-description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 24.1% YES on Polymarket. See live prices and trade thi..."
+description: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting? Odds: 24.6% YES on Polymarket. See live prices and trade thi..."
 marketQuestion: "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"
 category: "politics"
 status: "active"
 lastUpdated: 2027-01-01
 expiryDate: 2027-04-27
 tags: ["politics", "polymarket"]
-polymarketYes: 24.1
-polymarketNo: 75.9
+polymarketYes: 24.6
+polymarketNo: 75.4
 polymarketVolume: 9982
 polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-april-2027-meeting"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-the-central-bank-of-chile-incr
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 24.1% | 75.9% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 24.6% | 75.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Iran leadership change by June 30, 2027?](/odds/iran-leadership-change-by-june-30-2027) — 26% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 10% YES
+- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
+- [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the April meeting?"?
 
-As of January 01, 2027, Polymarket prices YES at 24.1%.
+As of January 01, 2027, Polymarket prices YES at 24.6%.
 
 ### Where can I trade on this prediction market?
 

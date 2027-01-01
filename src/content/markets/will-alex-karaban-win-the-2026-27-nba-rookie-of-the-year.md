@@ -23,7 +23,7 @@ polymarketUrl: "https://polymarket.com/event/will-alex-karaban-win-the-2026-27-n
 
 - [Will Sporting CP win the 2026-27 UEFA Champions League Championship?](/odds/will-sporting-cp-win-the-2026-27-uefa-champions-league-championship) — 0% YES
 - [Will Liverpool win the 2026-27 UEFA Champions League Championship?](/odds/will-liverpool-win-the-2026-27-uefa-champions-league-championship) — 4% YES
-- [Will San Francisco 49ers win the 2027 NFL NFC Championship?](/odds/will-san-francisco-49ers-win-the-2027-nfl-nfc-championship) — 46% YES
+- [Will the New England Patriots win more than 9.5 games in the 2026 NFL Regular Season?](/odds/will-the-new-england-patriots-win-more-than-95-games-in-the-2026-nfl-regular-sea) — 38% YES
 
 ## Frequently Asked Questions
 

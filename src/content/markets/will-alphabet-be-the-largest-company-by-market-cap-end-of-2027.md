@@ -3,7 +3,7 @@ title: "Will Alphabet be the largest company by market cap end of 2027?"
 description: "Will Alphabet be the largest company by market cap end of 2027? Odds: 20.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Alphabet be the largest company by market cap end of 2027?"
 category: "finance"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]

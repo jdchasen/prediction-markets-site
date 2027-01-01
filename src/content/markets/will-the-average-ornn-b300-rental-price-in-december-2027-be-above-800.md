@@ -3,7 +3,7 @@ title: "Will the average Ornn B300 rental price in December 2027 be above $8.00?
 description: "Will the average Ornn B300 rental price in December 2027 be above $8.00? Odds: 64.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the average Ornn B300 rental price in December 2027 be above $8.00?"
 category: "politics"
-status: "active"
+status: "settled"
 lastUpdated: 2027-01-01
 expiryDate: 2028-01-01
 tags: ["politics", "polymarket"]

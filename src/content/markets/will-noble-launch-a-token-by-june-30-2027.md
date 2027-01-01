@@ -22,8 +22,8 @@ polymarketUrl: "https://polymarket.com/event/will-noble-launch-a-token-by-june-3
 ## Related Markets
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
-- [Printr FDV above $800M one day after launch?](/odds/printr-fdv-above-800m-one-day-after-launch) — 7% YES
 - [Will the price of Bitcoin be above $40,000 on January 6?](/odds/will-the-price-of-bitcoin-be-above-40000-on-january-6) — 98% YES
+- [Unit FDV above $3B one day after launch?](/odds/unit-fdv-above-3b-one-day-after-launch) — 10% YES
 
 ## Frequently Asked Questions
 

@@ -9,7 +9,7 @@ expiryDate: 2028-01-01
 tags: ["finance", "polymarket"]
 polymarketYes: 1.9
 polymarketNo: 98.1
-polymarketVolume: 9983
+polymarketVolume: 9988
 polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31-2027-20260626185933226"
 ---
 
@@ -18,11 +18,6 @@ polymarketUrl: "https://polymarket.com/event/will-discord-not-ipo-by-december-31
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
 | Polymarket | 1.9% | 98.1% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
-
-## Related Markets
-
-- [Will OpenAI IPO by March 31 2027?](/odds/will-openai-ipo-by-march-31-2027) — 16% YES
-- [Will Alphabet be the largest company by market cap end of 2027?](/odds/will-alphabet-be-the-largest-company-by-market-cap-end-of-2027) — 20% YES
 
 ## Frequently Asked Questions
 
