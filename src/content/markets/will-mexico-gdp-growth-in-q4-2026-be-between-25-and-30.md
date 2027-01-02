@@ -1,14 +1,14 @@
 ---
 title: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?"
-description: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%? Odds: 36.5% YES on Polymarket. See live prices and trade this market."
+description: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%? Odds: 35.6% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?"
 category: "economics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-01-29
 tags: ["economics", "polymarket"]
-polymarketYes: 36.5
-polymarketNo: 63.5
+polymarketYes: 35.6
+polymarketNo: 64.4
 polymarketVolume: 9979
 polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-be-between-2pt5-and-3pt0"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-mexico-gdp-growth-in-q4-2026-b
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 36.5% | 63.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 35.6% | 64.4% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
-- [Will the Fed increase interest rates by 25 bps after the January 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting) — 92% YES
+- [Will the Fed increase interest rates by 25 bps after the January 2027 meeting?](/odds/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting) — 90% YES
 - [Will UK annual GDP growth in 2026 be between 2% and 3%?](/odds/will-uk-annual-gdp-growth-in-2026-be-between-2-and-3) — 0% YES
-- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 11% YES
+- [Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?](/odds/will-eurozone-gdp-growth-in-q4-2026-be-between-16-and-19) — 14% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?"?
 
-As of January 01, 2027, Polymarket prices YES at 36.5%.
+As of January 02, 2027, Polymarket prices YES at 35.6%.
 
 ### Where can I trade on this prediction market?
 

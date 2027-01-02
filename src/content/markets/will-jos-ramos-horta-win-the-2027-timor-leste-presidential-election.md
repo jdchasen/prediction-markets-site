@@ -1,14 +1,14 @@
 ---
 title: "Will José Ramos-Horta win the 2027 Timor-Leste presidential election?"
-description: "Will José Ramos-Horta win the 2027 Timor-Leste presidential election? Odds: 23.5% YES on Polymarket. See live prices and trade this market."
+description: "Will José Ramos-Horta win the 2027 Timor-Leste presidential election? Odds: 24.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will José Ramos-Horta win the 2027 Timor-Leste presidential election?"
 category: "politics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-05-01
 tags: ["elections", "politics", "polymarket"]
-polymarketYes: 23.5
-polymarketNo: 76.5
+polymarketYes: 24.0
+polymarketNo: 76.0
 polymarketVolume: 9958
 polymarketUrl: "https://polymarket.com/event/will-jose-ramos-horta-win-the-2027-timor-leste-presidential-election"
 ---
@@ -17,19 +17,19 @@ polymarketUrl: "https://polymarket.com/event/will-jose-ramos-horta-win-the-2027-
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 23.5% | 76.5% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 24.0% | 76.0% | $10K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will José Ramos-Horta win the 2027 Timor-Leste presidential election?"?
 
-As of January 01, 2027, Polymarket prices YES at 23.5%.
+As of January 02, 2027, Polymarket prices YES at 24.0%.
 
 ### Where can I trade on this prediction market?
 

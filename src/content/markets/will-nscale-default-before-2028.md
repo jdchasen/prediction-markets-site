@@ -4,12 +4,12 @@ description: "Will Nscale default before 2028? Odds: 28.5% YES on Polymarket. Se
 marketQuestion: "Will Nscale default before 2028?"
 category: "politics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]
 polymarketYes: 28.5
 polymarketNo: 71.5
-polymarketVolume: 99005
+polymarketVolume: 99083
 polymarketUrl: "https://polymarket.com/event/will-nscale-default-before-2028-1"
 ---
 
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-nscale-default-before-2028-1"
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Nscale default before 2028?"?
 
-As of January 01, 2027, Polymarket prices YES at 28.5%.
+As of January 02, 2027, Polymarket prices YES at 28.5%.
 
 ### Where can I trade on this prediction market?
 

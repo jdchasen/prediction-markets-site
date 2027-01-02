@@ -3,8 +3,8 @@ title: "Will Elon Musk post 400-419 tweets from January 1 to January 8, 2027?"
 description: "Will Elon Musk post 400-419 tweets from January 1 to January 8, 2027? Odds: 7.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Elon Musk post 400-419 tweets from January 1 to January 8, 2027?"
 category: "tech"
-status: "active"
-lastUpdated: 2027-01-01
+status: "settled"
+lastUpdated: 2027-01-02
 expiryDate: 2027-01-08
 tags: ["polymarket", "tech"]
 polymarketYes: 7.5

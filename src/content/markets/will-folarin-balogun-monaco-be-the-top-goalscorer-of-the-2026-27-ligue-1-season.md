@@ -4,7 +4,7 @@ description: "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27
 marketQuestion: "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?"
 category: "sports"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-06-15
 tags: ["polymarket", "sports"]
 polymarketYes: 4.9
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-folarin-balogun-monaco-be-the-
 
 ### What are the current odds for "Will Folarin Balogun (Monaco) be the top goalscorer of the 2026-27 Ligue 1 season?"?
 
-As of January 01, 2027, Polymarket prices YES at 4.9%.
+As of January 02, 2027, Polymarket prices YES at 4.9%.
 
 ### Where can I trade on this prediction market?
 

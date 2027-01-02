@@ -4,7 +4,7 @@ description: "Will Ana Brnabić be the next Prime Minister of Serbia? Odds: 0.1%
 marketQuestion: "Will Ana Brnabić be the next Prime Minister of Serbia?"
 category: "politics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2028-07-01
 tags: ["politics", "polymarket"]
 polymarketYes: 0.1
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-ana-brnabic-be-the-next-prime-
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will the average Ornn H100 rental price in June 2027 be above $2.60?](/odds/will-the-average-ornn-h100-rental-price-in-june-2027-be-above-260) — 52% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ana Brnabić be the next Prime Minister of Serbia?"?
 
-As of January 01, 2027, Polymarket prices YES at 0.1%.
+As of January 02, 2027, Polymarket prices YES at 0.1%.
 
 ### Where can I trade on this prediction market?
 

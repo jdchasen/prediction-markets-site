@@ -4,7 +4,7 @@ description: "Will the New England Patriots win more than 9.5 games in the 2026 
 marketQuestion: "Will the New England Patriots win more than 9.5 games in the 2026 NFL Regular Season?"
 category: "sports"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-01-05
 tags: ["polymarket", "sports"]
 polymarketYes: 37.5
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-the-new-england-patriots-win-m
 
 ### What are the current odds for "Will the New England Patriots win more than 9.5 games in the 2026 NFL Regular Season?"?
 
-As of January 01, 2027, Polymarket prices YES at 37.5%.
+As of January 02, 2027, Polymarket prices YES at 37.5%.
 
 ### Where can I trade on this prediction market?
 

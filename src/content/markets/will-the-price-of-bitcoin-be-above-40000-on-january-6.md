@@ -3,8 +3,8 @@ title: "Will the price of Bitcoin be above $40,000 on January 6?"
 description: "Will the price of Bitcoin be above $40,000 on January 6? Odds: 98.2% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will the price of Bitcoin be above $40,000 on January 6?"
 category: "crypto"
-status: "active"
-lastUpdated: 2027-01-01
+status: "settled"
+lastUpdated: 2027-01-02
 expiryDate: 2027-01-06
 tags: ["bitcoin", "crypto", "polymarket"]
 polymarketYes: 98.2

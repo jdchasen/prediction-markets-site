@@ -3,8 +3,8 @@ title: "Will Oracle default before 2028?"
 description: "Will Oracle default before 2028? Odds: 8.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Oracle default before 2028?"
 category: "politics"
-status: "active"
-lastUpdated: 2027-01-01
+status: "settled"
+lastUpdated: 2027-01-02
 expiryDate: 2028-01-31
 tags: ["politics", "polymarket"]
 polymarketYes: 8.5

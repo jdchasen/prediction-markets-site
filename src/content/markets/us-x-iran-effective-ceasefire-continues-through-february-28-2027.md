@@ -3,8 +3,8 @@ title: "US x Iran effective ceasefire continues through February 28, 2027?"
 description: "US x Iran effective ceasefire continues through February 28, 2027? Odds: 16.5% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "US x Iran effective ceasefire continues through February 28, 2027?"
 category: "politics"
-status: "active"
-lastUpdated: 2027-01-01
+status: "settled"
+lastUpdated: 2027-01-02
 expiryDate: 2027-03-01
 tags: ["politics", "polymarket"]
 polymarketYes: 16.5

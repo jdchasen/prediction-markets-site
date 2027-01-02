@@ -4,7 +4,7 @@ description: "Will Brighton finish in the top 2 of the 2026-27 English Premier L
 marketQuestion: "Will Brighton finish in the top 2 of the 2026-27 English Premier League season?"
 category: "sports"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-06-14
 tags: ["polymarket", "sports"]
 polymarketYes: 29.3
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-brighton-finish-in-the-top-2-o
 
 ### What are the current odds for "Will Brighton finish in the top 2 of the 2026-27 English Premier League season?"?
 
-As of January 01, 2027, Polymarket prices YES at 29.3%.
+As of January 02, 2027, Polymarket prices YES at 29.3%.
 
 ### Where can I trade on this prediction market?
 

@@ -4,7 +4,7 @@ description: "Unit FDV above $3B one day after launch? Odds: 9.5% YES on Polymar
 marketQuestion: "Unit FDV above $3B one day after launch?"
 category: "crypto"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2028-01-01
 tags: ["crypto", "polymarket"]
 polymarketYes: 9.5
@@ -23,13 +23,12 @@ polymarketUrl: "https://polymarket.com/event/unit-fdv-above-3b-one-day-after-lau
 
 - [Probable FDV above $50M one day after launch?](/odds/probable-fdv-above-50m-one-day-after-launch) — 10% YES
 - [Will Noble launch a token by June 30, 2027?](/odds/will-noble-launch-a-token-by-june-30-2027) — 6% YES
-- [Will the price of Bitcoin be above $40,000 on January 6?](/odds/will-the-price-of-bitcoin-be-above-40000-on-january-6) — 98% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Unit FDV above $3B one day after launch?"?
 
-As of January 01, 2027, Polymarket prices YES at 9.5%.
+As of January 02, 2027, Polymarket prices YES at 9.5%.
 
 ### Where can I trade on this prediction market?
 

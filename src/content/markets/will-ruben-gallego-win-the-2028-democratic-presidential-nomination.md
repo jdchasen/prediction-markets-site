@@ -4,12 +4,12 @@ description: "Will Ruben Gallego win the 2028 Democratic presidential nomination
 marketQuestion: "Will Ruben Gallego win the 2028 Democratic presidential nomination?"
 category: "politics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2028-11-08
 tags: ["politics", "polymarket"]
 polymarketYes: 0.5
 polymarketNo: 99.5
-polymarketVolume: 9921547
+polymarketVolume: 9921554
 polymarketUrl: "https://polymarket.com/event/will-ruben-gallego-win-the-2028-democratic-presidential-nomination"
 ---
 
@@ -21,15 +21,15 @@ polymarketUrl: "https://polymarket.com/event/will-ruben-gallego-win-the-2028-dem
 
 ## Related Markets
 
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
 - [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
+- [Will the average Ornn H100 rental price in June 2027 be above $2.60?](/odds/will-the-average-ornn-h100-rental-price-in-june-2027-be-above-260) — 52% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Ruben Gallego win the 2028 Democratic presidential nomination?"?
 
-As of January 01, 2027, Polymarket prices YES at 0.5%.
+As of January 02, 2027, Polymarket prices YES at 0.5%.
 
 ### Where can I trade on this prediction market?
 

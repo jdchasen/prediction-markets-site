@@ -3,8 +3,8 @@ title: "Will \"Werwulf\" be nominated for Best Makeup and Hairstyling at the 99t
 description: "Will \"Werwulf\" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards? Odds: 55.0% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will \"Werwulf\" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards?"
 category: "entertainment"
-status: "active"
-lastUpdated: 2027-01-01
+status: "settled"
+lastUpdated: 2027-01-02
 expiryDate: 2027-03-15
 tags: ["ai", "entertainment", "polymarket"]
 polymarketYes: 55.0

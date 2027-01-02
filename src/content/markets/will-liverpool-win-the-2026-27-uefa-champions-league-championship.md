@@ -1,15 +1,15 @@
 ---
 title: "Will Liverpool win the 2026-27 UEFA Champions League Championship?"
-description: "Will Liverpool win the 2026-27 UEFA Champions League Championship? Odds: 4.0% YES on Polymarket. See live prices and trade this market."
+description: "Will Liverpool win the 2026-27 UEFA Champions League Championship? Odds: 4.1% YES on Polymarket. See live prices and trade this market."
 marketQuestion: "Will Liverpool win the 2026-27 UEFA Champions League Championship?"
 category: "sports"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-06-20
 tags: ["polymarket", "sports"]
-polymarketYes: 4.0
-polymarketNo: 96.0
-polymarketVolume: 989669
+polymarketYes: 4.1
+polymarketNo: 95.9
+polymarketVolume: 989689
 polymarketUrl: "https://polymarket.com/event/will-liverpool-win-the-2026-27-uefa-champions-league-championship-20260701202025555"
 ---
 
@@ -17,7 +17,7 @@ polymarketUrl: "https://polymarket.com/event/will-liverpool-win-the-2026-27-uefa
 
 | Platform | Yes | No | Volume | Trade |
 |----------|-----|-----|--------|-------|
-| Polymarket | 4.0% | 96.0% | $990K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
+| Polymarket | 4.1% | 95.9% | $990K | [Trade on Polymarket](https://polymarket.us/1762?utm_source=masterpredictionmarkets&utm_medium=odds-page&utm_campaign=signup) |
 
 ## Related Markets
 
@@ -29,7 +29,7 @@ polymarketUrl: "https://polymarket.com/event/will-liverpool-win-the-2026-27-uefa
 
 ### What are the current odds for "Will Liverpool win the 2026-27 UEFA Champions League Championship?"?
 
-As of January 01, 2027, Polymarket prices YES at 4.0%.
+As of January 02, 2027, Polymarket prices YES at 4.1%.
 
 ### Where can I trade on this prediction market?
 

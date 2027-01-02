@@ -4,7 +4,7 @@ description: "Will the average Ornn H100 rental price in December 2028 be above 
 marketQuestion: "Will the average Ornn H100 rental price in December 2028 be above $3.00?"
 category: "politics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2029-01-01
 tags: ["politics", "polymarket"]
 polymarketYes: 36.0
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/h100-average-rental-price-in-decemb
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will the average Ornn H100 rental price in December 2028 be above $3.00?"?
 
-As of January 01, 2027, Polymarket prices YES at 36.0%.
+As of January 02, 2027, Polymarket prices YES at 36.0%.
 
 ### Where can I trade on this prediction market?
 

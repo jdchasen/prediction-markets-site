@@ -4,7 +4,7 @@ description: "Will The Odyssey get the most Oscar nominations at the 99th Academ
 marketQuestion: "Will The Odyssey get the most Oscar nominations at the 99th Academy Awards?"
 category: "entertainment"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2027-07-01
 tags: ["entertainment", "polymarket"]
 polymarketYes: 96.8
@@ -21,15 +21,14 @@ polymarketUrl: "https://polymarket.com/event/will-the-odyssey-get-the-most-oscar
 
 ## Related Markets
 
-- [Will "Werwulf" be nominated for Best Makeup and Hairstyling at the 99th Academy Awards?](/odds/will-werwulf-be-nominated-for-best-makeup-and-hairstyling-at-the-99th-academy-aw) — 55% YES
-- [Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?](/odds/will-sam-rockwell-win-best-supporting-actor-at-the-99th-academy-awards) — 6% YES
-- [Will "Minions & Monsters" be nominated for Best Animated Feature Film at the 99th Academy Awards?](/odds/will-minions-monsters-be-nominated-for-best-animated-feature-film-at-the-99th-ac) — 3% YES
+- [Will Sam Rockwell win Best Supporting Actor at the 99th Academy Awards?](/odds/will-sam-rockwell-win-best-supporting-actor-at-the-99th-academy-awards) — 4% YES
+- [Will "Minions & Monsters" be nominated for Best Animated Feature Film at the 99th Academy Awards?](/odds/will-minions-monsters-be-nominated-for-best-animated-feature-film-at-the-99th-ac) — 2% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will The Odyssey get the most Oscar nominations at the 99th Academy Awards?"?
 
-As of January 01, 2027, Polymarket prices YES at 96.8%.
+As of January 02, 2027, Polymarket prices YES at 96.8%.
 
 ### Where can I trade on this prediction market?
 

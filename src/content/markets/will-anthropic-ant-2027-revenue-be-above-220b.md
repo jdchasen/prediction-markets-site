@@ -4,7 +4,7 @@ description: "Will Anthropic (ANT) 2027 revenue be above $220B? Odds: 12.5% YES 
 marketQuestion: "Will Anthropic (ANT) 2027 revenue be above $220B?"
 category: "politics"
 status: "active"
-lastUpdated: 2027-01-01
+lastUpdated: 2027-01-02
 expiryDate: 2028-02-25
 tags: ["politics", "polymarket"]
 polymarketYes: 12.5
@@ -22,14 +22,14 @@ polymarketUrl: "https://polymarket.com/event/will-anthropic-ant-2027-revenue-be-
 ## Related Markets
 
 - [Will Ruben Gallego win the 2028 Democratic presidential nomination?](/odds/will-ruben-gallego-win-the-2028-democratic-presidential-nomination) — 0% YES
-- [Will Oracle default before 2028?](/odds/will-oracle-default-before-2028) — 8% YES
 - [Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?](/odds/will-safe-superintelligence-ssi-be-acquired-or-acquihired-before-2028) — 18% YES
+- [Will Ana Brnabić be the next Prime Minister of Serbia?](/odds/will-ana-brnabi-be-the-next-prime-minister-of-serbia) — 0% YES
 
 ## Frequently Asked Questions
 
 ### What are the current odds for "Will Anthropic (ANT) 2027 revenue be above $220B?"?
 
-As of January 01, 2027, Polymarket prices YES at 12.5%.
+As of January 02, 2027, Polymarket prices YES at 12.5%.
 
 ### Where can I trade on this prediction market?
 
